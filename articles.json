@@ -1,33 +1,153 @@
 [
   {
     "site": "BBC",
+    "title": "STF forma maioria para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
+    "url": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/f97a/live/859c43a0-f17e-11f1-99a1-253766e7ad8b.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Polícia prende suspeito de perseguir e filmar mulheres em locais de trabalho em Valença",
+    "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/06/policia-prende-suspeito-de-perseguir-e-filmar-mulheres-em-locais-de-trabalho-em-valenca.ghtml",
+    "image": "https://s2-g1.glbimg.com/9m8EbO0AWEqujJJc-bKDGF73OoQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/P/A/swYjy5SA23h5AO5NivLw/whatsapp-image-2021-08-26-at-17.20.54-1-.jpeg"
+  },
+  {
+    "site": "UOL",
+    "title": "Presidente da Ucrânia defende que EUA mudem tática em relação à Rússia",
+    "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/06/presidente-da-ucrania-defende-que-eua-mudem-tatica-em-relacao-a-russia.htm",
+    "image": ""
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Prazo para Eisenkot anunciar novo governo de Israel acaba neste domingo (6)",
+    "url": "https://www.cnnbrasil.com.br/internacional/prazo-para-eisenkot-anunciar-novo-governo-de-israel-acaba-neste-domingo-6/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/gadi-eisenkot.jpeg.jpg?w=1200&h=630&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Copa do Mundo Feminina 2027: veja países já classificados e potes para o sorteio dos grupos",
+    "url": "https://www.terra.com.br/esportes/futebol/futebol-feminino/copa-do-mundo-feminina-2027-veja-paises-ja-classificados-e-potes-para-o-sorteio-dos-grupos,8ed9b1d178b88131154f98e45c47162aaaqot6cc.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/655816091-ceov475qrzcj3ozqdq3qbw7zyu.jpg"
+  },
+  {
+    "site": "BBC",
+    "title": "Como a China mantém sua influência na América Latina em plena disputa geopolítica com os EUA",
+    "url": "https://www.bbc.com/portuguese/articles/c6rrgqner9zpo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/cbb3/live/7ac62aa0-f16e-11f1-b77b-cf755c7e0b43.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Justiça Eleitoral determina nova eleição e recontagem de votos em Ribeirão Branco após cassação de prefeito e vice",
+    "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/06/justica-eleitoral-determina-nova-eleicao-e-recontagem-de-votos-em-ribeirao-branco-apos-cassacao-de-prefeito-e-vice.ghtml",
+    "image": "https://s2-g1.glbimg.com/LUCFi_zPUnj-0BYCloL2fRBhODg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/X/B5vxPhR8u3U1otMrRaTA/whatsapp-image-2026-11-27-at-17.56.13.jpg"
+  },
+  {
+    "site": "UOL",
+    "title": "Supremo entrega mais anéis no acordão de 2027",
+    "url": "https://www1.folha.uol.com.br/poder/2026/12/supremo-entrega-mais-aneis-no-acordao-de-2027.shtml",
+    "image": "https://f.i.uol.com.br/fotografia/2026/09/16/17895900136aaaf9fd82434_1789590013_3x2_rt.jpg"
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Popó nocauteia gêmeos Watson e Willou e mantém invencibilidade no FMS",
+    "url": "https://www.cnnbrasil.com.br/esportes/lutas/popo-nocauteia-gemeos-watson-e-willou-e-mantem-invencibilidade-no-fms/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/popo-gemeos-fms-e1796567251579.jpg?w=985&h=555&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Um agricultor de 58 anos foi multado em 1.500 euros após alterar um riacho na Irlanda com uma escavadeira para melhorar suas terras",
+    "url": "https://www.terra.com.br/planeta/um-agricultor-de-58-anos-foi-multado-em-1500-euros-apos-alterar-um-riacho-na-irlanda-com-uma-escavadeira-para-melhorar-suas-terras,b0b1f6db49563d215f90a0fe4c3c08a32pgq2c0y.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/1664699744-13662000.jpeg"
+  },
+  {
+    "site": "BBC",
+    "title": "Por que filho de Jango apoia tese de que ex-presidente foi envenenado, 50 anos após sua morte",
+    "url": "https://www.bbc.com/portuguese/articles/cm3wgl6zj2pvo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/6da0/live/ddc8de80-f043-11f1-bd18-4187ecd1a42d.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Caminhão tomba em curva e carga de temperos é espalhada pela BR-432 em Caracaraí",
+    "url": "https://g1.globo.com/rr/roraima/noticia/2026/12/06/caminhao-tomba-em-curva-e-carga-de-temperos-e-espalhada-pela-br-432-em-caracarai.ghtml",
+    "image": "https://s2-g1.glbimg.com/LeUOPoRx4mCbpm1zT9BtUXv95eg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/U/nA8JttQhmUhM29zns6Bw/caminhao-tombado.jpg"
+  },
+  {
+    "site": "UOL",
+    "title": "John Leguizamo fala sobre desafios de filmar \"A Odisseia\"",
+    "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/06/john-leguizamo-fala-sobre-desafios-de-filmar-a-odisseia.htm",
+    "image": ""
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Obra de Picasso desaparece de museu da UFJF, em MG; PF investiga caso",
+    "url": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/obra-de-picasso-desaparece-de-museu-da-ufjf-em-mg-pf-investiga-caso/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/OPERACAO-FIAT-LUX-2.png?w=1200&h=630&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Custou 1 milhão de dólares a mais: O pedido inusitado de Russell Crowe que mudou este clássico vencedor do Oscar",
+    "url": "https://www.terra.com.br/diversao/entre-telas/custou-1-milhao-de-dolares-a-mais-o-pedido-inusitado-de-russell-crowe-que-mudou-este-classico-vencedor-do-oscar,d50077e2ed36eaf4da1f4a0f7ee788b6ybw1zgv8.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/1027669669-784128ed0458007fa49f00f478aa9991.jpg"
+  },
+  {
+    "site": "BBC",
+    "title": "IA ajudou a solucionar 'grande mistério da matemática', mas quem fica com prêmio de US$ 1 milhão?",
+    "url": "https://www.bbc.com/portuguese/articles/cq20xk5gjmg7o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/fde7/live/8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Motociclista morre após colisão com BMW em Florianópolis; motorista recusou fazer bafômetro",
+    "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/06/motociclista-morre-colisao-bmw-florianopolis-motorista-recusou-fazer-bafometro.ghtml",
+    "image": "https://s2-g1.glbimg.com/kjH_ibFJtgLMwynK0t2XtQofs-Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/q/8FkxmXTneXV0cBndgUBw/whatsapp-image-2026-12-06-at-11.36.17.jpeg"
+  },
+  {
+    "site": "UOL",
+    "title": "Irã lança programa de habilitação de mulheres para condução de motocicletas",
+    "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/06/ira-lanca-programa-de-habilitacao-de-mulheres-para-conducao-de-motocicletas.htm",
+    "image": ""
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Polícia espanhola apreende 98 estatuetas de marfim de elefante",
+    "url": "https://www.cnnbrasil.com.br/internacional/policia-espanhola-apreende-98-estatuetas-de-marfim-de-elefante/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/04/35-IMG_6447.jpg?w=1200&h=630&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Futuro presidente do São Paulo faz pente fino por novo dirigente",
+    "url": "https://www.terra.com.br/esportes/sao-paulo/futuro-presidente-do-sao-paulo-faz-pente-fino-por-novo-dirigente,b8484cf794869c809810475eb4692906h39nflhv.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/2076364201-sampa02-610x400.jpg"
+  },
+  {
+    "site": "BBC",
     "title": "A nova onda de infecções por HIV na América Latina: 'Pensamos que é uma epidemia do passado e baixamos a guarda'",
     "url": "https://www.bbc.com/portuguese/articles/cw23jekdnmexo?at_medium=RSS&at_campaign=rss",
     "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/0580/live/6efada50-ed7b-11f1-b51d-fbf7c298adc7.jpg"
   },
   {
     "site": "G1",
-    "title": "DF tem a 2ª maior taxa de elucidação de homicídios do país; entenda como funciona o trabalho de investigação",
-    "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/06/df-tem-a-2a-maior-taxa-de-elucidacao-de-homicidios-do-pais-entenda-como-funciona-o-trabalho-de-investigacao.ghtml",
-    "image": "https://s2-g1.glbimg.com/DcmriflpUqjjjM_SwIlbQeeu_LQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/L/H/fFpFjySLKOZgCoWJj8AQ/homicidio-arniqueira-00016-frame-385.jpeg"
+    "title": "Quatro mortos em acidente de ônibus na BR-040 tinham entre 53 e 87 anos e eram de cidades da Zona da Mata e Vertentes",
+    "url": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/06/quatro-mortos-em-acidente-de-onibus-na-br-040-tinham-entre-53-e-87-anos-e-eram-de-cidades-da-zona-da-mata-e-vertentes.ghtml",
+    "image": "https://s2-g1.glbimg.com/1d3jcOThueNhlZ5acCsdt4bkaAQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/q/zlRpAkRX6GzSBGj63EOA/whatsapp-image-2026-12-05-at-08.57.45-1-.jpeg"
   },
   {
     "site": "UOL",
-    "title": "Irã ficará sem receita do petróleo até o fim de dezembro, diz chefe da CIA",
-    "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/06/ira-ficara-sem-receita-do-petroleo-ate-fim-de-dezembro-diz-chefe-da-cia.ghtm",
+    "title": "Verstappen vence GP de Abu Dhabi, última etapa do Mundial de F1 2026",
+    "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/06/verstappen-vence-gp-de-abu-dhabi-ultima-etapa-do-mundial-de-f1.htm",
     "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "CCXP 2026: anúncios de “Vought: A Origem” e “Frisco King” dominam 3º dia",
-    "url": "https://www.cnnbrasil.com.br/pop/ccxp-2026-anuncios-de-vought-a-origem-e-frisco-king-dominam-3o-dia/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/jensen-ackles-1.png?w=1200&h=630&crop=1"
+    "title": "Surto de vírus força adiamento de partida no Campeonato Holandês",
+    "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/surto-de-virus-forca-adiamento-de-partida-no-campeonato-holandes/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/excelsior-rotterdam-surto-virus-campeonato-holandes-e1796566535149.jpg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Antes do sucesso em Hollywood, Pedro Pascal precisou adotar outro nome para conseguir trabalho: \"Tentavam me impedir\"",
-    "url": "https://www.terra.com.br/diversao/entre-telas/antes-do-sucesso-em-hollywood-pedro-pascal-precisou-adotar-outro-nome-para-conseguir-trabalho-tentavam-me-impedir,1eeb6c02bc0d9512f64abd9020a05a1apwbt4fws.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/284441492-a3c36445d620397bbc69f364fbeb3b25.jpg"
+    "title": "PSOL decide se manter na base aliada a Lula no Congresso, após discordâncias em ajuste fiscal",
+    "url": "https://www.terra.com.br/noticias/brasil/politica/psol-decide-se-manter-na-base-aliada-a-lula-no-congresso-apos-discordancias-em-ajuste-fiscal,3285966157e69d4ef14ef64c87a081bbl1kxj4r7.html",
+    "image": "https://s1.trrsf.com/update-1698692222/fe/zaz-mod-t360-icons/svg/logos/terra-16x9-borda.png"
   },
   {
     "site": "BBC",
@@ -37,57 +157,27 @@
   },
   {
     "site": "G1",
-    "title": "Grêmio x Palmeiras: veja como serão o transporte, a previsão do tempo e os horários do jogo neste domingo",
-    "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/06/gremio-x-palmeiras-veja-como-serao-o-transporte-a-previsao-do-tempo-e-os-horarios-do-jogo-neste-domingo.ghtml",
-    "image": "https://s2-g1.glbimg.com/J2odiPrVHF8YF2lRcCNZa2di-Vo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/9/h/agjhZCSdm3VjVe8GK7Pg/whatsapp-image-2024-09-29-at-15.03.49.jpeg"
+    "title": "Resultado Mega-Sena 3095: 26 apostas do PI acertam a quadra; veja cidades",
+    "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/06/resultado-mega-sena-3095-26.ghtml",
+    "image": "https://s2-g1.glbimg.com/PiWlLi5ewKcoHIeUBaB5eWHX9Yg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/n/hYlvhFRMWHYN7QY4XkQg/edicao-imagens-g1-45-.png"
   },
   {
     "site": "UOL",
-    "title": "Candidata a miss é encontrada morta dentro de apartamento em Fortaleza",
-    "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/06/candidata-a-miss-e-encontrada-morta-em-fortaleza.ghtm",
+    "title": "STF forma maioria para validar Lei da Dosimetria, que beneficia Bolsonaro, após voto de Dino",
+    "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/06/stf-forma-maioria-para-validar-lei-da-dosimetria-que-beneficia-bolsonaro-apos-voto-de-dino.htm",
     "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "Cidade do Pará tem mais de 400 internações por fumaça; 42 nas últimas 24h",
-    "url": "https://www.cnnbrasil.com.br/nacional/norte/pa/cidade-do-para-tem-mais-de-400-internacoes-por-fumaca-42-nas-ultimas-24h/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Op-Para-Oeste-2026-118.jpg.jpeg?w=1200&h=630&crop=1"
+    "title": "França reduzirá pela metade vistos de turistas para russos em 2027",
+    "url": "https://www.cnnbrasil.com.br/internacional/franca-reduzira-pela-metade-vistos-de-turistas-para-russos-em-2027/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2020/11/17495_E777F2FD6B62BF6F.jpg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Priscila Senna, Calcinha Preta, Pablo e Andrielly Souza levam multidão ao Polo Caruaru",
-    "url": "https://www.terra.com.br/diversao/priscila-senna-calcinha-preta-pablo-e-andrielly-souza-levam-multidao-ao-polo-caruaru,b89c5f0816dddbd2b796deb9b2061348sdsl0tlw.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/360455014-1796499996843-ziloin.webp"
-  },
-  {
-    "site": "BBC",
-    "title": "O que é 'a criança que se afoga', um dos experimentos mentais mais influentes da filosofia contemporânea",
-    "url": "https://www.bbc.com/portuguese/articles/cx4gn883j4qno?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/7262/live/f006c3f0-6a4c-11f1-9742-4f68b41a569d.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "Escala 5x2: como pequenos negócios podem se adaptar sem aumentar custos",
-    "url": "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/06/escala-5x2-como-pequenos-negocios-podem-se-adaptar.ghtml",
-    "image": "https://s2-g1.glbimg.com/cp_DtXsrSR1O50NDUahAvWrWKgY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/z/9dlXDfSIOIymlgCXcscA/captura-de-tela-2026-11-30-100226.png"
-  },
-  {
-    "site": "UOL",
-    "title": "The Strokes supera nostalgia indie em show com 'viva Lula' no Primavera Sound",
-    "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/the-strokes-supera-nostalgia-indie-em-show-com-viva-lula-no-primavera-sound.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/06/17965268636b14d30f40348_1796526863_3x2_rt.jpg"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Sem Sylvester Stallone, Samuel L. Jackson é ovacionado por fãs na CCXP 26",
-    "url": "https://www.cnnbrasil.com.br/pop/streaming/sem-sylvester-stallone-samuel-l-jackson-e-ovacionado-por-fas-na-ccxp-26/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/samuel-.-jackson.png?w=1200&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Gorillaz no Primavera Sound São Paulo: veja o provável setlist do show",
-    "url": "https://www.terra.com.br/diversao/musica/meu-sonora/rap-e-hip-hop/gorillaz-no-primavera-sound-sao-paulo-veja-o-provavel-setlist-do-show,777927e302d1af41477b21bd6ba187816wsg9ykj.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/1990706734-gorillaz-the-mountain-highest-peaks-cover-story-issue-19.jpg"
+    "title": "Denso vence e Roberta comemora: \"Muito orgulhosa do time\"",
+    "url": "https://www.terra.com.br/esportes/volei/denso-vence-e-roberta-comemora-muito-orgulhosa-do-time,9f69532141ccec67d812662b10cc636c6y5kiydb.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/1760711604-densovitoria04-6fpobq-610x400.jpg"
   },
   {
     "site": "BBC",
@@ -97,87 +187,27 @@
   },
   {
     "site": "G1",
-    "title": "Ex-morador em situação de rua de MG supera dependência química, vira fisiculturista e conquista título sul-americano",
-    "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/06/ex-morador-em-situacao-de-rua-de-mg-supera-dependencia-quimica-vira-fisiculturista-e-conquista-titulo-sul-americano.ghtml",
-    "image": "https://s2-g1.glbimg.com/f-FDjhDeURa2DiGKg2DQ6Mx75XY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/w/dxmhf6SiOADqbUYf3eRg/whatsapp-image-2026-12-05-at-11.24.18-4-.jpeg"
+    "title": "IMAGENS: Papais Noéis invadem cidades na Europa em homenagem a São Nicolau",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/06/imagens-papais-noeis-invadem-cidades-na-europa-em-homenagem-a-sao-nicolau.ghtml",
+    "image": "https://s2-g1.glbimg.com/qg-W1SABSlRQVAYQpVaGrM2ASeM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/H/rAnrejSpGeqKjmS4FzWw/2026-12-06t135456z-79962920-rc292padcv6q-rtrmadp-3-christmas-season-britain.jpg"
   },
   {
     "site": "UOL",
-    "title": "Surfista morre após ataque de tubarão em praia na Austrália",
-    "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/05/surfista-morre-apos-ataque-de-tubarao-em-praia-na-australia.ghtm",
-    "image": ""
+    "title": "Mulher perde R$ 3 mil no golpe do falso vendedor de carro em Apucarana",
+    "url": "https://tnonline.uol.com.br/noticias/apucarana/mulher-perde-r-3-mil-no-golpe-do-falso-vendedor-de-carro-em-apucarana-1179658",
+    "image": "https://cdn.tnonline.com.br/img/Artigo-Destaque/1170000/o-carro-estava-sendo-anunciado-na-internet-01179658-0-202612061126.jpg?xid=1881274"
   },
   {
     "site": "CNN Brasil",
-    "title": "Jensen Ackles leva fãs da CCXP26 à loucura na 1ª visita: ‘Obrigado, Brasil’",
-    "url": "https://www.cnnbrasil.com.br/pop/streaming/jensen-ackles-leva-fas-da-ccxp26-a-loucura-na-1a-visita-obrigado-brasil/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/jensen-ackles.png?w=1200&h=630&crop=1"
+    "title": "Thamires Nogueira, candidata a miss Ceará, morre aos 26 anos",
+    "url": "https://www.cnnbrasil.com.br/pop/celebridades/thamires-nogueira-candidata-a-miss-ceara-morre-aos-26-anos/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/thamires-nogueira-miss-e1796563845314.jpg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Europa define últimas vagas para Copa-2027 Feminina; Islândia faz história",
-    "url": "https://www.terra.com.br/esportes/futebol/internacional/europa-define-ultimas-vagas-para-copa-2027-feminina-islandia-faz-historia,dc1f70f7a729e4cc28c383fa177027a8lk32end6.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/1029234031-screenshot7-610x400.jpg"
-  },
-  {
-    "site": "BBC",
-    "title": "Brasil precisa de um Ministério do Idoso ou do Cuidado? Como governo Lula deve enfrentar o desafio do envelhecimento",
-    "url": "https://www.bbc.com/portuguese/articles/c84gnv3ww3zzo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/2810/live/e47d4190-eea3-11f1-99a1-253766e7ad8b.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "Aparador de pelos: como escolher um modelo que não machuca a pele",
-    "url": "https://g1.globo.com/guia/guia-de-compras/moda-e-beleza/cuidados/aparador-de-pelos-como-escolher-um-modelo-que-nao-machuca-a-pele.ghtml",
-    "image": "https://s2-g1.glbimg.com/QkSZAJGyECBNAyaSx_uEQ8VGSmM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/Q/zdFR4qRWKBl7bRrlTA8Q/pexels-danielcosma-34702982.jpg"
-  },
-  {
-    "site": "UOL",
-    "title": "Ed Sheeran faz show em São Paulo após crise na turnê com ato pró-Palestina",
-    "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/ed-sheeran-faz-show-em-sao-paulo-apos-crise-na-turne-com-ato-pro-palestina.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/05/17965229876b14c3eb7d611_1796522987_3x2_xl.jpg"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Governo prepara nova etapa do ajuste fiscal com corte de emendas",
-    "url": "https://www.cnnbrasil.com.br/economia/money/governo-prepara-nova-etapa-do-ajuste-fiscal-com-corte-de-emendas/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/LULA-e1793037197887.jpg?w=1200&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Samuel L. Jackson celebra parceria com Sylvester Stallone e revela cenas inéditas de Tulsa King e Frisco King na CCXP",
-    "url": "https://www.terra.com.br/diversao/entre-telas/samuel-l-jackson-celebra-parceria-com-sylvester-stallone-e-revela-cenas-ineditas-de-tulsa-king-e-frisco-king-na-ccxp,f0455597a96d9819432d58599d125c7066hr5xdz.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/539036133-5a6e56bb4f0d75d0032c4495a207ed1f.jpg"
-  },
-  {
-    "site": "BBC",
-    "title": "Como o desaparecimento de Agatha Christie se tornou seu maior mistério",
-    "url": "https://www.bbc.com/portuguese/articles/c6n4k285ez35o?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/e0cc/live/6fa96490-ee51-11f1-b874-cd6f22e3a956.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "De escravizada a dona de fortuna: conheça a história de Plácida de Passos",
-    "url": "https://g1.globo.com/go/goias/noticia/2026/12/06/de-escravizada-a-dona-de-fortuna-conheca-a-historia-de-placida-de-passos.ghtml",
-    "image": "https://s2-g1.glbimg.com/osdgQ-k3SbERpHFMn0wMHrU5we0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/N/4lABpuStGxYugX1hQs5w/imagens-g1-33-.png"
-  },
-  {
-    "site": "UOL",
-    "title": "Deputado José Rocha é encontrado após desaparecer em trilha na BA",
-    "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/05/deputado-desaparecido-bahia-trilha.ghtm",
-    "image": ""
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Operação resgata quase 400 animais silvestres no oeste da Bahia",
-    "url": "https://www.cnnbrasil.com.br/nacional/nordeste/ba/operacao-resgata-quase-400-animais-silvestres-no-oeste-da-bahia/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Design-sem-nome-7-1.jpg?w=1200&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "O que ninguém te contou sobre o romance de Virgínia e César Ramos: após novo flagra de beijo em boteco, influenciadora revela bastidores da relação. 'Ele tá super apaixonadinho'",
-    "url": "https://www.terra.com.br/diversao/gente/o-que-ninguem-te-contou-sobre-o-romance-de-virginia-e-cesar-ramos-apos-novo-flagra-de-beijo-em-boteco-influenciadora-revela-bastidores-da-relacao-ele-ta-super-apaixonadinho,acd0c76e4f80d87933f9f07e6bc84a6c0l1730tm.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/529421037-45578af7025b923d-1400x823-1.jpg"
+    "title": "Gabigol revela desejo de encerrar a carreira no Flamengo: \"O que aconteceu não é normal\"",
+    "url": "https://www.terra.com.br/esportes/gabigol-revela-desejo-de-encerrar-a-carreira-no-flamengo-o-que-aconteceu-nao-e-normal,10043fb1a7066b273097c2195fad5722icrdgc7o.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/1026915066-design-sem-nome-72.jpg"
   },
   {
     "site": "BBC",
@@ -187,116 +217,86 @@
   },
   {
     "site": "G1",
-    "title": "Fundação Casa: internações de adolescentes caem 50% em 10 anos",
-    "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/06/fundacao-casa-internacoes-de-adolescentes-caem-50percent-em-10-anos.ghtml",
-    "image": "https://s2-g1.glbimg.com/e_Ob6KpnbmxXY1a2ueEuGVZ1-AY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/6/i4rwd4RliqKssIHiKvoQ/lucas-arone-2026-01-29t095217.637.png"
+    "title": "Concessão prevê exploração das águas minerais de Caxambu e Cambuquira por 30 anos",
+    "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/06/concessao-preve-exploracao-das-aguas-minerais-de-caxambu-e-cambuquira-por-30-anos.ghtml",
+    "image": "https://s2-g1.glbimg.com/6cQm6kgep6D39_nReaMtubgfcik=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/U/S/EAyzxETAazvksKh12f1A/parquedasaguas.jpg"
   },
   {
     "site": "UOL",
-    "title": "O melhor conselho de Warren Buffett",
-    "url": "https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/o-melhor-conselho-de-warren-buffett.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/04/17964353136b136d719ba12_1796435313_3x2_rt.jpg"
+    "title": "STF tem maioria para validar lei de dosimetria que pode reduzir pena de Bolsonaro",
+    "url": "https://www1.folha.uol.com.br/poder/2026/12/stf-tem-maioria-para-validar-lei-de-dosimetria-que-pode-reduzir-pena-de-bolsonaro.shtml",
+    "image": "https://f.i.uol.com.br/fotografia/2026/02/02/17700604376980fa959c1c9_1770060437_3x2_rt.jpg"
   },
   {
     "site": "CNN Brasil",
-    "title": "Ataque a tiros deixa um morto e três feridos na Zona Norte de SP",
-    "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/ataque-a-tiros-deixa-um-morto-e-tres-feridos-na-zona-norte-de-sp/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/praca-zona-norte-ataque-tiros.jpeg?w=1200&h=611&crop=1"
+    "title": "Time Roger Federer vence time João Fonseca em jogo de exibição em São Paulo",
+    "url": "https://www.cnnbrasil.com.br/esportes/tenis/time-roger-federer-vence-time-joao-fonseca-em-jogo-de-exibicao-em-sao-paulo/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/joao-fonseca-roger-federer.webp?w=659&h=449&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Áudio de Thiago Silva vaza em grupo do Fluminense e gera atrito no elenco",
-    "url": "https://www.terra.com.br/esportes/fluminense/audio-de-thiago-silva-vaza-em-grupo-do-fluminense-e-gera-atrito-no-elenco,352731232f45a5936e3a4f65258494f5gybc5pbm.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/164422000-553893925661a7f24b1edo-1-610x400.jpg"
+    "title": "Abel Ferreira x Renato Portaluppi: veja o retrospecto de confronto entre os dois",
+    "url": "https://www.terra.com.br/esportes/futebol/abel-ferreira-x-renato-portaluppi-veja-o-retrospecto-de-confronto-entre-os-dois,f00a0b750d69a778f67ce32ec82ca93ecu28mdy0.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/692884617-renato-abel.png"
   },
   {
     "site": "BBC",
-    "title": "O experimento que tentou criar um 'supercão' — e por que fracassou",
-    "url": "https://www.bbc.com/portuguese/articles/c37029d7qkr2o?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/9300/live/7ac342e0-c2a7-11f1-861c-5f95363279e3.jpg"
+    "title": "Brasil precisa de um Ministério do Idoso ou do Cuidado? Como governo Lula deve enfrentar o desafio do envelhecimento",
+    "url": "https://www.bbc.com/portuguese/articles/c84gnv3ww3zzo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/2810/live/e47d4190-eea3-11f1-99a1-253766e7ad8b.jpg"
   },
   {
     "site": "G1",
-    "title": "Como nasce um navio? Rotina inclui mais de 500 trabalhadores no RS e tem prazo de até cinco anos",
-    "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/06/como-nasce-um-navio-rotina-inclui-mais-de-500-trabalhadores-no-rs-e-tem-prazo-de-ate-cinco-anos.ghtml",
-    "image": "https://s2-g1.glbimg.com/Hdmih9m9ddZQIErypKR6IQEkW3Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/E/zgAImsTymtZDQdKpjWww/g1-2026-12-03t201421.074.jpg"
+    "title": "Esporotricose: o que fazer ao detectar doença em gatos ou em humanos",
+    "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/06/esporotricose-o-que-fazer-ao-detectar-doenca-em-gatos-ou-em-humanos.ghtml",
+    "image": "https://s2-g1.glbimg.com/_b3RmfS3kh1FzTFJf6T7kFH-dmY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/3/lg7sAcSVueyIxOJhGmHA/whatsapp-image-2026-04-28-at-10.51.33.jpeg"
   },
   {
     "site": "UOL",
-    "title": "Lula prometeu aprofundar e consolidar o Mercosul em programa de governo",
-    "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-prometeu-aprofundar-e-consolidar-o-mercosul-em-programa-de-governo.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/05/17964909276b1446afb0a44_1796490927_3x2_rt.jpg"
+    "title": "PSOL decide se manter na base aliada a Lula no Congresso, após discordâncias em ajuste fiscal",
+    "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/06/psol-decide-se-manter-na-base-aliada-a-lula-no-congresso-apos-discordancias-em-ajuste-fiscal.htm",
+    "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "Caso Havan: regra muda no meio do jogo e gera insegurança, diz especialista",
-    "url": "https://www.cnnbrasil.com.br/nacional/nordeste/ma/caso-havan-regra-muda-no-meio-do-jogo-e-gera-inseguranca-diz-especialista/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/HYvKvykWIAAWdTO.jpg?w=1200&h=630&crop=1"
+    "title": "Inflação e guerra tornam alimentação básica um luxo na capital do Sudão",
+    "url": "https://www.cnnbrasil.com.br/internacional/inflacao-e-guerra-tornam-alimentacao-basica-um-luxo-na-capital-do-sudao/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Dinheiro-sudao.jpg?w=960&h=540&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Fórmula E: Nissan apresenta pintura do GEN4 para a temporada 2027",
-    "url": "https://www.terra.com.br/esportes/automobilismo/formula-e-nissan-apresenta-pintura-do-gen4-para-a-temporada-2027,e7444819cf709c0ff76a82960bdc07669p8tdkof.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/nissan-1jewkgscvftbp.png"
+    "title": "Bruninho celebra encontro com Roger Federer",
+    "url": "https://www.terra.com.br/esportes/volei/bruninho-celebra-encontro-com-roger-federer,970b2bae6d91cc239a5615c86e2d975d2sss60ox.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/1317280974-federerbruninho2-arhxxv-610x400.jpg"
   },
   {
     "site": "BBC",
-    "title": "Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares",
-    "url": "https://www.bbc.com/portuguese/articles/cmlywdjn8j5wo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/5d2f/live/43a0cc00-ed64-11f1-99b6-a35a62fa4264.png"
+    "title": "Como o desaparecimento de Agatha Christie se tornou seu maior mistério",
+    "url": "https://www.bbc.com/portuguese/articles/c6n4k285ez35o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/e0cc/live/6fa96490-ee51-11f1-b874-cd6f22e3a956.jpg"
   },
   {
     "site": "G1",
-    "title": "Previsão do tempo hoje para Brasília (DF): sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-    "url": "https://g1.globo.com/df/distrito-federal/previsao-do-tempo/noticia/2026/12/06/previsao-do-tempo-hoje-para-brasilia-df-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
-    "image": "https://s2-g1.glbimg.com/q_TmbU0kGb3NBqTl7Vo0bEtJdZk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/x/Z2XCrjSKSDpUENdbzNDg/previsao-tempo-bras-lia-20261206-011755.jpeg"
+    "title": "VÍDEOS: Jornal do Acre 2ª Edição deste sábado, 5 de dezembro de 2026",
+    "url": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-deste-sabado-5-de-dezembro-de-2026.ghtml",
+    "image": "https://s2-g1.glbimg.com/uIlQX_W_SczVkKpSkSMIVGdJBiI=/s01.video.glbimg.com/deo/vi/19/24/15312419"
   },
   {
     "site": "UOL",
-    "title": "Lula coloca possíveis presidenciáveis no governo e terá de administrar disputa por sucessão",
-    "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-coloca-possiveis-presidenciaveis-no-governo-e-tera-de-administrar-disputa-por-sucessao.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/11/05/17939196196aed0a831dea6_1793919619_3x2_rt.jpg"
+    "title": "Brasileiro morre em colisão na Irlanda e família faz vaquinha para traslado",
+    "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/06/brasileiro-morre-em-colisao-na-irlanda-e-familia-faz-vaquinha-para-traslado.ghtm",
+    "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "Renato vê Palmeiras superior, mas aponta “algo a mais” do Grêmio para final",
-    "url": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/renato-ve-palmeiras-superior-mas-aponta-algo-a-mais-do-gremio-para-final/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/renato-gaucho-abel-ferreira-gremio-palmeiras-final-3-e1796514681580.jpg?w=1200&h=630&crop=1"
+    "title": "Inmet emite alerta para tempestade e ventos de até 100 km/h em SP",
+    "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/inmet-emite-alerta-para-tempestade-e-ventos-de-ate-100-km-h-em-sp/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/OPERACAO-FIAT-LUX-1-1.png?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Grêmio x Palmeiras: prováveis escalações, arbitragem e onde assistir",
-    "url": "https://www.terra.com.br/esportes/futebol/copa-do-brasil/gremio-x-palmeiras-provaveis-escalacoes-arbitragem-e-onde-assistir,5c98b86a0ba0a6aa9483558c8e3aedecv73bl16z.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/1394528623-design-sem-nome202612052315450000.png"
-  },
-  {
-    "site": "BBC",
-    "title": "Como você pode desenvolver alergias depois de adulto",
-    "url": "https://www.bbc.com/portuguese/articles/cwm25jv1r3vdo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/1e91/live/3e759010-eefb-11f1-a5b4-fff2d6983830.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "Previsão do tempo hoje para Goiânia (GO): sol com algumas nuvens; chove rápido durante o dia e à noite",
-    "url": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/06/previsao-do-tempo-hoje-para-goiania-go-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-    "image": "https://s2-g1.glbimg.com/vFSFEWCFZyHBySqx-Joq1un3gQk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/u/RKniUkTzK9FYObAf33Sw/previsao-tempo-goi-nia-20261206-011724.jpeg"
-  },
-  {
-    "site": "UOL",
-    "title": "Discurso do Lula no Mercosul sinaliza para base de Milei na Argentina, diz especialista",
-    "url": "https://www1.folha.uol.com.br/mundo/2026/12/discurso-do-lula-no-mercosul-sinaliza-para-base-de-milei-na-argentina-diz-especialista.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/05/17965130456b149d152f32f_1796513045_3x2_rt.jpg"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Lei proíbe venda de mamadeiras e chupetas com composto químico; entenda",
-    "url": "https://www.cnnbrasil.com.br/saude/lei-proibe-venda-de-mamadeiras-e-chupetas-com-composto-quimico-entenda/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/baby-formula-with-mom-baby-background.jpg?w=1200&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "\"Não parece uma ideia tão ruim agora\": Aos 63 anos, Quentin Tarantino indica que pode quebrar regra de aposentadoria",
-    "url": "https://www.terra.com.br/diversao/entre-telas/nao-parece-uma-ideia-tao-ruim-agora-aos-63-anos-quentin-tarantino-indica-que-pode-quebrar-regra-de-aposentadoria,638d8d2be80af6a617c7324254e58315r184ev2i.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/77167782-19ada27783325e1317dbe42bb048ee9f.jpg"
+    "title": "Virada, Lopez e centrais voando: como foi Osaka 3 x 2 JTEKT",
+    "url": "https://www.terra.com.br/esportes/volei/virada-lopez-e-centrais-voando-como-foi-osaka-3-x-2-jtekt,38d4c8408d706fdb13c064a16755856cgunh729h.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/431505000-osakavitoriajtekt-j7sl7s-610x400.jpg"
   }
 ]
