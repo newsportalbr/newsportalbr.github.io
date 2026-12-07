@@ -1,63 +1,93 @@
 [
   {
     "site": "BBC",
+    "title": "Eisenkot anuncia que está preparado para formar novo governo em Israel e substituir Netanyahu como premiê",
+    "url": "https://www.bbc.com/portuguese/articles/ck7v2qev3jvpo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/bb9c/live/3f1af400-f1bd-11f1-9630-09b3bd638639.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Primavera Sound SP fecha com Gorillaz hipnótico, estreia de Yung Lean e festa sob forte chuva",
+    "url": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/07/primavera-sound-sp-fecha-com-gorillaz-hipnotico-estreia-de-yung-lean-e-festa-sob-forte-chuva.ghtml",
+    "image": "https://s2-g1.glbimg.com/ddGrw5etWrLB_FuuF1AFHc0-YJg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/r/aL4JeERT68p0DVYPyB8A/gorillaz-the-mountain-press-image-800x450.jpg"
+  },
+  {
+    "site": "UOL",
+    "title": "Ataques a comunidades na Nigéria deixam 98 mortos e 11 desaparecidos",
+    "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/07/ataques-a-comunidades-na-nigeria-deixam-98-mortos-e-11-desaparecidos.ghtm",
+    "image": ""
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Índia emite alerta para vírus Nipah após pessoas passarem mal com bebida",
+    "url": "https://www.cnnbrasil.com.br/internacional/india-emite-alerta-para-virus-nipah-apos-pessoas-passarem-mal-com-bebida/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/01/virus-nipah-2.jpg?w=1200&h=630&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Andreas Pereira encerra trauma e celebra títulos no Palmeiras: \"é um sonho\"",
+    "url": "https://www.terra.com.br/esportes/palmeiras/andreas-pereira-encerra-trauma-e-celebra-titulos-no-palmeiras-e-um-sonho,d455a7dcbad6c8edc518b82dbad2fd0bif3fip0s.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/07/1498258786-2026-copa-do-brasil-palmeiras-andreas-pereira.jpg"
+  },
+  {
+    "site": "BBC",
     "title": "O que pode mudar para imigrantes na Espanha com vitória da direita nas eleições",
     "url": "https://www.bbc.com/portuguese/articles/cm15e0j214xyo?at_medium=RSS&at_campaign=rss",
     "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/9235/live/1fda6ea0-ef5a-11f1-8981-7532b4bad465.jpg"
   },
   {
     "site": "G1",
-    "title": "Árvore de Natal da Enseada de Botafogo é inaugurada neste domingo",
-    "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/06/arvore-de-natal-da-enseada-de-botafogo-e-inaugurada-neste-domingo.ghtml",
-    "image": "https://s2-g1.glbimg.com/rjv-57qw5teInl7c2Qd52gcDAUA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/U/8xPXlTSsAlg04RV1hQ0g/montagem-horizontal-1200px-32-.jpg"
+    "title": "O que se sabe sobre o caso da candidata aprovada em concurso que foi impedida de tomar posse no RS",
+    "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/07/o-que-se-sabe-candidata-concurso-impedida-tomar-posse-rs.ghtml",
+    "image": "https://s2-g1.glbimg.com/r417YFT5pB8ObO-q1RKg19kNlrM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/8/1nSUXuTmmZA0Bt0etECw/g1-21-.jpg"
   },
   {
     "site": "UOL",
-    "title": "Walter Salles estuda o mito por trás de Sócrates, ídolo do futebol durante a ditadura",
-    "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/walter-salles-estuda-o-mito-por-tras-de-socrates-idolo-do-futebol-durante-a-ditadura.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/05/17965259496b14cf7d2a6cd_1796525949_3x2_rt.jpg"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Netanyahu diz que governo de Eisenkot é controlado por “inimigos do Estado”",
-    "url": "https://www.cnnbrasil.com.br/internacional/netanyahu-diz-que-governo-de-eisenkot-e-controlado-por-inimigos-do-estado/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/Primeiro-ministro-de-Israel-Benjamin-Netanyahu-em-pronunciamento.jpg?w=960&h=540&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Paulinho tem 'inflamações persistentes' na perna e vai desfalcar o Palmeiras no Intercontinental",
-    "url": "https://www.terra.com.br/esportes/palmeiras/paulinho-tem-inflamacoes-persistentes-na-perna-e-vai-desfalcar-o-palmeiras-no-intercontinental,d24508823b973937ccd8f33d3ad19ff9lrbisjvt.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/1337966310-nd6idmnnrjal7gfnix4ja4qtnq.jpeg"
-  },
-  {
-    "site": "BBC",
-    "title": "Opositor de Netanyahu, Gadi Eisenkot afirma ter conseguido acordo para formar novo governo em Israel",
-    "url": "https://www.bbc.com/portuguese/articles/ck7v2qev3jvpo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/bb9c/live/3f1af400-f1bd-11f1-9630-09b3bd638639.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "6 fatos sobre Gadi Eisenkot, ex-general que pode tirar Netanyahu do poder em Israel",
-    "url": "https://g1.globo.com/mundo/noticia/2026/12/06/6-fatos-sobre-gadi-eisenkot-ex-general-que-pode-tirar-netanyahu-do-poder-em-israel.ghtml",
-    "image": "https://s2-g1.glbimg.com/d2cTS2sTYgXYXkNYS3-UkV6rnlo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/b/RgvbzCSoedNd42lW4zEA/2026-11-07t195302z-326741202-rc2zboa2w47e-rtrmadp-3-israel-election.jpg"
-  },
-  {
-    "site": "UOL",
-    "title": "Fumaça de incêndios atinge área urbana de Macapá, dizem bombeiros",
-    "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/06/amapa-incendios.ghtm",
+    "title": "Paquistão acusa Índia por ataque que matou 8 reféns em mina",
+    "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/07/paquistao-acusa-india-por-ataque-que-matou-8-refens-em-mina.ghtm",
     "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "Apoio de partidos árabes pode tirar Netanyahu do poder, diz especialista",
-    "url": "https://www.cnnbrasil.com.br/internacional/apoio-de-partidos-arabes-pode-tirar-netanyahu-do-poder-diz-especialista/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2025binary_LYNXMPEL9P0C0-BASEIMAGE.jpg?w=800&h=533&crop=1"
+    "title": "Paulo Dantas renuncia ao governo de Alagoas a um mês do fim do mandato",
+    "url": "https://www.cnnbrasil.com.br/politica/paulo-dantas-renuncia-ao-governo-de-alagoas-a-um-mes-do-fim-do-mandato/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/06/WhatsApp-Image-2024-06-13-at-20.06.00.jpeg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Grêmio perde para o Palmeiras e fica com o vice da Copa do Brasil",
-    "url": "https://www.terra.com.br/esportes/gremio-perde-para-o-palmeiras-e-fica-com-o-vice-da-copa-do-brasil,04fc0d946104fe9acadd77f589bbbc4ct01j6bqp.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/100053609-556938040445b46b5f497k-1024x683.jpg"
+    "title": "Maduro? Filho de Sandy e Lucas Lima teve reação impressionante ao ver fã dizer que torcia para o casal reatar",
+    "url": "https://www.terra.com.br/diversao/gente/maduro-filho-de-sandy-e-lucas-lima-teve-reacao-impressionante-ao-ver-fa-dizer-que-torcia-para-o-casal-reatar,8af058f1a0252bd6a28ac1009d19b710d920j8w4.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/07/1758718493-sandy-lucas-lima-e-o-filho-theo.jpg"
+  },
+  {
+    "site": "BBC",
+    "title": "9 momentos da cultura pop que definiram 2026",
+    "url": "https://www.bbc.com/portuguese/articles/cq5y1w51exn9o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/af4d/live/c8299b10-d9f9-11f1-84c1-dbcae60402d7.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "DER-DF faz leilão de motos, carros e caminhonetes; veja datas e saiba como participar",
+    "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/07/der-df-faz-leilao-de-motos-carros-e-caminhonetes-veja-datas-e-saiba-como-participar.ghtml",
+    "image": "https://s2-g1.glbimg.com/Fsd8yYffat77HAKbhwrBf4IvQ90=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/e/OrUor8QSALmXNoBhFAEw/der-df.png"
+  },
+  {
+    "site": "UOL",
+    "title": "Houthis atingem arranha-céu em Riad após ameaça de ataque",
+    "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/07/houthis-atingem-arranha-ceu-em-riad-apos-ameaca-de-ataque.ghtm",
+    "image": ""
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "CCXP 26 encerra com “Avenida Brasil 2”, “Harry Potter” e anúncios para 2027",
+    "url": "https://www.cnnbrasil.com.br/pop/ccxp-26-encerra-com-avenida-brasil-2-harry-potter-e-anuncios-para-2027/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/ultimo-dia-ccxp-26.png?w=1200&h=630&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Quarto 'pequenininho' do filho de Sabrina Sato e Nicolas Prattes chama atenção por cores e mistura de estampas. Veja fotos do cômodo!",
+    "url": "https://www.terra.com.br/diversao/tv/quarto-pequenininho-do-filho-de-sabrina-sato-e-nicolas-prattes-chama-atencao-por-cores-e-mistura-de-estampas-veja-fotos-do-comodo,ef579157eafe359cfceff461ba7934cbl6uckca5.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/07/1319698372-46224bf4123b058f-1400x823-2.jpg"
   },
   {
     "site": "BBC",
@@ -67,27 +97,27 @@
   },
   {
     "site": "G1",
-    "title": "Homem é morto a facadas durante discussão no interior do Tocantins",
-    "url": "https://g1.globo.com/to/tocantins/noticia/2026/12/06/homem-e-morto-a-facadas-durante-discussao-no-interior-do-tocantins.ghtml",
-    "image": "https://s2-g1.glbimg.com/7wohoWSZ87XTesmvj8VWf6bE6vw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/D/B/Q7HNqSQyKgSwQLz7ug4w/carropngpng.png"
+    "title": "Deputado do DF cobra regras para que PMs de folga não andem armados ao beber",
+    "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/07/deputado-do-df-cobra-regras-para-que-pms-de-folga-nao-andem-armados-ao-beber.ghtml",
+    "image": "https://s2-g1.glbimg.com/CYl02QxnN5pzd9-pcOxlDIsuba4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/t/4Tv6BmSPKojrHeLhE2zg/imagens-g1-2026-11-11t092114.790.png"
   },
   {
     "site": "UOL",
-    "title": "Trabuco prepara time de transição com Felipe Salto e quer procuradora na equipe",
-    "url": "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-prepara-time-de-transicao-com-felipe-salto-e-quer-procuradora-na-equipe.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/11/20/17951942186b007d6adb1b2_1795194218_3x2_rt.jpg"
+    "title": "Piloto que lançou panfletos em Cuba diz estar vivo após desaparecer em suposta queda de avião",
+    "url": "https://www1.folha.uol.com.br/mundo/2026/12/piloto-que-lancou-panfletos-em-cuba-diz-estar-vivo-apos-desaparecer-em-suposta-queda-de-aviao.shtml",
+    "image": "https://f.i.uol.com.br/fotografia/2026/12/07/17966200806b163f301e8ab_1796620080_3x2_lg.jpg"
   },
   {
     "site": "CNN Brasil",
-    "title": "Etapa da Fórmula Truck é cancelada no RS após tempestade ‘varrer’ autódromo",
-    "url": "https://www.cnnbrasil.com.br/nacional/sul/rs/etapa-da-formula-truck-e-cancelada-no-rs-apos-tempestade-varrer-autodromo/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/truck-formula-e1796597522181.jpeg?w=1020&h=630&crop=1"
+    "title": "CCXP 26: série de “Harry Potter” terá cenas inéditas que não estão no livro",
+    "url": "https://www.cnnbrasil.com.br/pop/streaming/ccxp-26-serie-de-harry-potter-tera-cenas-ineditas-que-nao-estao-no-livro/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/03/harry-potter.png?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Trump volta a disparar contra o FED e pede 'corte gigantesco' às vésperas de decisão sobre juros",
-    "url": "https://www.terra.com.br/economia/trump-volta-a-disparar-contra-o-fed-e-pede-corte-gigantesco-as-vesperas-de-decisao-sobre-juros,6c894b76f806317f14d17538c805a62c0mi66oj2.html",
-    "image": "https://s1.trrsf.com/update-1698692222/fe/zaz-mod-t360-icons/svg/logos/terra-16x9-borda.png"
+    "title": "Renato Portaluppi: adia decisão sobre renovação com o Grêmio: \"quero meu chopinho\"",
+    "url": "https://www.terra.com.br/esportes/gremio/renato-portaluppi-adia-decisao-sobre-renovacao-com-o-gremio-quero-meu-chopinho,00dabf2e2b17441ac584a099cf982fe34kcxq2kd.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/07/18633990-2026-copa-do-brasil-gremio-presidente-odorico-roman-tecnico-renato-portaluppi.jpg"
   },
   {
     "site": "BBC",
@@ -97,27 +127,27 @@
   },
   {
     "site": "G1",
-    "title": "Jovem e adolescente morrem após picape se partir ao meio em batida contra caminhão",
-    "url": "https://g1.globo.com/go/goias/transito/noticia/2026/12/06/jovem-e-adolescente-morrem-apos-picape-se-partir-ao-meio-em-batida-contra-caminhao.ghtml",
-    "image": "https://s2-g1.glbimg.com/NnVfX0S2v7wRFys-hY8dNizgQio=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/a/QJj0YWRuiMDzJprc894g/co-57-.jpg"
+    "title": "Folhas de morango podem ajudar a proteger neurônios afetados pelo Parkinson, mostra estudo",
+    "url": "https://g1.globo.com/saude/noticia/2026/12/07/folhas-de-morango-podem-ajudar-a-proteger-neuronios-afetados-pelo-parkinson-mostra-estudo.ghtml",
+    "image": "https://s2-g1.glbimg.com/9B83OT2hCTwjLuzwB-9uACLafrw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/j/k4yo72Rq2TU09a2KtrJQ/imagem-cortada-67-.jpg"
   },
   {
     "site": "UOL",
-    "title": "Enxurrada arrasta veículos e deixa carro sobre caminhonete durante temporal no Paraná",
-    "url": "https://tnonline.uol.com.br/noticias/parana/enxurrada-arrasta-veiculos-e-deixa-carro-sobre-caminhonete-durante-temporal-no-parana-1179708",
-    "image": "https://cdn.tnonline.com.br/img/Artigo-Destaque/1170000/enxurrada-arrasta-veiculos-e-deixa-carro-sobre-cam-01179708-0-202612062024.jpg?xid=1881441"
+    "title": "Investigação de esfaqueamento leva à retirada de 109 animais nos EUA",
+    "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/07/investigacao-de-esfaqueamento-leva-a-retirada-de-109-animais-nos-eua.ghtm",
+    "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "Renato Gaúcho após vice da Copa do Brasil: “Quero jogar meu futevôlei”",
-    "url": "https://www.cnnbrasil.com.br/esportes/futebol/gremio/renato-gaucho-apos-vice-da-copa-do-brasil-quero-jogar-meu-futevolei/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/renato-gaucho-gremio-e1796598819605.jpg?w=1200&h=630&crop=1"
+    "title": "Fiscais da Fuvest acham óculos inteligente e celular escondido em banheiro",
+    "url": "https://www.cnnbrasil.com.br/educacao/fiscais-da-fuvest-acham-oculos-inteligente-e-celular-escondido-em-banheiro/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/03/fuvest-redacao.jpg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Prefeitura de Porto Alegre abre seleção com bolsa de R$ 2,5 mil para profissionais de nível superior",
-    "url": "https://www.terra.com.br/noticias/brasil/prefeitura-de-porto-alegre-abre-selecao-com-bolsa-de-r-25-mil-para-profissionais-de-nivel-superior,75e2faaa2d5db84f73148a1af441e474mi3kfsrj.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/487104815-663364291-prefeitura-porto-alegre-alex-rocha-pmpa-1024x683-1-1024x538.jpg"
+    "title": "Odorico Roman faz alerta e promete mudanças no Grêmio para 2027",
+    "url": "https://www.terra.com.br/esportes/gremio/odorico-roman-faz-alerta-e-promete-mudancas-no-gremio-para-2027,1b12e6c2ba9f58218d809e2234c6cf91gtnxl6m8.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/07/109924069-2026-copa-do-brasil-gremio-presidente-odorico-roman.jpg"
   },
   {
     "site": "BBC",
@@ -127,27 +157,27 @@
   },
   {
     "site": "G1",
-    "title": "Concurso da Guarda de Marituba: inscrições para 60 vagas terminam nesta terça, 8",
-    "url": "https://g1.globo.com/pa/para/noticia/2026/12/06/concurso-da-guarda-de-marituba-inscricoes-para-60-vagas-terminam-nesta-terca-8.ghtml",
-    "image": "https://s2-g1.glbimg.com/oW1UOAiPgnwk_1GOFbg3H9SnjMQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/b/KT6x4zShAvJNkBj3kF8Q/image-2026-12-06t195520.891.png"
+    "title": "Aparador de pelos: como escolher um modelo que não machuca a pele",
+    "url": "https://g1.globo.com/guia/guia-de-compras/moda-e-beleza/cuidados/aparador-de-pelos-como-escolher-um-modelo-que-nao-machuca-a-pele-1.ghtml",
+    "image": "https://s2-g1.glbimg.com/QkSZAJGyECBNAyaSx_uEQ8VGSmM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/Q/zdFR4qRWKBl7bRrlTA8Q/pexels-danielcosma-34702982.jpg"
   },
   {
     "site": "UOL",
-    "title": "Morre a atriz Marlyne Barrett, enfermeira em 'Chicago Med', aos 48 anos",
-    "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/morre-a-atriz-marlyne-barrett-enfermeira-em-chicago-med-aos-48-anos.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/06/17965986076b15eb4fae36f_1796598607_3x2_lg.jpg"
+    "title": "FBI investiga empresária ligada a chefe da Nvidia por lei de agentes",
+    "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/07/fbi-investiga-empresaria-ligada-a-chefe-da-nvidia-por-lei-de-agentes.ghtm",
+    "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "Republicanos mudam postura e avaliam impor limites a Trump",
-    "url": "https://www.cnnbrasil.com.br/internacional/republicanos-mudam-postura-e-avaliam-impor-limites-a-trump/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEM020H8-BASEIMAGE.jpg?w=800&h=533&crop=1"
+    "title": "Mulheres afegãs protestam em SP contra segregação imposta pelo Talibã",
+    "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/ativistas-afegas-protestam-em-sao-paulo-contra-apartheid-de-genero/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/mulheres-lutam-afganistao-e1796605903296.jpg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Mell Muzzillo quebra protocolo ao vivo durante a 'Dança dos Famosos': 'A gente não pode naturalizar'",
-    "url": "https://www.terra.com.br/diversao/tv/mell-muzzillo-quebra-protocolo-ao-vivo-durante-a-danca-dos-famosos-a-gente-nao-pode-naturalizar,109325ae73d97a2629264ffc61dae89f5t756h2i.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/807348244-luciano-huck-e-mell-muzzillo-na-danca-dos-famosos.jpg"
+    "title": "Matheus, da dupla com Kauan, leva garrafada no rosto durante show; assista",
+    "url": "https://www.terra.com.br/diversao/gente/matheus-da-dupla-com-kauan-leva-garrafada-no-rosto-durante-show-assista,3f4ff099e3cd3f33108811f2b30518620wz31q7g.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/07/161376784-matheus-da-dupla-com-kauan.jpg"
   },
   {
     "site": "BBC",
@@ -157,27 +187,27 @@
   },
   {
     "site": "G1",
-    "title": "Praia do Tombo, em Guarujá, hasteia Bandeira Azul pelo 17º ano seguido e amplia recorde",
-    "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/06/praia-do-tombo-em-guaruja-hasteia-bandeira-azul-pelo-17o-ano-seguido-e-amplia-recorde.ghtml",
-    "image": "https://s2-g1.glbimg.com/FhlNob5f5S0MzdEu4QN0YktQNVA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/o/n/Hld5wuQJChJ0KidOLfng/praia-do-tombo.jpg"
+    "title": "Ela apostou R$ 80 mil em uma marca de óculos e hoje fatura R$ 460 mil por mês",
+    "url": "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/07/ela-apostou-r-80-mil-em-uma-marca-de-oculos-e-hoje-fatura-r-460-mil-por-mes.ghtml",
+    "image": "https://s2-g1.glbimg.com/KkeKKh1VXMCNz9_t1uQs_Dce4HI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/4/MpZlmoSE2FCCjpQCDWKQ/captura-de-tela-2026-11-30-104844.png"
   },
   {
     "site": "UOL",
-    "title": "Palmeiras elabora plano para combater cansaço e vai de voo fretado ao Qatar",
-    "url": "https://www1.folha.uol.com.br/esporte/2026/12/palmeiras-elabora-plano-para-combater-cansaco-e-vai-de-voo-fretado-ao-qatar.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/06/17965965686b15e3580beae_1796596568_3x2_rt.jpg"
+    "title": "Gorillaz faz viagem multissensorial que vai do luto à festa em show no Primavera Sound",
+    "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/gorillaz-faz-viagem-multissensorial-que-vai-do-luto-a-festa-em-show-no-primavera-sound.shtml",
+    "image": "https://f.i.uol.com.br/fotografia/2026/12/07/17966161926b163000ddc5e_1796616192_3x2_rt.jpg"
   },
   {
     "site": "CNN Brasil",
-    "title": "Leila chega a 10 títulos no Palmeiras e mira taça no Catar: “Nosso bi”",
-    "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/leila-chega-a-10-titulos-no-palmeiras-e-mira-taca-no-catar-nosso-bi/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/leila-pereira-palmeiras-gremio-e1796596668345.jpg?w=1200&h=630&crop=1"
+    "title": "Novorizontino confirma jogos no Jorjão durante campanha na Série A de 2027",
+    "url": "https://www.cnnbrasil.com.br/esportes/futebol/novorizontino-confirma-jogos-no-jorjao-durante-campanha-na-serie-a-de-2027/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/09/Jorge-Ismael-de-Biasi-e1736953529464.jpg?w=904&h=507&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Renato evita falar sobre renovação, mas indica conversas por reforços",
-    "url": "https://www.terra.com.br/esportes/gremio/renato-evita-falar-sobre-renovacao-mas-indica-conversas-por-reforcos,2c7cc8b615ae66f56a5cdedc112bd54110i1y917.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/1376980649-556938103364692c2bfd2k-610x400.jpg"
+    "title": "Francis Amuzu aguarda proposta do Grêmio para ficar em 2027",
+    "url": "https://www.terra.com.br/esportes/gremio/francis-amuzu-aguarda-proposta-do-gremio-para-ficar-em-2027,50ba8562dde9ba7d9e1d39ed95477c63ikjuricu.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/07/1959505863-2026-copa-do-brasil-gremio-atacante-francis-amuzu.jpg"
   },
   {
     "site": "BBC",
@@ -187,27 +217,27 @@
   },
   {
     "site": "G1",
-    "title": "Médica brasileira ajuda a salvar banhista na Tailândia durante férias: 'Estava sem pulso, em parada cardiorrespiratória'",
-    "url": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/06/medica-brasileira-ajuda-a-salvar-banhista-na-tailandia-durante-ferias-estava-sem-pulso-em-parada-cardiorrespiratoria.ghtml",
-    "image": "https://s2-g1.glbimg.com/vKfZ19iMe_5d3DH1YtbXGDXWzNQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/E/e234ScQM66A030hkgTvg/dra.-melania-hoffmam-braga-coordenou-as-manobras-de-reanimacao-de-uma-vitima-de-afogamento-na-tailandia.png"
+    "title": "Marceneiro perde a visão, é forçado a trocar de profissão e passa a produzir lustres com milhares de peças de cristal, no Paraná",
+    "url": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/07/marceneiro-perde-a-visao-e-forcado-a-trocar-de-profissao-e-passa-a-produzir-lustres-com-milhares-de-pecas-de-cristal-no-parana.ghtml",
+    "image": "https://s2-g1.glbimg.com/wXFDK8_uPIttsSU9SqxIYNn_h8U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/h/xNFCRUSASFzQ8LMvdyHg/g1-8-.png"
   },
   {
     "site": "UOL",
-    "title": "'Disseram que eu era perdedor', afirma Abel Ferreira, campeão de novo",
-    "url": "https://www1.folha.uol.com.br/esporte/2026/12/disseram-que-eu-era-perdedor-afirma-abel-ferreira-campeao-de-novo.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/06/17965984846b15ead4a3f16_1796598484_3x2_rt.jpg"
+    "title": "?Call Boys?: Os garotos de programas e as madames paulistanas nos anos 1970",
+    "url": "https://mais.uol.com.br/v/17431550",
+    "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "Eisenkot inicia contagem regressiva para formar novo governo em Israel",
-    "url": "https://www.cnnbrasil.com.br/internacional/eisenkot-inicia-contagem-regressiva-para-formar-novo-governo-em-israel/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/Gadi-Eisenkot-em-comicio-eleitoral-e1795708986281.jpg?w=1200&h=630&crop=1"
+    "title": "Paulinho, do Palmeiras, confirma que está fora da Copa Intercontinental",
+    "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/paulinho-do-palmeiras-confirma-que-esta-fora-da-copa-intercontinental/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/paulinho_palmeiras-e1796603150850.jpg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Sesi Bauru embala, vence a quinta seguida, e assume a terceira posição da Superliga Masculina",
-    "url": "https://www.terra.com.br/esportes/volei/sesi-bauru-embala-vence-a-quinta-seguida-e-assume-a-terceira-posicao-da-superliga-masculina,f76f309e8a26343d5be9a6493273cc6a12joa48k.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/666219827-samuel-n-sesi-bauru-felipe-wiira-swy4nc-610x400.jpg"
+    "title": "Maju Coutinho chora no 'Fantástico' ao falar sobre gravidez: 'Tenho que confessar'",
+    "url": "https://www.terra.com.br/diversao/tv/maju-coutinho-chora-no-fantastico-ao-falar-sobre-gravidez-tenho-que-confessar,d6c23dde85a2113c9b98ae66d6ae69d83o0djk2q.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/07/93304183-maju-coutinho-no-fantastico.jpg"
   },
   {
     "site": "BBC",
@@ -217,27 +247,27 @@
   },
   {
     "site": "G1",
-    "title": "VÍDEO: mulher é resgatada por helicóptero após machucar o pé no Mestre Álvaro, na Serra",
-    "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/06/video-mulher-e-resgatada-por-helicoptero-apos-machucar-o-pe-no-mestre-alvaro-na-serra.ghtml",
-    "image": "https://s2-g1.glbimg.com/IRDwsPcPWhsuTltHNAiXp7zamNQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/6/WDHgCLS2elymFmuifGkA/thumb-fotos-2026-12-06t194900.704.jpg"
+    "title": "Porto Alegre cogita ter polícia municipal, mas prefeito cita falta de verba",
+    "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/07/porto-alegre-cogita-ter-policia-municipal-mas-prefeito-cita-falta-de-verba.ghtml",
+    "image": "https://s2-g1.glbimg.com/7i53qES0tpEr9mYrjxlpNYrIi7A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/a/IzzLSvRDAYxFAiPObrDw/g1-2026-12-04t160208.381.jpg"
   },
   {
     "site": "UOL",
-    "title": "Paulo Dantas renuncia ao governo de Alagoas para assumir vaga no TCE",
-    "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/06/governador-de-alagoas-renuncia.ghtm",
-    "image": ""
+    "title": "Participante de prova com lama em Atibaia ficou 5 dias na UTI com suspeita de lepstospirose",
+    "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/participante-de-prova-com-lama-em-atibaia-ficou-5-dias-na-uti-com-suspeita-de-lepstospirose.shtml",
+    "image": "https://f.i.uol.com.br/fotografia/2026/12/02/17961965706b0fc8daef084_1796196570_3x2_lg.jpg"
   },
   {
     "site": "CNN Brasil",
-    "title": "Real Betis vence Atlético de Madrid em jogo maluco de 11 gols por LaLiga",
-    "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/real-betis-vence-atletico-de-madrid-em-jogo-maluco-de-11-gols-por-laliga/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/real-betis-atletico-de-madrid-e1796596073423.jpeg?w=1200&h=630&crop=1"
+    "title": "River Plate goleia o Independiente por 6 a 1 e vai à final do Argentino",
+    "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/river-plate-goleia-o-independiente-por-6-a-1-e-vai-a-final-do-argentino/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/angel_correa_river-e1796602133341.jpg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Constrangomento? Reação de Cesar Ramos ao ver Virgínia dançando o pagode do bodysplash de vanilla faz web lembrar Vini Jr.: 'Vergonha alheia'",
-    "url": "https://www.terra.com.br/diversao/gente/constrangomento-reacao-de-cesar-ramos-ao-ver-virginia-dancando-o-pagode-do-bodysplash-de-vanilla-faz-web-lembrar-vini-jr-vergonha-alheia,cc281e837d52ddfb3c5f0b13944281ab94pw7y18.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/1886554304-8c6c7c84898b51e8-1400x823-3.jpg"
+    "title": "Abel Ferreira compara desafio do Palmeiras no Mundial a uma montanha do Everest",
+    "url": "https://www.terra.com.br/esportes/palmeiras/abel-ferreira-compara-desafio-do-palmeiras-no-mundial-a-uma-montanha-do-everest,3b71a8aa1fbd422e7a81b7d1a033e2a6777lyjn8.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/07/1617757490-2026-copa-do-brasil-palmeiras-tecnico-abel-ferreira-mundial-de-clubes.jpg"
   },
   {
     "site": "BBC",
@@ -247,56 +277,26 @@
   },
   {
     "site": "G1",
-    "title": "Chuva alaga mercado em Americana",
-    "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/06/chuva-alaga-mercado-em-americana.ghtml",
-    "image": "https://s2-g1.glbimg.com/FsDfuEUNkNxX0cPao80j_zqS7Zc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/e/DEJDBoQpaS3cKN99cnLQ/design-sem-nome-4-.png"
+    "title": "Menino superdotado aprendeu a ler sozinho aos 4 anos e fez curso de Harvard aos 6; conheça a história de Alvinho",
+    "url": "https://g1.globo.com/globo-reporter/noticia/2026/12/07/menino-superdotado-aprendeu-a-ler-sozinho-aos-4-anos-e-fez-curso-de-harvard-aos-6-conheca-a-historia-de-alvinho.ghtml",
+    "image": "https://s2-g1.glbimg.com/RtM8fGugNWR_F9gM8REPZXeK8ek=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/g/Kkjf7eT5aDkJ2EoLdiJw/superdotados-bl-1-finalizado-ve-frame-32776.jpeg"
   },
   {
     "site": "UOL",
-    "title": "STF valida dosimetria: bolsonaristas ainda querem anistia e PT vê 'retrocesso'",
-    "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/06/stf-valida-dosimetria-bolsonaristas-ainda-querem-anistia-e-pt-ve-retrocesso.htm",
+    "title": "Zelensky diz que se reuniria com Putin se Lula organizasse encontro",
+    "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/06/zelensky-encontro-putin-lula-entrevista.ghtm",
     "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "Flamengo x Palmeiras: veja onde CBF quer realizar a Supercopa 2027",
-    "url": "https://www.cnnbrasil.com.br/esportes/futebol/supercopa-do-brasil/flamengo-x-palmeiras-veja-onde-cbf-quer-realizar-a-supercopa-2027/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/02/Supercopa-2026-e1769963914593.jpg?w=1200&h=630&crop=1"
+    "title": "Novorizontino aposta em manutenção de Enderson para evitar “efeito ioiô”",
+    "url": "https://www.cnnbrasil.com.br/esportes/futebol/novorizontino-aposta-em-manutencao-de-enderson-para-evitar-efeito-ioio/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/enderson-moreira-novorizontino-e1796074733608.jpg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "STF valida dosimetria: bolsonaristas ainda querem anistia e PT vê 'retrocesso'",
-    "url": "https://www.terra.com.br/noticias/brasil/politica/stf-valida-dosimetria-bolsonaristas-ainda-querem-anistia-e-pt-ve-retrocesso,a11e4fb4666f538a34d71b34d48458f3ktik41cw.html",
-    "image": "https://s1.trrsf.com/update-1698692222/fe/zaz-mod-t360-icons/svg/logos/terra-16x9-borda.png"
-  },
-  {
-    "site": "BBC",
-    "title": "IA ajudou a solucionar 'grande mistério da matemática', mas quem fica com prêmio de US$ 1 milhão?",
-    "url": "https://www.bbc.com/portuguese/articles/cq20xk5gjmg7o?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/fde7/live/8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "Belo Horizonte tem nova Corte Real Momesca para o Carnaval de 2027",
-    "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/06/belo-horizonte-tem-nova-corte-real-momesca-para-o-carnaval-de-2027.ghtml",
-    "image": "https://s2-g1.glbimg.com/Q-8tkE4xEgM7CHwcDA0OtlhSsx4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/l/OQP1DqRESXqJ6zRXWv4A/card-29-eleicao-corte-0096-frame-4564.jpeg"
-  },
-  {
-    "site": "UOL",
-    "title": "Fifa apresenta Zanara, mascote da Copa do Mundo Feminina de 2027 no Brasil",
-    "url": "https://tnonline.uol.com.br/noticias/esportes/fifa-apresenta-zanara-mascote-da-copa-do-mundo-feminina-de-2027-no-brasil-1179706",
-    "image": "https://cdn.tnonline.com.br/img/Artigo-Destaque/1170000/fifa-apresenta-zanara-mascote-da-copa-do-mundo-fem-01179706-0-202612062002.jpg?xid=1881437"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Segunda fase da Fuvest está mais difícil que a do ano passado, diz diretor",
-    "url": "https://www.cnnbrasil.com.br/educacao/segunda-fase-da-fuvest-esta-mais-dificil-que-a-do-ano-passado-diz-diretor/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/09/usp_inscricoes_fuvest.jpg?w=1200&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Em jogo insano com viradas e gol no fim, Betis bate Atlético em Madri: 6 a 5",
-    "url": "https://www.terra.com.br/esportes/futebol/internacional/equipes/atletico-de-madrid/em-jogo-insano-com-viradas-e-gol-no-fim-betis-bate-atletico-em-madri-6-a-5,a7e80b0995edba04dee846ec9d9417d1l4uj8hct.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/06/74576294-atletico-de-madrid-v-real-betis-balompie-laliga-ea-sports-2026-27-2-610x400.jpg"
+    "title": "Tablet Lenovo Idea Tab tem tela de 11 polegadas com resolução 2.5K e taxa de 90 Hz",
+    "url": "https://www.terra.com.br/especiais/black-friday/tablet-lenovo-idea-tab-tem-tela-de-11-polegadas-com-resolucao-25k-e-taxa-de-90-hz,31afc394f4d3d986b11f0d7feb64ad62hiyrq4zo.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/07/61177545-054d9a3f0182a0cc4d346167ebc31a20c4815cf0e3235f4fad0b23f1fc41013a.jpg"
   }
 ]
