@@ -1,33 +1,273 @@
 [
   {
     "site": "BBC",
+    "title": "Margareth Menezes quer rever cachês milionários pagos por prefeituras por shows de música: 'Deve haver uma regulação'",
+    "url": "https://www.bbc.com/portuguese/articles/ckm2md2rdly6o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/edbb/live/beb68ae0-f57c-11f1-9aeb-93c1e64a38f2.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Perícia da PF acha bactérias, fungos e até canetas sem princípio ativo em emagrecedores contrabandeados do Paraguai",
+    "url": "https://g1.globo.com/saude/noticia/2026/12/12/pericia-da-pf-acha-bacterias-fungos-e-ate-canetas-sem-principio-ativo-em-emagrecedores-contrabandeados-do-paraguai.ghtml",
+    "image": "https://s2-g1.glbimg.com/CdK4P0Pm6FHJ2Q5kvrvZSFO7KQg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/R/usEPcZQYetU26gxe5sJA/1c1870ae-b4f6-4937-ba3f-f0b04e807b0e.png"
+  },
+  {
+    "site": "UOL",
+    "title": "'Obrigado por tudo', disse Milton Leite a empresário preso por elo com PCC",
+    "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/12/obrigado-por-tudo-disse-milton-leite-a-empresario-preso-por-elo-com-pcc.ghtm",
+    "image": ""
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Gás da Venezuela pode abastecer agro brasileiro com ureia mais barata",
+    "url": "https://www.cnnbrasil.com.br/agro/gas-da-venezuela-pode-abastecer-agro-brasileiro-com-ureia-mais-barata-2/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportAgribusinessNews/tagreuters.com2022binary_LYNXNPEI420T6-FILEDIMAGE.jpg?w=1200&h=630&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "A psicologia revela: aquelas pessoas que se mantêm constantemente ocupadas não costumam ser mais ambiciosas; muitas vezes, estão fugindo de uma versão de si mesmas com a qual ainda não se dispuseram a conviver",
+    "url": "https://www.terra.com.br/diversao/a-psicologia-revela-aquelas-pessoas-que-se-mantem-constantemente-ocupadas-nao-costumam-ser-mais-ambiciosas-muitas-vezes-estao-fugindo-de-uma-versao-de-si-mesmas-com-a-qual-ainda-nao-se-dispuseram-a-conviver,4ce2f52d6f5ee3df553b9929cf92f7d86rner7pr.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/12/1010497438-dbca269ed8c86edb-1400x823-1.jpg"
+  },
+  {
+    "site": "BBC",
+    "title": "Ministra da Cultuta responde às críticas de artistas: 'Sou aberta ao diálogo, não ao desrespeito'",
+    "url": "https://www.bbc.com/portuguese/watch/cvze7k39r9wwo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/b9f5/live/a6c06210-f5ce-11f1-978e-83646290e8e3.png"
+  },
+  {
+    "site": "G1",
+    "title": "Reforma tributária pode encarecer serviços e pressionar inflação de 2027, diz economista",
+    "url": "https://g1.globo.com/economia/noticia/2026/12/12/reforma-tributaria-pode-encarecer-servicos-e-pressionar-inflacao-de-2027-diz-economista.ghtml",
+    "image": "https://s2-g1.glbimg.com/rFI2JWUy2h0wF5AhhqLCnS1G2go=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/x/Gwrs1uTAAilUcSJ1JmZA/lula.jpg"
+  },
+  {
+    "site": "UOL",
+    "title": "Dieta ou exercício? Estudo mostra o que vale mais para a longevidade",
+    "url": "https://noticias.uol.com.br/colunas/rodrigo-ratier/2026/12/12/dieta-ou-exercicio-estudo-mostra-o-que-vale-mais-para-a-longevidade.htm",
+    "image": ""
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Dia da Cobertura Universal de Saúde: saiba tudo que o SUS oferece de graça",
+    "url": "https://www.cnnbrasil.com.br/saude/dia-da-cobertura-universal-de-saude-saiba-tudo-que-o-sus-oferece-de-graca/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/01/dsc8182_2-e1784634334364.jpg?w=1200&h=630&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Bom dia, 12 de dezembro de 2026: Silvio Santos, Marconi, Munch e BH, quando tudo ainda era uma tentativa",
+    "url": "https://www.terra.com.br/vida-e-estilo/saude/bom-dia-12-de-dezembro-de-2026-silvio-santos-marconi-munch-e-bh-quando-tudo-ainda-era-uma-tentativa,dc99bcd531a70da2875b0100e061c0aaaww5epip.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/12/183804399-12-de-dezembro.jpg"
+  },
+  {
+    "site": "BBC",
+    "title": "Congresso barra mais imposto para produtores rurais ricos e veta cortes em emendas parlamentares: como fica pacote fiscal de Lula",
+    "url": "https://www.bbc.com/portuguese/articles/ckqx51xllq2po?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/7642/live/daa71130-f58a-11f1-9a25-eb54c6bfc352.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Praia mais visitada por turistas estrangeiros no Rio, Copacabana lidera registros de roubos e furtos na orla, que terá controle de acesso",
+    "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/numeros-crimes-zona-sul-prefeitura.ghtml",
+    "image": "https://s2-g1.glbimg.com/fSzSHNY8lWAZCyrThdMobrUnjo4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/W/M/Enu1nOQdi05BGpnyjHmQ/bdrj-volta1.jpeg"
+  },
+  {
+    "site": "UOL",
+    "title": "Lula deve manter Messias na AGU até desfecho sobre futuro de Alcolumbre",
+    "url": "https://noticias.uol.com.br/colunas/marcela-mattos/2026/12/12/lula-deve-manter-messias-na-agu-ate-desfecho-sobre-futuro-de-alcolumbre.htm",
+    "image": ""
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Entenda como Kimi Antonelli superou marca histórica de Vettel na Fórmula 1",
+    "url": "https://www.cnnbrasil.com.br/esportes/automobilismo/por-que-kimi-antonelli-quebrou-o-recorde-de-sebastian-vettel-na-formula-1/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/antonelli_gp_mexico_3-e1793569663113.jpg?w=1066&h=600&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Apontado como affair de Virginia, César Ramos disputa Stock Car; saiba como ele está na disputa",
+    "url": "https://www.terra.com.br/diversao/gente/apontado-como-affair-de-virginia-cesar-ramos-disputa-stock-car-saiba-como-ele-esta-na-disputa,cb46c42f2870af61b075158b6e3eca6dx2o8et3g.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/11/10/cesar-ramos-stock-car-rl52i45n2jax.png"
+  },
+  {
+    "site": "BBC",
+    "title": "O que o governo brasileiro espera de Israel após queda de Netanyahu",
+    "url": "https://www.bbc.com/portuguese/articles/cmgrek8qdjq9o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/6948/live/2900adb0-f55d-11f1-a11e-7d1d67700488.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Vigilante de cofre em agência bancária é demitido por justa causa por uso excessivo do celular em Uberlândia",
+    "url": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/12/vigilante-de-cofre-em-agencia-bancaria-e-demitido-por-justa-causa-por-uso-excessivo-do-celular-em-uberlandia.ghtml",
+    "image": "https://s2-g1.glbimg.com/LjchVnbySaXR7Bcm9xaWIyqfi-A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/E/1nRx4kSH6aFRaDVmGFAg/golpe-idosos-frame-8169.png"
+  },
+  {
+    "site": "UOL",
+    "title": "Pela primeira vez fora do Planalto, arapongas de mudança para Justiça",
+    "url": "https://noticias.uol.com.br/colunas/a-hora/2026/12/12/pela-primeira-vez-fora-do-planalto-arapongas-de-mudanca-para-justica.htm",
+    "image": ""
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Palmeiras tem Mundial? Entenda o posicionamento da Fifa",
+    "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-e-campeao-mundial-entenda-o-posicionamento-da-fifa/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/sosa-palmeiras-jogadores-e1796843909593.jpg?w=1200&h=630&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Copa do Mundo Feminina 2027: Brasil acelera preparação e consolida ciclo de expansão da modalidade",
+    "url": "https://www.terra.com.br/esportes/futebol/futebol-feminino/copa-do-mundo-feminina-2027-brasil-acelera-preparacao-e-consolida-ciclo-de-expansao-da-modalidade,8ae355b4e0f89f6bac314de54e6e0dd488sggups.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2025/07/07/49034077026_23b8acd475_o-qhsuk7fyb71g.jpg"
+  },
+  {
+    "site": "BBC",
+    "title": "Copa do Mundo Feminina: sorteio define adversários do Brasil - veja quem são e o que esperar",
+    "url": "https://www.bbc.com/portuguese/articles/cme87kx7431go?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/e9d2/live/b1825ed0-f586-11f1-9a25-eb54c6bfc352.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "De diárias de R$ 40 mil a lanchas de luxo: 'efeito Shakira' dispara preços e procura por Réveillon em Balneário Camboriú",
+    "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/12/efeito-shakira-dispara-precos-e-procura-reveillon-balneario-camboriu.ghtml",
+    "image": "https://s2-g1.glbimg.com/OcC_2t6xQaxEQ2A4C8d4_cBgCJ8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/f/IMe1hNQBKdU6eERMjb9A/shakira-praia-central-balneario-camboriu.jpg"
+  },
+  {
+    "site": "UOL",
+    "title": "Servidor do STF que teria recebido R$ 256 mil já trabalhou para 3 ministros",
+    "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/12/servidor-do-stf-alvo-da-pf-trabalhou-para-moraes-lewandowski-e-zanin.htm",
+    "image": ""
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Explosão em complexo industrial deixa ao menos 700 feridos na Sérvia",
+    "url": "https://www.cnnbrasil.com.br/internacional/explosao-em-area-industrial-deixa-feridos-na-servia-dizem-autoridades/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/2026-12-12T055532Z_1_LOP504912122026RP1_RTRMADP_BASEIMAGE-960X540_SERBIA-BLAST.jpg?w=960&h=540&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Vale título? Semifinal pode aumentar recorde de Abel Ferreira no Palmeiras",
+    "url": "https://www.terra.com.br/esportes/futebol/copa-intercontinental/vale-titulo-semifinal-pode-aumentar-recorde-de-abel-ferreira-no-palmeiras,9ee52a2300a4daf14f7fdf548ff261b15f20vs6i.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/11/derbi-das-americas-foi-o-ultimo-titulo-conquistado-por-abel-ferreira-no-palmeiras-cesar-greco-palmeiras-us3ikgvv5obo.JPG"
+  },
+  {
+    "site": "BBC",
+    "title": "Balas de goma, vapes e bebidas de maconha: o que muda com nova lei nos EUA que limita o THC em produtos",
+    "url": "https://www.bbc.com/portuguese/articles/c6vg2d205ex7o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/094a/live/582919a0-f4e6-11f1-b049-71404b6b1b11.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "MP pede condenação e perda do cargo de delegado acusado de abuso de autoridade contra médica no Amapá",
+    "url": "https://g1.globo.com/ap/amapa/noticia/2026/12/12/mp-pede-condenacao-e-perda-do-cargo-de-delegado-acusado-de-abuso-de-autoridade-contra-medica-no-amapa.ghtml",
+    "image": "https://s2-g1.glbimg.com/7DX5NdgNNYAZVKjYxHv0Xc7MsnA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/1/n5tLe6SCGWSaFDZAOZLQ/aleixo-g1-71-.jpg"
+  },
+  {
+    "site": "UOL",
+    "title": "Emenda de cotado para Turismo pavimentou área onde família constrói resort",
+    "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/12/emenda-de-cotado-para-turismo-asfaltou-regiao-onde-familia-constroi-resort.htm",
+    "image": ""
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Fonteles e Camilo deslocam o pós-Lula para o Nordeste",
+    "url": "https://www.cnnbrasil.com.br/politica/fonteles-e-camilo-deslocam-o-pos-lula-para-o-nordeste/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Catarina-Distribuicao-2.jpg?w=1200&h=630&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Palmeiras enfrenta Mamelodi Sundowns e desafia controle de posse rival no Catar",
+    "url": "https://www.terra.com.br/esportes/palmeiras/palmeiras-enfrenta-mamelodi-sundowns-e-desafia-controle-de-posse-rival-no-catar,c99fbefc954419648cb18fc64676067cuqvk6s5n.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/09/gettyimages-2308456385-qdq0uhpfv5td.jpg"
+  },
+  {
+    "site": "BBC",
+    "title": "Cubanos expulsos dos EUA vivem em limbo em país da África: 'Tememos pelas nossas vidas'",
+    "url": "https://www.bbc.com/portuguese/articles/c8qlq1wel933o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/4eb6/live/e3767190-f3d5-11f1-a11e-7d1d67700488.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Inundações em Piracicaba e região: veja como se inscrever para receber auxílio de R$ 1 mil de SP",
+    "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/inundacoes-em-piracicaba-e-regiao-veja-como-se-inscrever-para-receber-auxilio-de-r-1-mil-de-sp.ghtml",
+    "image": "https://s2-g1.glbimg.com/qHWli_fk2fB3WsvYXJpLmoWCDmE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/j/DZh9WGTDiZSGe0orKfMw/vlcsnap-2026-12-09-20h08m06s509.png"
+  },
+  {
+    "site": "UOL",
+    "title": "O que posse de Trump ensina a Lula sobre financiamento privado",
+    "url": "https://noticias.uol.com.br/colunas/mariana-sanches/2026/12/12/o-que-posse-de-trump-ensina-a-lula-sobre-financiamento-privado.htm",
+    "image": ""
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Câncer de pele: como escolher o FPS e quanto passar de protetor solar",
+    "url": "https://www.cnnbrasil.com.br/saude/cancer-de-pele-como-escolher-o-fps-e-quanto-passar-de-protetor-solar/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/01/riodejaneiro.jpg?w=1200&h=630&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Quanto ganha o campeão da Stock Car? Veja qual é a premiação da categoria",
+    "url": "https://www.terra.com.br/esportes/automobilismo/stock-car/quanto-ganha-o-campeao-da-stock-car-veja-qual-e-a-premiacao-da-categoria,42040ab6946e5dd3eb6ce28504157722v8a2n5vj.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/06/19/41-stock-car-tl1-(41)-rhb2w7cuvgah.jpg"
+  },
+  {
+    "site": "BBC",
+    "title": "'Duna: Parte 3': último filme da trilogia é sucesso de bilheteria 'sombrio' e 'superficial', diz crítico da BBC",
+    "url": "https://www.bbc.com/portuguese/articles/cm0qjyjkzkvwo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/c808/live/3ca9e2c0-f588-11f1-9a25-eb54c6bfc352.png"
+  },
+  {
+    "site": "G1",
+    "title": "Idosa que não pôde fazer festa após cirurgia ganha serenata com 100 pessoas ao completar 80 anos",
+    "url": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/12/idosa-que-nao-pode-fazer-festa-apos-cirurgia-ganha-serenata-com-100-pessoas-ao-completar-80-anos.ghtml",
+    "image": "https://s2-g1.glbimg.com/eMpL-1zfkqzW6BwRxWICmTdchj0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/u/VYnW9BSvGvHhHJPXs5BQ/idosa-serenata.jpeg"
+  },
+  {
+    "site": "UOL",
+    "title": "Prisão por violência doméstica duplica em 5 anos; nova lei é uma das razões",
+    "url": "https://noticias.uol.com.br/colunas/carlos-madeiro/2026/12/12/prisao-por-violencia-domestica-duplica-em-5-anos-nova-lei-e-uma-das-razoes.htm",
+    "image": ""
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Furto de energia custou R$ 11,5 bi ao Brasil em 2025, diz diretora da Cemig",
+    "url": "https://www.cnnbrasil.com.br/nacional/brasil/furto-de-energia-custou-r-115-bi-ao-brasil-em-2025-diz-diretora-da-cemig/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Roberta-Nanini-diretora-de-Experiencia-do-Cliente-da-Cemig-e1796959685128.jpg?w=1200&h=630&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "SLS Super Crown: decisão da temporada terá disputa inédita e Rayssa Leal em busca do penta",
+    "url": "https://www.terra.com.br/esportes/sls-super-crown-decisao-da-temporada-tera-disputa-inedita-e-rayssa-leal-em-busca-do-penta,6fd936c61ff9a40775d6c14df79e04b7cbar4164.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/11/copia-de-hony3168-t49k7f3cxso1.jpg"
+  },
+  {
+    "site": "BBC",
     "title": "Número de argentinos morando no Brasil mais que dobra no governo Milei",
     "url": "https://www.bbc.com/portuguese/articles/cmedq45yyyl2o?at_medium=RSS&at_campaign=rss",
     "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/6521/live/6871e010-f4d9-11f1-8217-1bce93877980.jpg"
   },
   {
     "site": "G1",
-    "title": "Veja quem são autoridades e ex-deputado alvo de operação contra suposto desvio de recursos públicos no DF",
-    "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/11/investigados-operacao-contra-suposto-desvio-de-recursos-publicos-no-df.ghtml",
-    "image": "https://s2-g1.glbimg.com/mhe-qJsIqmKE05K0Er3UavDOzFk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/p/AGp1nOTSacBJLjUq1Tpw/g1-3-.jpg"
+    "title": "Homem morto após marido descobrir traição da esposa: o que se sabe sobre assassinato com barra de ferro em academia do Paraná",
+    "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/12/homem-morto-apos-marido-descobrir-traicao-o-que-se-sabe.ghtml",
+    "image": "https://s2-g1.glbimg.com/at9OZxP_GKMRw9nqgGFk4TqpcUI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/0/FOfi83Q4qta8qtK206YQ/g1-pr-2026-11-18t171716.796.jpg"
   },
   {
     "site": "UOL",
-    "title": "Hacker afirma que invadiu sistemas migratórios de seis países",
-    "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/11/hacker-afirma-que-invadiu-sistemas-migratorios-de-seis-paises.htm",
-    "image": ""
+    "title": "Cidades paulistas têm alerta para chuva intensa com rajadas de ventos no fim de semana",
+    "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/cidades-paulistas-tem-alerta-para-chuva-intensa-com-rajadas-de-ventos-no-fim-de-semana.shtml",
+    "image": "https://f.i.uol.com.br/fotografia/2026/10/14/17920048596acfd2fb8711f_1792004859_3x2_xl.jpg"
   },
   {
     "site": "CNN Brasil",
-    "title": "GTA IV quebra recorde no The Game Awards 2026: confira todos os vencedores",
-    "url": "https://www.cnnbrasil.com.br/pop/gta-iv-quebra-recorde-no-the-game-awards-2026-confira-todos-os-vencedores/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GAME-AWARDS-2026.png?w=1200&h=630&crop=1"
+    "title": "Doação de empresas a campanhas é nociva, diz idealizador da Ficha Limpa",
+    "url": "https://www.cnnbrasil.com.br/politica/doacao-de-empresas-a-campanhas-e-nociva-diz-idealizador-da-ficha-limpa/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/senado-federal_c79b93.jpg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "GTA VI não bateu o recorde do The Game Awards em uma única noite; conheça os 10 maiores vencedores",
-    "url": "https://www.terra.com.br/gameon/gta-vi-nao-bateu-o-recorde-do-the-game-awards-em-uma-unica-noite-conheca-os-10-maiores-vencedores,a9bb8ca6e04433d30abadbc779bc38c41x3d6vsc.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/11/560844150-vazamento-de-gta-6-reacende-criticas-ao-capitulo-final-2.jpg"
+    "title": "Currículo amoroso de Virginia Fonseca tem influenciador, cantor, jogador e agora piloto",
+    "url": "https://www.terra.com.br/diversao/gente/curriculo-amoroso-de-virginia-fonseca-tem-influenciador-cantor-jogador-e-agora-piloto,8c7d84b90d10fb8495cd2af829e198e7dabh6dix.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/11/1730993130672cdbeac9cd2_1730993130_3x2_md-1hv602ki6bfj6.jpg"
   },
   {
     "site": "BBC",
@@ -37,266 +277,26 @@
   },
   {
     "site": "G1",
-    "title": "Palmas deve ter céu nublado e chuva isolada no fim de semana; confira a previsão",
-    "url": "https://g1.globo.com/to/tocantins/noticia/2026/12/11/palmas-deve-ter-ceu-nublado-e-chuva-isolada-no-fim-de-semana-confira-a-previsao.ghtml",
-    "image": "https://s2-g1.glbimg.com/0Qlrwa2hAWKzc-7oUTonulx2VuI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/8/1hRUpiTFWxLhPMxrxeGg/whatsapp-image-2026-12-10-at-16.44.52.jpeg"
+    "title": "Dario Amodei, CEO da Anthropic, conversa com cavalo para tomar decisões: 'É surpreendentemente eficaz'",
+    "url": "https://g1.globo.com/economia/noticia/2026/12/12/dario-amodei-ceo-da-anthropic-conversa-com-cavalo-para-tomar-decisoes-e-surpreendentemente-eficaz.ghtml",
+    "image": "https://s2-g1.glbimg.com/kEQXemfW9itI44qG1rdVXZwXdyA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/l/S4BlIgSdOh4tkAL0wKWA/designer.png"
   },
   {
     "site": "UOL",
-    "title": "Dólar abre em queda com desvalorização da moeda no exterior",
-    "url": "https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-com-desvalorizacao-da-moeda-no-exterior.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/07/30/17854439186a6bb64e297c0_1785443918_3x2_rt.jpg"
+    "title": "Com R$ 86 milhões, Mato Grosso cria reserva para onças-pintadas",
+    "url": "https://www1.folha.uol.com.br/ambiente/2026/12/com-r-86-milhoes-mato-grosso-cria-reserva-para-oncas-pintadas.shtml",
+    "image": "https://f.i.uol.com.br/fotografia/2026/12/11/17970148826b1c45627c73b_1797014882_3x2_rt.jpg"
   },
   {
     "site": "CNN Brasil",
-    "title": "Técnico de clube argentino diz que trocaria Papai Noel por Leila Pereira",
-    "url": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/tecnico-de-clube-argentino-diz-que-trocaria-papai-noel-por-leila-pereira/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/leila-pereira-palmeiras-gremio-e1796596668345.jpg?w=1200&h=630&crop=1"
+    "title": "Maria Clara Pacheco conquista 7 títulos em 2026 e fecha ano invicta",
+    "url": "https://www.cnnbrasil.com.br/esportes/outros-esportes/maria-clara-pacheco-conquista-7-titulos-em-2026-e-fecha-ano-invicta/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/maria-clara-pacheco-taekwondo-e1795989010781.jpg?w=1093&h=617&crop=1"
   },
   {
     "site": "Terra",
-    "title": "'Hacker ético' expõe falhas em sistemas de visto de líderes europeus",
-    "url": "https://www.terra.com.br/noticias/mundo/hacker-etico-expoe-falhas-em-sistemas-de-visto-de-lideres-europeus,10933a3883f521b3d1f3bfd33987dcd5ti9kw3np.html",
-    "image": "https://s1.trrsf.com/update-1698692222/fe/zaz-mod-t360-icons/svg/logos/terra-16x9-borda.png"
-  },
-  {
-    "site": "BBC",
-    "title": "O que esperar do sorteio da Copa do Mundo Feminina no Brasil?",
-    "url": "https://www.bbc.com/portuguese/articles/cme87kx7431go?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/c6c4/live/09d01ab0-f3a6-11f1-a094-5fdc692f3e33.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "Adolescente de 14 anos é atropelado e arrastado por caminhonete em SC; motorista é preso",
-    "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/11/adolescente-atropelado-arrastado-caminhonete-sc-motorista-preso.ghtml",
-    "image": "https://s2-g1.glbimg.com/hWJubYJYaMq3MJ1JWaCJNojs08I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/g/BtSh1eRmKfmsBBYLMMsw/whatsapp-image-2026-12-11-at-08.14.27.jpeg"
-  },
-  {
-    "site": "UOL",
-    "title": "Índice de atividade econômica do BC sobe 0,1% em outubro",
-    "url": "https://www1.folha.uol.com.br/mercado/2026/12/indice-de-atividade-economica-do-bc-sobe-01-em-outubro.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2024/03/01/170931727265e21c98730f3_1709317272_3x2_rt.jpg"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Alimentos têm maior alta em quatro anos e elevam inflação para 0,36%",
-    "url": "https://www.cnnbrasil.com.br/agro/alimentos-tem-maior-alta-em-quatro-anos-e-elevam-inflacao-para-036/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/06/visao-plana-de-alimentos-saudaveis-que-aumentam-imunidade.webp?w=1200&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Inspiração em Bielsa e estilo ofensivo: conheça Joaquín Papa, alvo do Flamengo",
-    "url": "https://www.terra.com.br/esportes/flamengo/inspiracao-em-bielsa-e-estilo-ofensivo-conheca-joaquin-papa-alvo-do-flamengo,fefae284404ba9514c82eba956370afae8ml9r33.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/11/74817361-screenshot2-4-610x400.jpg"
-  },
-  {
-    "site": "BBC",
-    "title": "Morre Punch, macaco que encontrou conforto em orangotango de pelúcia após ser rejeitado pela mãe",
-    "url": "https://www.bbc.com/portuguese/articles/c6y0x4z8x8pgo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/88b0/live/46b75b90-f54b-11f1-8195-9b194497d3ab.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "Homem tem pulseira de ouro roubada durante assalto em estacionamento de supermercado de Belém",
-    "url": "https://g1.globo.com/pa/para/noticia/2026/12/11/homem-tem-pulseira-de-ouro-roubada-durante-assalto-em-supermercado-de-belem.ghtml",
-    "image": "https://s2-g1.glbimg.com/7Nrps9AA7NL0ag0A88ZuUbTVFKo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/M/6LdCWXSumYGhTonFO7Eg/screenshot-2026-12-11-093349.png"
-  },
-  {
-    "site": "UOL",
-    "title": "Acidente na PR-182 em Maripá deixa uma morta e quatro feridos",
-    "url": "https://tnonline.uol.com.br/noticias/parana/acidente-na-pr-182-em-maripa-deixa-uma-morta-e-quatro-feridos-1181320",
-    "image": "https://cdn.tnonline.com.br/img/Artigo-Destaque/1180000/acidente-de-transito-foi-registrado-em-maripa-01181320-0-202612110948.webp?xid=1884840"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "“Prévia do PIB”: IBC-Br sobe 0,1% em outubro, aponta BC",
-    "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/previa-do-pib-ibc-br-sobe-01-em-outubro-aponta-bc/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/11/real_moeda_02.jpg?w=1200&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Carnaval 2027: Prefeitura de SP terá que apresentar viabilidade e segurança dos megablocos à Justiça",
-    "url": "https://www.terra.com.br/noticias/brasil/cidades/carnaval-2027-prefeitura-de-sp-tera-que-apresentar-viabilidade-e-seguranca-dos-megablocos-a-justica,a89f14c09b8c40021087bb0cdc358ae7n6r4yybw.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/11/654309832-imgg22d7sjdnfga6epanxtgnwq.jpg"
-  },
-  {
-    "site": "BBC",
-    "title": "Reportagens da BBC News Brasil estão entre indicadas a prêmio internacional da BBC",
-    "url": "https://www.bbc.com/portuguese/articles/c6y80dg41401o?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/bd39/live/8573b6e0-f509-11f1-8195-9b194497d3ab.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "Tomate, cebola e carnes puxam maior alta no preço dos alimentos desde 2022; veja o que subiu e caiu",
-    "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/alimentos-preco-carne.ghtml",
-    "image": "https://s2-g1.glbimg.com/MixGZ2Ia_gct2t1gNWMw3FsD0A4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/4/W5YWewSQmHaobuXTKpOQ/montagem-horizontal-1280x720px-45-.jpg"
-  },
-  {
-    "site": "UOL",
-    "title": "Pesquisa aponta avanço de vacina individualizada contra melanoma",
-    "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/pesquisa-aponta-avanco-de-vacina-individualizada-contra-melanoma.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2020/12/03/16070296405fc953880fb50_1607029640_3x2_rt.jpg"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Defesa Civil alerta para chuvas fortes em grande parte do estado de SP",
-    "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/defesa-civil-alerta-para-chuvas-fortes-em-grande-parte-do-estado-de-sp/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/gil-honoris-causa-1.png?w=1200&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Hemope adota novo sistema de coleta de plaquetas com apenas uma punção no braço",
-    "url": "https://www.terra.com.br/noticias/brasil/cidades/hemope-adota-novo-sistema-de-coleta-de-plaquetas-com-apenas-uma-puncao-no-braco,3fa960c6cd0c7033f79fdaf6a239ff8ajvc9e29q.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/11/1730903667-whatsapp-image-2026-12-04-at-081753.jpeg"
-  },
-  {
-    "site": "BBC",
-    "title": "Como Israel pode mudar com novo primeiro-ministro",
-    "url": "https://www.bbc.com/portuguese/articles/c699e273e2d8o?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/490c/live/cc13c930-f4b6-11f1-8195-9b194497d3ab.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "Dois irmãos mototaxistas são assassinados a tiros em ponto de passageiros no Ceará",
-    "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/11/dois-irmaos-mototaxistas-sao-assassinados-a-tiros-em-ponto-de-passageiros-no-ceara.ghtml",
-    "image": "https://s2-g1.glbimg.com/BrXwWUOyrhzEF3ivT4fa9ughVM8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/I/33KAgCTxSZprWsTxB6xA/mombca-duplo-homicidio-mototaxistas.jpg"
-  },
-  {
-    "site": "UOL",
-    "title": "Deputado espanhol acusa Milei de ter ordenado sua deportação da Argentina",
-    "url": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/11/deputado-espanhol-denuncia-deportacao-da-argentina-ordenada-por-milei.htm",
-    "image": ""
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Alimentos puxam IPCA e preços sobem 0,36% em novembro",
-    "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/inflacao-ipca-novembro-2026/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2024binary_LYNXMPEK480IX-FILEDIMAGE.jpg?w=1200&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Parceria que aprisiona: empresas capacitam comunidades da Amazônia, mas também podem torná-las mais dependentes",
-    "url": "https://www.terra.com.br/noticias/parceria-que-aprisiona-empresas-capacitam-comunidades-da-amazonia-mas-tambem-podem-torna-las-mais-dependentes,7a42dfacb63995291aef3eaf2f3419e6zn5f96ql.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/11/86052501-file-20261210-62-2am0ay.jpeg"
-  },
-  {
-    "site": "BBC",
-    "title": "'Eu sentia dores insuportáveis por anos, mas os médicos perguntavam se aquilo era só coisa da minha cabeça'",
-    "url": "https://www.bbc.com/portuguese/articles/cqde1jj0jdx7o?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/145d/live/36175830-f4ba-11f1-a177-cdd300155b36.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "VÍDEO: invasor vasculha caixas de farmácia em pouco mais de um minuto e leva R$ 2 mil em Uberlândia",
-    "url": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/video-invasor-vasculha-caixas-de-farmacia-em-pouco-mais-de-um-minuto-e-leva-r-2-mil-em-uberlandia.ghtml",
-    "image": "https://s2-g1.glbimg.com/YD0taFa9dgmTm89S-1nrya7FEpI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/8/zgu0JqSOCLduWys3DHdw/jl-midia-10-.gif"
-  },
-  {
-    "site": "UOL",
-    "title": "STF começa a julgar proposta para barrar 'pautas-bomba' no Congresso",
-    "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/11/stf-comeca-a-julgar-proposta-para-barrar-pautas-bomba-no-congresso.ghtm",
-    "image": ""
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Como lavar roupa de academia para usar de novo no dia seguinte",
-    "url": "https://www.cnnbrasil.com.br/noticias/como-lavar-roupa-de-academia-para-usar-de-novo-no-dia-seguinte/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/como-lavar-roupa-de-academia.jpg?w=1200&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Leite integral ou desnatado: estamos removendo a gordura errada?",
-    "url": "https://www.terra.com.br/noticias/leite-integral-ou-desnatado-estamos-removendo-a-gordura-errada,832d41095a92a8809a869c895eb58c4av1qakrpl.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/11/810131119-count.gif"
-  },
-  {
-    "site": "BBC",
-    "title": "GTA 6 foi o grande vencedor do 'Oscar dos videogames' — e a aparição surpresa de Lady Gaga na premiação",
-    "url": "https://www.bbc.com/portuguese/articles/cmwy90e2grp0o?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/84ee/live/6861e370-f53a-11f1-8195-9b194497d3ab.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "Telhado de pátio de escola municipal desaba em Petrolina",
-    "url": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/11/telhado-de-patio-de-escola-municipal-desaba-em-petrolina.ghtml",
-    "image": "https://s2-g1.glbimg.com/tuaN4I4dRCByQujgIrv0sbVkjkU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/0/Zi9N1ISo2RwrA3rOASvw/novo-projeto-47-.jpg"
-  },
-  {
-    "site": "UOL",
-    "title": "'GTA 6' foi o grande vencedor do 'Oscar dos videogames' - e a aparição surpresa de Lady Gaga na premiação",
-    "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/gta-6-foi-o-grande-vencedor-do-oscar-dos-videogames-e-a-aparicao-surpresa-de-lady-gaga-na-premiacao.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/11/16/17948594246afb61a07d298_1794859424_3x2_rt.jpg"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "RJ: homem é executado enquanto tomava café em padaria em Copacabana",
-    "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/rj-homem-e-executado-enquanto-tomava-cafe-em-padaria-em-copacabana/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/nacional-montagem-26.jpg?w=1200&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Como evitar o \"Climacídio\": a luta para que os efeitos desiguais das mudanças climáticas não se transformem em tragédia",
-    "url": "https://www.terra.com.br/noticias/como-evitar-o-climacidio-a-luta-para-que-os-efeitos-desiguais-das-mudancas-climaticas-nao-se-transformem-em-tragedia,25c05aca65182e896215a204312f47c5x62h27cn.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/11/685347834-file-20261210-76-hb98nl.jpg"
-  },
-  {
-    "site": "BBC",
-    "title": "O 'apocalipse hacker' da IA está a caminho — veja como se preparar",
-    "url": "https://www.bbc.com/portuguese/articles/c3dx17q1zyxlo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/7b85/live/5fc07e00-f4d8-11f1-9160-45f9eb3457b6.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "Prévia do PIB do Banco Central registra alta de 0,1% em outubro",
-    "url": "https://g1.globo.com/economia/noticia/2026/12/11/previa-do-pib-do-banco-central-registra-alta-de-01percent-em-outubro.ghtml",
-    "image": "https://s2-g1.glbimg.com/0DF8JvbZYk2dFXopn_3FZQ5R65w=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s04.video.glbimg.com/deo/vi/55/20/992055"
-  },
-  {
-    "site": "UOL",
-    "title": "Homem é morto a tiros dentro de padaria em Copacabana, no Rio",
-    "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/11/morte-padaria-copacabana-rio.ghtm",
-    "image": ""
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "RJ: Operação mira braço financeiro do CV ligado a Abelha em oito estados",
-    "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/rj-operacao-mira-braco-financeiro-do-cv-ligado-a-abelha-em-oito-estados/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Operacao-Follow-The-Money.jpg?w=1200&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "O dilema da IA e do jornalismo: como o Brasil quer fazer as \"Big Techs\" pagarem pelo conteúdo",
-    "url": "https://www.terra.com.br/noticias/o-dilema-da-ia-e-do-jornalismo-como-o-brasil-quer-fazer-as-big-techs-pagarem-pelo-conteudo,bdba74c9bc6fca403622bcb76def8b1avv8ga0lt.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/11/532870361-file-20261210-62-5wm105.jpg"
-  },
-  {
-    "site": "BBC",
-    "title": "Como a classe média ganha dinheiro com os juros altos no Brasil (e também sofre com eles)",
-    "url": "https://www.bbc.com/portuguese/articles/c65y1e1v8rj9o?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/52e1/live/d60bfeb0-f55d-11f1-a67a-55122d942ca0.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "Morte em Águas Claras: janela de onde criança de 5 anos caiu é única do apartamento sem rede de proteção",
-    "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/11/aguas-claras-janela-de-onde-crianca-de-5-anos-caiu-e-unica-do-apartamento-sem-rede-de-protecao.ghtml",
-    "image": "https://s2-g1.glbimg.com/9LFm3le0fHWhbbtfcz28T9TAkFE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/Y/LLwboySmytHvBF4q6BcQ/predio-aguas.png"
-  },
-  {
-    "site": "UOL",
-    "title": "'Hacker do bem' diz ter invadido sistemas de seis países e acessado documentos de Bill Gates e príncipe Harris",
-    "url": "https://www1.folha.uol.com.br/tec/2026/12/hacker-do-bem-diz-ter-invadido-sistemas-de-seis-paises-e-acessado-documentos-de-bill-gates-e-principe-harris.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/08/26/17877672466a8f29ce6522d_1787767246_3x2_rt.jpg"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "SLS Super Crown: entenda como será a competição em São Paulo",
-    "url": "https://www.cnnbrasil.com.br/esportes/outros-esportes/skate-sls-super-crown-entenda-como-sera-a-competicao-em-sao-paulo/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/08/rayssa-leal-e1786294710373.jpg?w=1170&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Tia Surica, 86 anos, 8 décadas na Portela e ícone do Carnaval, sobre passagem do tempo e após dispensar cerveja e jantar: 'Envelhecer é uma m..... Quando chegamos a uma certa idade, precisamos nos poupar'",
-    "url": "https://www.terra.com.br/diversao/carnaval/tia-surica-86-anos-8-decadas-na-portela-e-icone-do-carnaval-sobre-passagem-do-tempo-e-apos-dispensar-cerveja-e-jantar-envelhecer-e-uma-m-quando-chegamos-a-uma-certa-idade-precisamos-nos-poupar,f28db6472e887d94a2b3608bc9ae3739zr9z9te1.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/11/1736013636-8eed021d80e7149e-1400x823-1.jpg"
+    "title": "Maior campeão da Stock Car, Ingo Hoffmann lembra período de dificuldades da categoria: ‘Não deixamos morrer’",
+    "url": "https://www.terra.com.br/esportes/automobilismo/stock-car/maior-campeao-da-stock-car-ingo-hoffmann-lembra-periodo-de-dificuldades-da-categoria-nao-deixamos-morrer,9d66988472716cdfa7a164aee4f6fc3c1cz1nhuo.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/11/captura-de-tela-2026-12-11-153705-sl3we0pkwgo4.jpg"
   }
 ]
