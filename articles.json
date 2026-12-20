@@ -1,33 +1,93 @@
 [
   {
     "site": "BBC",
+    "title": "A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
+    "url": "https://www.bbc.com/portuguese/articles/ck7v22lr0zy1o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/730b/live/0ebac200-f9a0-11f1-8b80-f3cfe103793d.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Irã proíbe vendas de 'GTA VI' por conteúdo de violência e nudez",
+    "url": "https://g1.globo.com/pop-arte/games/noticia/2026/12/20/ira-proibe-vendas-de-gta-vi-por-conteudo-de-violencia-e-nudez.ghtml",
+    "image": "https://s2-g1.glbimg.com/SVCooh-3xiSJgqtgjA5bhVGx13g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/2/lCg38NSyOVjiEYujP0sQ/fotos-g1-1920-x-1080-px-3-.png"
+  },
+  {
+    "site": "UOL",
+    "title": "Dois turistas de MG morrem afogados em praia no litoral de SP",
+    "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/20/dois-turistas-de-mg-morrem-afogados-na-praia-da-enseada-no-guaruja.ghtm",
+    "image": ""
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Familiares e amigos se despedem de Fabi Oliveira, ex-“The Voice Brasil”, em velório; veja",
+    "url": "https://www.cnnbrasil.com.br/pop/celebridades/familias-e-amigos-se-despedem-de-fabi-oliveira-ex-the-voice-brasil-em-velorio-veja/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/MORTE-FABIANA-OLIVEIRA-2.png?w=1200&h=630&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Saídas: Flamengo vê Grêmio avançar pela contratação de três nomes",
+    "url": "https://www.terra.com.br/esportes/gremio/saidas-flamengo-ve-gremio-avancar-pela-contratacao-de-tres-nomes,1b24969e41eba876c0b9bf34080aa6f0fow2mk4o.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/20/1833493719-bap-presidente-do-flamengo.jpg"
+  },
+  {
+    "site": "BBC",
+    "title": "As adolescentes vulneráveis recrutadas pela Rússia para envenenar soldados na Ucrânia",
+    "url": "https://www.bbc.com/portuguese/articles/cvrllr86y3kwo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/ed0f/live/6ea82560-fa7f-11f1-9ab9-15e3d6e4a92b.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Internet 5G tem faixa liberada em 45 municípios do MA; cobertura 4G chega a 17 localidades do interior do estado",
+    "url": "https://g1.globo.com/ma/maranhao/noticia/2026/12/20/internet-5g-tem-faixa-liberada-em-45-municipios-do-ma-cobertura-4g-chega-a-17-localidades-do-interior-do-estado.ghtml",
+    "image": "https://s2-g1.glbimg.com/DF-CHwOaXx8Rpl-ivcN8ZTLUREo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/h/w5qAerS8qH98GiurpQzA/celular.jpg"
+  },
+  {
+    "site": "UOL",
+    "title": "Homem descumpre medida protetiva e ameaça ex-companheira na Vila Reis",
+    "url": "https://tnonline.uol.com.br/noticias/apucarana/homem-descumpre-medida-protetiva-e-ameaca-ex-companheira-na-vila-reis-1183925",
+    "image": "https://cdn.tnonline.com.br/img/Instant-Article/1140000/mulher-foi-agredida-pelo-companheiro-em-arapongas-01143321-0-202609040749.jpg?xid=1890297"
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "STF entra em recesso em meio a “guerra de liminares” e sem revezamento na Presidência",
+    "url": "https://www.cnnbrasil.com.br/politica/stf-entra-em-recesso-em-meio-a-guerra-de-liminares-e-sem-revezamento-na-presidencia/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/edson-fachin-alexandre-de-moraes-plenario-stf.jpg?w=1200&h=630&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Oficina mecânica na era elétrica: a profissão muda e exige uma nova geração de mecânicos",
+    "url": "https://www.terra.com.br/mobilidade/oficina-mecanica-na-era-eletrica-a-profissao-muda-e-exige-uma-nova-geracao-de-mecanicos,ed9f8cdb28813dc7693ed1fd36f61959fnprrtvm.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/20/2029582613-mecanico-mostrando-carro-para-cliente-oficina-ia.jpg"
+  },
+  {
+    "site": "BBC",
     "title": "Como ferramenta de IA está turbinando ataques hackers: 'Caos na cibersegurança chegou'",
     "url": "https://www.bbc.com/portuguese/articles/cr4gnn1p5lp4o?at_medium=RSS&at_campaign=rss",
     "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/f965/live/8ca8ded0-fbd1-11f1-9a8c-55ba8513df27.jpg"
   },
   {
     "site": "G1",
-    "title": "Simples Nacional: prazo para cancelar opções de IBS e CBS termina domingo",
-    "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/20/simples-nacional-prazo-para-cancelar-opcoes-de-ibs-e-cbs.ghtml",
-    "image": "https://s2-g1.glbimg.com/DIILVism1SSwTaUd3ZW9V52Hylw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/e/hiO7y9SXKi0oruhw3PBA/prazo-dasn-mei-2022-1170x780.jpg-p28303-cover-image-resized-1-.jpg"
+    "title": "Três jovens bailarinos de comunidades do Rio e da Baixada conquistam vagas em escolas de balé de prestígio internacional",
+    "url": "https://g1.globo.com/rj/rio-de-janeiro/globo-comunidade-rj/noticia/2026/12/20/tres-jovens-bailarinos-de-comunidades-do-rio-e-da-baixada-conquistam-vagas-em-escolas-de-bale-de-prestigio-internacional.ghtml",
+    "image": "https://s2-g1.glbimg.com/QYCVhxsT16m2pEdyZclUbIR0ejI=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s02.video.glbimg.com/deo/vi/69/12/15351269"
   },
   {
     "site": "UOL",
-    "title": "Reforma tributária, 5x2 e cenário econômico desafiam planejamento das empresas em 2027",
-    "url": "https://c-level.folha.uol.com.br/negocios/2026/12/reforma-tributaria-5x2-e-cenario-economico-desafiam-planejamento-das-empresas-em-2027.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/17/17975148416b23e6593fda6_1797514841_3x2_rt.jpg"
+    "title": "Morre Eliseu Alves, um dos fundadores da Embrapa, aos 95 anos",
+    "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/20/morre-eliseu-alves-um-dos-fundadores-da-embrapa-aos-95-anos.htm",
+    "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "Fundador e ex-presidente da Embrapa, economista Eliseu Alves morre aos 95 anos",
-    "url": "https://www.cnnbrasil.com.br/economia/fundador-e-ex-presidente-da-embrapa-eliseu-alves-morre-aos-95-anos/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/eliseu-alves.jpeg?w=640&h=426&crop=1"
+    "title": "Mudou a fórmula do produto de limpeza? Veja o que conferir",
+    "url": "https://www.cnnbrasil.com.br/comportamento/mudou-a-formula-do-produto-de-limpeza-veja-o-que-conferir/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/mudanca-formula-produto-limpeza-tixan-ype.png?w=557&h=575&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Corinthians: Marcelinho Carioca dispara contra gestão e cobra investigação",
-    "url": "https://www.terra.com.br/esportes/corinthians/corinthians-marcelinho-carioca-dispara-contra-gestao-e-cobra-investigacao,99ad697072aadafcc632118c09c7757869sa2wxt.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/20/955233472-marcelinhocarioca-610x400.jpg"
+    "title": "GWM Ora 5 recebe quarto aumento de preço e acumula alta de quase R$ 11 mil desde o lançamento",
+    "url": "https://www.terra.com.br/mobilidade/gwm-ora-5-recebe-quarto-aumento-de-preco-e-acumula-alta-de-quase-r-11-mil-desde-o-lancamento,11d6942bb0d9778834295ed71693266d9sjm8pqz.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/11/13/gwm-ora-5-1ibbjnme85r1y.png"
   },
   {
     "site": "BBC",
@@ -37,27 +97,27 @@
   },
   {
     "site": "G1",
-    "title": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
-    "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/20/o-que-fazer-se-seus-dados-vazaram-em-ataque-hacker-a-empresas-online.ghtml",
-    "image": "https://s2-g1.glbimg.com/FPrQgj9jay7HCuRWtrQ6bCA8TlY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/i/ysQdWZTayVOEbOqZcLxw/dados-2.jpg"
+    "title": "Férias e autismo: como manter a rotina da criança",
+    "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/clinica-iluminare-iluminando-caminhos/noticia/2026/12/20/ferias-e-autismo-como-manter-a-rotina-da-crianca.ghtml",
+    "image": "https://s2-g1.glbimg.com/tSgAQMML6eFlPN_PojX06QJeS70=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/n/jAceCkRsioBvM88cnBEQ/materia-1-ferias-e-autismo-foto2.jpeg"
   },
   {
     "site": "UOL",
-    "title": "A dívida indexada",
-    "url": "https://www1.folha.uol.com.br/colunas/samuelpessoa/2026/12/a-divida-indexada.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2023/02/27/167751994563fcec493a6d0_1677519945_3x2_rt.jpg"
+    "title": "Homem é esfaqueado pela companheira após briga em Mauá da Serra",
+    "url": "https://tnonline.uol.com.br/noticias/vale-do-ivai/homem-e-esfaqueado-pela-companheira-apos-briga-em-maua-da-serra-1183924",
+    "image": "https://cdn.tnonline.com.br/img/Instant-Article/1000000/Golpe-de-faca-deixou-mulher-ferida-em-Maua-da-Serr-01006203-0-202507180713.jpg?xid=1890293"
   },
   {
     "site": "CNN Brasil",
-    "title": "TSE admite ação contra prefeito de Salvador e Flávio Bolsonaro por redução de ônibus no 2º turno",
-    "url": "https://www.cnnbrasil.com.br/politica/tse-admite-acao-contra-prefeito-de-salvador-e-flavio-bolsonaro-por-reducao-de-onibus-no-2o-turno/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/flavio-bolsonaro-bruno-reis.png?w=1200&h=630&crop=1"
+    "title": "Otite, conjuntivite e micose: conheça as infecções típicas do verão",
+    "url": "https://www.cnnbrasil.com.br/saude/otite-conjuntivite-e-micose-as-infeccoes-tipicas-do-verao/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/images_558bf5.jpg?w=678&h=452&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Esposa de Medina critica bandeira com escudo do Atlético-MG, e web ironiza: 'Tribunal de minúsculas causas'",
-    "url": "https://www.terra.com.br/esportes/surfe/esposa-de-medina-critica-bandeira-com-escudo-do-atletico-mg-e-web-ironiza-tribunal-de-minusculas-causas,542e422c152f2c8d4acf4dbb0a4e6b1dzdg7zo7h.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/20/polemica-com-a-bandeira-do-medina-s504ett5mzar.jpg"
+    "title": "Céu da Semana (14/12 a 20/12): Sol e Júpiter equilibram entusiasmo e reavaliação de metas",
+    "url": "https://www.terra.com.br/vida-e-estilo/horoscopo/universo-interior/ceu-da-semana-1412-a-2012-sol-e-jupiter-equilibram-entusiasmo-e-reavaliacao-de-metas,a6b67382ed661e8adfd688f204c3b16f7h3fm6lp.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/16/328258031-de85d79b-254a-4878-b6f3-522a2d8ba772.jpg"
   },
   {
     "site": "BBC",
@@ -67,57 +127,27 @@
   },
   {
     "site": "G1",
-    "title": "Guitarrista Guilherme Held grava o segundo álbum solo com Leoni, Tulipa Ruiz, Frejat, Ava Rocha e Romulo Fróes",
-    "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/20/guitarrista-guilherme-held-grava-o-segundo-album-solo-com-leoni-tulipa-ruiz-frejat-ava-rocha-e-romulo-froes.ghtml",
-    "image": "https://s2-g1.glbimg.com/jsxh9LluAZTvVEI2vHtBGMZMW1I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/b/NzLbthQWAuLtniAEpatQ/heldleoni.jpg"
+    "title": "Boneca e sapato: idosos em situação de vulnerabilidade de Rio Preto revelam sonhos em cartinhas de Natal",
+    "url": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/20/boneca-e-sapato-idosos-em-situacao-de-vulnerabilidade-de-rio-preto-revelam-sonhos-em-cartinhas-de-natal.ghtml",
+    "image": "https://s2-g1.glbimg.com/Ni6kt_vvF_Nz5IZcCF5CXAbQXoc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/J/CbPejnS3O5Y1aB9zHWaw/formato-padrao-imagens-g1-2-.png"
   },
   {
     "site": "UOL",
-    "title": "Fiação solta nas calçadas gera sete reclamações por dia na cidade de São Paulo; multas disparam",
-    "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/fiacao-solta-nas-calcadas-gera-sete-reclamacoes-por-dia-na-cidade-de-sao-paulo-multas-disparam.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/04/17963971906b12d8864ca57_1796397190_3x2_rt.jpg"
+    "title": "Luciano Huck faz balanço do Domingão em 2026 e quer Patricia Abravanel na Dança dos Famosos",
+    "url": "https://f5.folha.uol.com.br/televisao/2026/12/luciano-huck-faz-balanco-do-domingao-em-2026-e-quer-patricia-abravanel-na-danca-dos-famosos.shtml",
+    "image": "https://f.i.uol.com.br/fotografia/2026/12/16/17974529776b22f4b11f296_1797452977_3x2_xl.jpg"
   },
   {
     "site": "CNN Brasil",
-    "title": "Card icônico de Michael Jordan é leiloado por valor histórico; veja",
-    "url": "https://www.cnnbrasil.com.br/esportes/basquete/card-iconico-de-michael-jordan-e-leiloado-por-valor-historico-veja/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Card-Jordan.webp?w=770&h=458&crop=1"
+    "title": "Vida após o câncer: Dr. Kalil aborda luto, saúde mental e retorno à rotina",
+    "url": "https://www.cnnbrasil.com.br/saude/vida-apos-o-cancer-dr-kalil-aborda-luto-saude-mental-e-retorno-a-rotina/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/cnn-sinais-vitais.png?w=1200&h=574&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Palmeiras disputa Cristian Medina com River Plate após saída do Botafogo",
-    "url": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/palmeiras-disputa-cristian-medina-com-river-plate-apos-saida-do-botafogo,30c541832a589a257c7497814aceee74riy3zmmu.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/20/1338475927-2026-botafogo-palmeiras-boca-juniors-river-plate-volante-cristian-medina-contrato.jpg"
-  },
-  {
-    "site": "BBC",
-    "title": "O que é a singularidade da IA e quando saberemos que as máquinas superarão os humanos?",
-    "url": "https://www.bbc.com/portuguese/articles/cqj9m9714j9mo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/8c9d/live/81410a40-fa5a-11f1-8842-a7f17367fb32.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
-    "url": "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml",
-    "image": "https://s2-g1.glbimg.com/rFI2JWUy2h0wF5AhhqLCnS1G2go=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/x/Gwrs1uTAAilUcSJ1JmZA/lula.jpg"
-  },
-  {
-    "site": "UOL",
-    "title": "Nascidos na República Velha, centenários dizem continuar votando por dever cívico",
-    "url": "https://www1.folha.uol.com.br/poder/2026/12/nascidos-na-republica-velha-centenarios-dizem-continuar-votando-por-dever-civico.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/11/17970267636b1c73cb35212_1797026763_3x2_rt.jpg"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Avião monomotor com propaganda cai no mar e piloto se salva no Rio",
-    "url": "https://www.cnnbrasil.com.br/nacional/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/aviao-rj-e1797725310907.jpg?w=960&h=540&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Duas semanas após saída do Atlético, Paulo Bracks expõe balanço de gestão",
-    "url": "https://www.terra.com.br/esportes/atletico-mg/duas-semanas-apos-saida-do-atletico-paulo-bracks-expoe-balanco-de-gestao,5de33072632a78f4d99c54ff06012944xl309xx7.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/20/811794868-55026457912d702f51a8fkeasy-resizecom-610x400.jpg"
+    "title": "Horóscopo Semanal de Leão (21/12 a 27/12): Organização profissional e equilíbrio entre convivência e privacidade",
+    "url": "https://www.terra.com.br/vida-e-estilo/horoscopo/universo-interior/horoscopo-semanal-de-leao-2112-a-2712-organizacao-profissional-e-equilibrio-entre-convivencia-e-privacidade,c7bcf25035ca5079b7e17a1ef122aa26jfjtf268.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/17/795431874-073f1142-6133-4079-af66-010083b57194.jpg"
   },
   {
     "site": "BBC",
@@ -127,27 +157,27 @@
   },
   {
     "site": "G1",
-    "title": "Escala 5x2 no agronegocio pode criar 300 mil novos postos de trabalho e aumentar custos de produção, diz estudo",
-    "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/20/escala-5x2-no-agronegocio-pode-criar-300-mil-novos-postos-de-trabalho-e-aumentar-custos-de-producao-diz-estudo.ghtml",
-    "image": "https://s2-g1.glbimg.com/b7Qo3qelZ2ZEz3YJtXEFtHfTlm8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/e/I/tjG9RKRB203jWBotrwFA/exportacao-carne-bovina-28-05-2025.mov-snapshot-00.52.452.jpg"
+    "title": "Pai doa medula ao filho e menino de 3 anos consegue passar Natal com a família no interior de SP: ‘Uma vitória’",
+    "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/20/pai-doa-medula-ao-filho-e-menino-de-3-anos-consegue-passar-natal-com-a-familia-no-interior-de-sp-uma-vitoria.ghtml",
+    "image": "https://s2-g1.glbimg.com/zOcnk9EkovWB5dSLvOTd2-4Ojl4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/T/mATKNOS7A5c9G9ikS3aw/g1-2026-02-03t124957.888.png"
   },
   {
     "site": "UOL",
-    "title": "Lula, na onda azul, mudou de estilo para tratar com Trump",
-    "url": "https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/lula-na-onda-azul-mudou-de-estilo-para-tratar-com-trump.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/19/17977157806b26f7449df75_1797715780_3x2_rt.jpg"
+    "title": "Sob influência do El Niño, verão deve ter chuva e temperatura acima da média em SP",
+    "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/sob-influencia-do-el-nino-verao-deve-ter-chuva-e-temperatura-acima-da-media-em-sp.shtml",
+    "image": "https://f.i.uol.com.br/fotografia/2026/12/16/17974612376b2314f5bb748_1797461237_3x2_rt.jpg"
   },
   {
     "site": "CNN Brasil",
-    "title": "Protesto contra Milei marca 25 anos da crise que levou à fuga de presidente na Argentina",
-    "url": "https://www.cnnbrasil.com.br/internacional/protesto-contra-milei-marca-25-anos-da-crise-que-levou-a-fuga-de-presidente-na-argentina/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Manifestantes-protestam-contra-o-governo-Javier-Milei.png?w=1200&h=630&crop=1"
+    "title": "Análise: Emendas podem criar tensão Lula-Congresso",
+    "url": "https://www.cnnbrasil.com.br/politica/analise-emendas-podem-criar-tensao-lula-congresso/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/08/trio_969427.jpg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Não foi o piloto! Identidade do admirador de Virgínia Fonseca em Dubai é revelada; saiba quem enviou buquês gigantes de flores para a influencer",
-    "url": "https://www.terra.com.br/diversao/gente/nao-foi-o-piloto-identidade-do-admirador-de-virginia-fonseca-em-dubai-e-revelada-saiba-quem-enviou-buques-gigantes-de-flores-para-a-influencer,b880ad2d295d67b96d502997e72469a9f15si4pe.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/20/895377563-463e37be84b1e080-1400x823-2.jpg"
+    "title": "Horóscopo Semanal de Gêmeos (21/12 a 27/12): Reconhecimento profissional e surpresas movimentam a rotina",
+    "url": "https://www.terra.com.br/vida-e-estilo/horoscopo/universo-interior/horoscopo-semanal-de-gemeos-2112-a-2712-reconhecimento-profissional-e-surpresas-movimentam-a-rotina,f1e60de7f8208be49662adb513570f7cvm889ms0.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/17/981592930-9aa8a550-babe-4203-840c-de65c29e63dd.jpg"
   },
   {
     "site": "BBC",
@@ -157,27 +187,27 @@
   },
   {
     "site": "G1",
-    "title": "Deputado estadual reeleito de PE e outros dois réus vão a júri popular por morte de lutador de jiu-jítsu na PB",
-    "url": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/20/justica-juri-popular-morte-lutador-jiu-jitsu-pb.ghtml",
-    "image": "https://s2-g1.glbimg.com/QwwD95QpPoGaO3DoW5dzcGIXTS0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/H/ND7l6rRXSicR22fKrQuw/dannilo-godoy-rufino-gomes.jpg"
+    "title": "Professor de matemática é eleito um dos 20 melhores do Brasil em olimpíada: 'Honra gigantesca'",
+    "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/20/professor-de-matematica-e-eleito-um-dos-20-melhores-do-brasil-em-olimpiada-honra-gigantesca.ghtml",
+    "image": "https://s2-g1.glbimg.com/DNsXn57rEkcF8tBiCRX1QV794mU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/e/POfgrVTEyiGIpRqmlWcQ/whatsapp-image-2026-12-18-at-18.51.18.jpeg"
   },
   {
     "site": "UOL",
-    "title": "Kast faz 4ª reforma ministerial no Chile em menos de um ano de mandato",
-    "url": "https://www1.folha.uol.com.br/mundo/2026/12/kast-faz-4a-reforma-ministerial-no-chile-em-menos-de-um-ano-de-mandato.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/19/17976643206b262e40b4412_1797664320_3x2_xl.jpg"
+    "title": "Homem é baleado na perna ao sair de comércio em Mauá da Serra",
+    "url": "https://tnonline.uol.com.br/noticias/vale-do-ivai/homem-e-baleado-na-perna-ao-sair-de-comercio-em-maua-da-serra-1183923",
+    "image": "https://cdn.tnonline.com.br/img/Instant-Article/1180000/homem-foi-baleado-em-maua-da-serra-01183923-0-202612200754.jpg?xid=1890289"
   },
   {
     "site": "CNN Brasil",
-    "title": "CNI, CNC, CNA e CNT dizem que adiamento da tributária contribui para transição mais segura",
-    "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cni-cnc-cna-e-cnt-dizem-que-adiamento-da-tributaria-contribui-para-transicao-mais-segura/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/08/GettyImages-1426582974.jpg?w=1200&h=630&crop=1"
+    "title": "Aliados avisam Bolsonaro que diminuição da pena pode demorar",
+    "url": "https://www.cnnbrasil.com.br/politica/aliados-avisam-bolsonaro-que-diminuicao-da-pena-pode-demorar/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportDomesticNews/tagreuters.com2026binary_LYNXMPEM4316I-BASEIMAGE.jpg?w=800&h=533&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Apresentador do Brasil Urgente tem aliança roubada quando estava a caminho da Band",
-    "url": "https://www.terra.com.br/diversao/tv/apresentador-do-brasil-urgente-tem-alianca-roubada-quando-estava-a-caminho-da-band,d32a49873670d5e19b5f7f19634d3e4e1pigavg6.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/20/design-sem-nome-2026-12-19t223653-712-sl6664dere5i.png"
+    "title": "Céu da Semana (21/12 a 27/12): Solstício e Lua Cheia equilibram compromissos e laços afetivos",
+    "url": "https://www.terra.com.br/vida-e-estilo/horoscopo/universo-interior/ceu-da-semana-2112-a-2712-solsticio-e-lua-cheia-equilibram-compromissos-e-lacos-afetivos,caae77f7d3d78daae64b0e0d8fc3e59f6aejewbt.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/17/359905869-610f0980-754d-4571-86ff-f5729240403b.jpg"
   },
   {
     "site": "BBC",
@@ -187,27 +217,27 @@
   },
   {
     "site": "G1",
-    "title": "Pesquisador e um dos fundadores da Embrapa: quem foi Eliseu Alves",
-    "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/20/pesquisador-e-um-dos-fundadores-da-embrapa-quem-foi-eliseu-alves.ghtml",
-    "image": "https://s2-g1.glbimg.com/5ugE5YOwFDWZ8KAVa-e28prTDQA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/G/32326ZRUOW8PHPWqmfuw/fonte-embrapa-2.jpg"
+    "title": "Festa sem susto: como planejar a segurança das confraternizações de fim de ano",
+    "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/segvap-segvap-seguranca-e-servicos/noticia/2026/12/20/festa-sem-susto-como-planejar-a-seguranca-das-confraternizacoes-de-fim-de-ano.ghtml",
+    "image": "https://s2-g1.glbimg.com/CHnmjtDazhZPDsUi6VTn7_5QDjU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/M/L8MpCET0KysSsI1V2p5g/segvap-1.1.jpg"
   },
   {
     "site": "UOL",
-    "title": "O racismo disfarçado de sabedoria",
-    "url": "https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/o-racismo-disfarcado-de-sabedoria.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/19/17977182946b2701161843a_1797718294_3x2_rt.jpg"
+    "title": "RJ tem ventos de 112 km/h e mais de 200 ocorrências ligadas às chuvas",
+    "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/20/defesa-civil-do-rj-envia-45-alertas-severos-por-chuva-a-41-municipios.ghtm",
+    "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "Adiamento da reforma tributária vai ajudar a organizar transição, diz tributarista",
-    "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-vai-ajudar-a-organizar-transicao-diz-tributarista/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/01/54270672584_07d45f49fa_o.jpg?w=1200&h=630&crop=1"
+    "title": "Florestas plantadas abastecem indústria da moda com fibras renováveis",
+    "url": "https://www.cnnbrasil.com.br/agro/florestas-plantadas-abastecem-industria-da-moda-com-fibras-renovaveis/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Florestas2-Divulgacao-AMIF.jpg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Alan Franco vai render valor expressivo ao Atlético-MG",
-    "url": "https://www.terra.com.br/esportes/atletico-mg/alan-franco-vai-render-valor-expressivo-ao-atletico-mg,bf7f8f32e42ef7f9883212b0638f406d24njzt6x.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/20/1038825390-alan-franco.jpg"
+    "title": "Horóscopo Semanal de Escorpião (21/12 a 27/12): Novidades, criatividade e projetos em destaque",
+    "url": "https://www.terra.com.br/vida-e-estilo/horoscopo/universo-interior/horoscopo-semanal-de-escorpiao-2112-a-2712-novidades-criatividade-e-projetos-em-destaque,913231555f31e5dfa811f051a62363f2wnsyfcn6.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/17/462066419-13e21092-1ba1-485a-a952-8461eec59026.jpg"
   },
   {
     "site": "BBC",
@@ -217,27 +247,27 @@
   },
   {
     "site": "G1",
-    "title": "Tereza Cristina diz que pode atrair senadores que não votariam em Marinho na disputa pelo comando do Senado; leia entrevista",
-    "url": "https://g1.globo.com/politica/noticia/2026/12/20/tereza-cristina-diz-que-pode-atrair-senadores-que-nao-votariam-em-marinho-na-disputa-pelo-comando-do-senado-leia-entrevista.ghtml",
-    "image": "https://s2-g1.glbimg.com/dyZOMzqMmLvH9I0NPltVsun7D3U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/G/y7AgFmRnKCXUOMWbGvwg/55310863239-caa72ea312-o.jpg"
+    "title": "Bebê dono de empresa, peixes mortos e nova ponte na BR-116: veja as mais lidas",
+    "url": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/20/bebe-dono-de-empresa-peixes-mortos-e-nova-ponte-na-br-116-veja-as-mais-lidas.ghtml",
+    "image": "https://s2-g1.glbimg.com/NAvkXu24ffsoVFHfjPvni_e9yTY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/V/Q0fBN4QkKjWTzaBiyCUA/novo.jpeg"
   },
   {
     "site": "UOL",
-    "title": "Neofascistas reergueram a cabeça na Itália, diz escritor",
-    "url": "https://www1.folha.uol.com.br/mundo/2026/12/neofascistas-reergueram-a-cabeca-na-italia-diz-escritor.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/19/17976850866b267f5ef106b_1797685086_3x2_rt.jpg"
+    "title": "Entregador fica ferido após colidir na traseira de carro na BR-369 em Arapongas",
+    "url": "https://tnonline.uol.com.br/noticias/arapongas/entregador-fica-ferido-apos-colidir-na-traseira-de-carro-na-br-369-em-arapongas-1183922",
+    "image": "https://cdn.tnonline.com.br/img/Artigo-Destaque/1180000/acidente-mobilizou-equipe-de-socorro-na-motiva-par-01183922-0-202612200743.jpg?xid=1890280"
   },
   {
     "site": "CNN Brasil",
-    "title": "Fux flexibiliza regras para empréstimo ao governo do DF em acordo de socorro ao BRB",
-    "url": "https://www.cnnbrasil.com.br/politica/fux-flexibiliza-regras-para-emprestimo-ao-governo-do-df-em-acordo-de-socorro-ao-brb/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/ministro-luiz-fux-plenario-stf.jpg?w=1200&h=630&crop=1"
+    "title": "Fogos de artifício: as lesões mais comuns e os primeiros socorros",
+    "url": "https://www.cnnbrasil.com.br/saude/fogos-de-artificio-as-lesoes-mais-comuns-e-os-primeiros-socorros/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2022/06/WhatsApp-Image-2022-06-19-at-13.08.02.jpeg?w=1060&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Em jogo com golaço e confusão, River Plate é campeão na Argentina",
-    "url": "https://www.terra.com.br/esportes/argentina/em-jogo-com-golaco-e-confusao-river-plate-e-campeao-na-argentina,1fa6730a1289407104b1596136f9ab70jkhf2fny.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/20/252877351-river-plate-x-belgrano-de-cordoba-3-610x400.jpg"
+    "title": "Horóscopo Semanal de Virgem (21/12 a 27/12): Soluções práticas trazem alívio e abrem caminhos profissionais",
+    "url": "https://www.terra.com.br/vida-e-estilo/horoscopo/universo-interior/horoscopo-semanal-de-virgem-2112-a-2712-solucoes-praticas-trazem-alivio-e-abrem-caminhos-profissionais,86d0aafa7249f949d3b34299a968e9c9zxivoe5c.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/17/1542028005-2cf53e20-5f33-42c2-91d0-41989f8d81eb.jpg"
   },
   {
     "site": "BBC",
@@ -247,56 +277,26 @@
   },
   {
     "site": "G1",
-    "title": "Morre Milton Perácio, fundador e presidente da Acadêmicos do Grande Rio",
-    "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/19/morre-milton-peracio-fundador-e-presidente-de-honra-da-grande-rio.ghtml",
-    "image": "https://s2-g1.glbimg.com/xu5_7SSLu2EWyJw7BaFZ0hvaE3Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/R/1LqrtyTVA3ewgC4wECFA/576384402-18368323612082605-2097133985795965423-n.jpg"
+    "title": "Irmãos viajando sozinhos em ônibus clandestino e investigação de queda de torre que matou 6: veja as mais lidas da semana",
+    "url": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/20/irmaos-viajando-sozinhos-em-onibus-clandestino-e-investigacao-de-queda-de-torre-que-matou-6-veja-as-mais-lidas-da-semana.ghtml",
+    "image": "https://s2-g1.glbimg.com/XuNsP9cpwfOVxI79yVYHht7nHf4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/8/cgpH1fRteAMFAfk92KIA/whatsapp-image-2026-12-16-at-05.38.04-2-1-.jpeg"
   },
   {
     "site": "UOL",
-    "title": "Quase fui vítima de um golpe literário",
-    "url": "https://www1.folha.uol.com.br/colunas/giovana-madalosso/2026/12/quase-fui-vitima-de-um-golpe-literario.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2025/07/03/1751546066686678d2e27b4_1751546066_3x2_rt.jpg"
+    "title": "Jovem de 21 anos morre após ser golpeado no pescoço em Marilândia do Sul",
+    "url": "https://tnonline.uol.com.br/noticias/vale-do-ivai/jovem-de-21-anos-morre-apos-ser-golpeado-no-pescoco-em-marilandia-do-sul-1183921",
+    "image": "https://cdn.tnonline.com.br/img/Instant-Article/1010000/O-caso-foi-na-madrugada-deste-domingo-01019217-0-202508310744.jpg?xid=1890276"
   },
   {
     "site": "CNN Brasil",
-    "title": "Falta sinalização mais contundente sobre como resolver o problema fiscal, avalia investidor",
-    "url": "https://www.cnnbrasil.com.br/economia/money/mercado/falta-sinalizacao-mais-contundente-sobre-como-resolver-o-problema-fiscal-avalia-investidor/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/05/ChatGPT-Image-20-de-mai.-de-2026-21_23_33.png?w=1200&h=630&crop=1"
+    "title": "Uberização, pejotização, laqueadura e vasectomia: as pautas que o STF deixa para julgar em 2027",
+    "url": "https://www.cnnbrasil.com.br/politica/uberizacao-pejotizacao-laqueadura-e-vasectomia-as-pautas-que-o-stf-deixa-para-julgar-em-2027/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/fachada-stf-plenario-2.jpg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Internacional vai receber valor expressivo graças a Rochet",
-    "url": "https://www.terra.com.br/esportes/internacional/internacional-vai-receber-valor-expressivo-gracas-a-rochet,b0eb883254c4cda9b9b3ef4c2d10a75e2r4nugx2.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/20/1726828401-sergio-rochet-goleiro-do-internacional.jpg"
-  },
-  {
-    "site": "BBC",
-    "title": "'Espere eu crescer que te mostro': menina que defendeu igualdade de gênero na TV nos anos 70 se torna advogada condecorada",
-    "url": "https://www.bbc.com/portuguese/articles/c3wy0y4nyyvro?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/b93b/live/1ddea2e0-fac4-11f1-b462-6bbda1ac84cb.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "Antonio Carlos Secchin assume presidência da Academia Brasileira de Letras",
-    "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/19/antonio-carlos-secchin-assume-presidencia-da-academia-brasileira-de-letras.ghtml",
-    "image": "https://s2-g1.glbimg.com/jqfppxdLlfMzKYsLaLNoKfa1xkE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/8/sXORAmQoqnGgJA4BfzYw/captura-de-tela-2026-12-19-222544.png"
-  },
-  {
-    "site": "UOL",
-    "title": "O teatro não é fake, é trans",
-    "url": "https://www1.folha.uol.com.br/colunas/becky-korich/2026/12/o-teatro-nao-e-fake-e-trans.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/19/17977097616b26dfc139889_1797709761_3x2_rt.jpg"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Após deixar a CBF, Rodrigo Caetano acerta chegada ao Botafogo",
-    "url": "https://www.cnnbrasil.com.br/esportes/futebol/vasco-da-gama/apos-deixar-a-cbf-rodrigo-caetano-acerta-chegada-ao-botafogo/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/CONVOCACAO09092026-1-RODRIGO-CAETANO-1-e1789074162916.jpg?w=1200&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "JETOUR vende 10 mil carros no Brasil e investe R$ 800 milhões",
-    "url": "https://www.terra.com.br/mobilidade/jetour-vende-10-mil-carros-no-brasil-e-investe-r-800-milhoes,83de3fd36399171513c23e549f006295q1ss9z5r.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/20/263773331-jetour-t2-xwd-4x4-mecanica-online-52.jpg"
+    "title": "Horóscopo Semanal de Peixes (21/12 a 27/12): Visibilidade em alta favorece novas conexões, parcerias e afeto",
+    "url": "https://www.terra.com.br/vida-e-estilo/horoscopo/universo-interior/horoscopo-semanal-de-peixes-2112-a-2712-visibilidade-em-alta-favorece-novas-conexoes-parcerias-e-afeto,9ee77eeff3111cf41d63b84e49f521aavfv2he5n.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/17/434699775-84a4c925-82c7-4eb1-bc02-60d7755260fd.jpg"
   }
 ]
