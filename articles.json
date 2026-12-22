@@ -1,93 +1,183 @@
 [
   {
     "site": "BBC",
-    "title": "O que a reforma em casas de Kim Jong-un revela sobre a Coreia do Norte",
+    "title": "Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia",
+    "url": "https://www.bbc.com/portuguese/articles/crpdw6p74zlyo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/f260/live/afb1b780-ee75-11f1-b90e-97940d1d4fba.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Carro pega fogo após colisão frontal e duas pessoas morrem na BR-163 em MS",
+    "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/22/carro-pega-fogo-apos-colisao-frontal-e-duas-pessoas-morrem-na-br-163-em-ms.ghtml",
+    "image": "https://s2-g1.glbimg.com/yE85hhI6WXRs32kP8IEKQw5iaWQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/V/WTJC8CREGA4PdfFMYCKQ/chuva-5-.png"
+  },
+  {
+    "site": "UOL",
+    "title": "EUA só avaliarão garantias à Ucrânia após acordo com a Rússia",
+    "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/22/eua-condicionam-analise-de-garantias-a-ucrania-a-acordo-com-russia.ghtm",
+    "image": ""
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Vice-presidente da Argentina é convidada para posse de Lula; Milei fica de fora",
+    "url": "https://www.cnnbrasil.com.br/internacional/vice-presidente-da-argentina-e-convidada-para-posse-de-lula-milei-fica-de-fora/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/08/357017579_18370947166016145_13763844649406154_n-e1692043681408.jpg?w=1080&h=607&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "SBT confirma programação da semana de Natal com atrações especiais no fim de noite",
+    "url": "https://www.terra.com.br/diversao/tv/sbt-confirma-programacao-da-semana-de-natal-com-atracoes-especiais-no-fim-de-noite,40d06ed7f1ac37d25973f8e7923f9c100hgngg4b.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/1008877954-20261202-materias-em-geral-sites-4.jpg"
+  },
+  {
+    "site": "BBC",
+    "title": "PF mira Flávio Bolsonaro e Willer Tomaz em operação contra lavagem de dinheiro",
+    "url": "https://www.bbc.com/portuguese/articles/crgqq830yglqo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/6095/live/bbfe9750-fe02-11f1-857b-116d6e26972c.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Pacientes e funcionários do Natea fazem cantata de Natal em Santarém",
+    "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/22/pacientes-e-funcionarios-do-natea-fazem-cantata-de-natal-em-santarem.ghtml",
+    "image": "https://s2-g1.glbimg.com/Je5Lm_m4gwcxEDKPMj8GXcwx5xo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/7/RZ0xGpQDC79bzz3Cjx6g/whatsapp-image-2026-04-01-at-23.22.30.jpeg"
+  },
+  {
+    "site": "UOL",
+    "title": "Helena, Cecília e Miguel são os nomes de bebês mais registrados em 2026",
+    "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/22/helena-cecilia-e-miguel-lideram-ranking-de-nomes-mais-registrados-em-2026.ghtm",
+    "image": ""
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Corinthians mostra otimismo para renovar com André Ramalho; entenda o cenário",
+    "url": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-mostra-otimismo-para-renovar-com-andre-ramalho-entenda-o-cenario/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/251487-e1797943593104.jpg?w=1200&h=630&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Maré de prosperidade em 2027: estes 5 signos vão ganhar muito dinheiro no próximo ano; veja se o seu está na lista",
+    "url": "https://www.terra.com.br/vida-e-estilo/horoscopo/mare-de-prosperidade-em-2027-estes-5-signos-vao-ganhar-muito-dinheiro-no-proximo-ano-veja-se-o-seu-esta-na-lista,6739072f34ecaef9585fdcefbc7eb91952a9sh8v.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/162173154-d3ecfe5c3a5f057e-1400x823-1.jpg"
+  },
+  {
+    "site": "BBC",
+    "title": "Invasão dos EUA em Cuba seria 'convite ao desastre', diz líder democrata à BBC",
+    "url": "https://www.bbc.com/portuguese/articles/cwvgglegvx02o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/88ed/live/9d3ee940-fde5-11f1-857b-116d6e26972c.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Jovem é preso e quatro adolescentes apreendidos com drogas em Três Rios",
+    "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/22/jovem-e-preso-e-quatro-adolescentes-apreendidos-com-drogas-em-tres-rios.ghtml",
+    "image": "https://s2-g1.glbimg.com/-_NPaakeXkWVwlC7Dd1JNDM7mow=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/Q/nOArY7Tc2VBhISfponbw/whatsapp-image-2026-12-22-at-09.43.39.jpeg"
+  },
+  {
+    "site": "UOL",
+    "title": "Ataque no Iraque mata comandante de facção pró-Irã, e Teerã promete 'vingança dolorosa'",
+    "url": "https://www1.folha.uol.com.br/mundo/2026/12/ataque-no-iraque-mata-comandante-de-faccao-pro-ira-e-teera-promete-vinganca-dolorosa.shtml",
+    "image": "https://f.i.uol.com.br/fotografia/2026/12/22/17979443966b2a744c475d2_1797944396_3x2_rt.jpg"
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "“Eu decepcionei vocês”: CEO da Nvidia pede desculpas a funcionários por “falhas pessoais”",
+    "url": "https://www.cnnbrasil.com.br/economia/money/negocios/eu-decepcionei-voces-ceo-da-nvidia-pede-desculpas-a-funcionarios-por-falhas-pessoais/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXNPEMBF0WV-BASEIMAGE.jpg?w=800&h=533&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Quem Ama Cuida: Pilar será assassinada no último capítulo da novela; saiba por quem",
+    "url": "https://www.terra.com.br/diversao/quem-ama-cuida-pilar-sera-assassinada-no-ultimo-capitulo-da-novela-saiba-por-quem,3978e1fd3d6c094e4dc44c46e0d84fadqpeskmc4.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/604061663-pilar-isabel-teixeira-qac-novela-reproducao-globofixedlarge.jpg"
+  },
+  {
+    "site": "BBC",
+    "title": "Os rejeitados da Berghain: por que é tão difícil entrar na boate mais famosa da Alemanha?",
+    "url": "https://www.bbc.com/portuguese/articles/c69w90ryyjw7o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/bd63/live/20bbfc60-fdfd-11f1-9c21-952c94c219bc.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "UNICOS Incorporadora entrega 200 casas do CasaUN Vista Norte em Rio Preto",
+    "url": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/especial-publicitario/unicos/noticia/2026/12/22/unicos-incorporadora-entrega-200-casas-do-casaun-vista-norte-em-rio-preto.ghtml",
+    "image": "https://s2-g1.glbimg.com/OeGinx3WtHTnhx3NAA0RFgXAjB4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/o/75LrTvSuiQ7A2RMDemJg/unicos-3-1-.jpg"
+  },
+  {
+    "site": "UOL",
+    "title": "PM apreende espingarda após corpo esquartejado no Paraná",
+    "url": "https://tnonline.uol.com.br/noticias/parana/pm-apreende-espingarda-apos-corpo-esquartejado-no-parana-1184363",
+    "image": "https://cdn.tnonline.com.br/img/Artigo-Destaque/1180000/o-armamento-foi-localizado-por-uma-equipe-da-rotam-01184363-0-202612221010.webp?xid=1891284"
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "China ameaça retaliar EUA após aval parlamentar a maior controle de exportação de chips",
+    "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/china-ameaca-retaliar-eua-apos-aval-parlamentar-a-maior-controle-de-exportacao-de-chips/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMBL0VJ-BASEIMAGE.jpg?w=800&h=533&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Cuca vê espaço para troca e cita trio do Santos em negociação por Jacy",
+    "url": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/cuca-ve-espaco-para-troca-e-cita-trio-do-santos-em-negociacao-por-jacy,61235a2ac5a51c8b3a22bff63debc1359rh3vaw6.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/2031990195-55524151825d4ae10a220c-610x400.jpg"
+  },
+  {
+    "site": "BBC",
+    "title": "O missionário que virou ateu ao viver com indígenas brasileiros e fez surpreendente 'descoberta' sobre história da linguagem",
+    "url": "https://www.bbc.com/portuguese/articles/cmd66qyndl83o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/6096/live/7f1413e0-fd96-11f1-857b-116d6e26972c.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Moradores de quatro bairros de São José reclamam de água marrom e com mau cheiro nas torneiras",
+    "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/22/moradores-de-quatro-bairros-de-sao-jose-reclamam-de-agua-marrom-e-com-mau-cheiro-nas-torneiras.ghtml",
+    "image": "https://s2-g1.glbimg.com/V4FG3psSN1rZCMKPLsi5zOuBbaM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/f/vNyXw0RlacZdetaT0f1A/texto-do-seu-paragrafo-50-.png"
+  },
+  {
+    "site": "UOL",
+    "title": "Novo arcebispo da Arquidiocese de São Paulo concorreu a papa no conclave",
+    "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/22/novo-arcebispo-da-arquidiocese-de-sao-paulo-fez-parte-do-conclave-em-2025.ghtm",
+    "image": ""
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Dólar sobe enquanto nova lei americana sobre exportação de chips pressiona mercados",
+    "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-22-dezembro-2026/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMB92G0-BASEIMAGE.jpg?w=800&h=533&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Tem 8.700 quilômetros, ancora em quatro pontos da Espanha e estará pronto em junho de 2027: é o cabo submarino Medusa",
+    "url": "https://www.terra.com.br/byte/tem-8700-quilometros-ancora-em-quatro-pontos-da-espanha-e-estara-pronto-em-junho-de-2027-e-o-cabo-submarino-medusa,7e7ae1d6904eb89d70ea4b26f6a630bbtj76qzlf.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/1674165995-13662000.jpeg"
+  },
+  {
+    "site": "BBC",
+    "title": "O que as recentes reformas em casas de Kim Jong-un revelam sobre o regime da Coreia do Norte",
     "url": "https://www.bbc.com/portuguese/articles/ckq66rq6zzv2o?at_medium=RSS&at_campaign=rss",
     "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/dc6d/live/df002c40-f926-11f1-8195-9b194497d3ab.jpg"
   },
   {
     "site": "G1",
-    "title": "Previsão do tempo hoje para Pelotas (RS): Sol com algumas nuvens; chove rápido durante o dia e à noite",
-    "url": "https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-pelotas-rs-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-    "image": "https://s2-g1.glbimg.com/l-mdyeaYBXTKUx1twGfUHyRjOVs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/6/qlIA01Rm2xGZhpf5cuuQ/previsao-tempo-pelotas-2026-12-22-image-today.jpeg"
+    "title": "Casas Bahia apresenta plano de recuperação judicial para renegociar R$ 17,3 bilhões em dívidas",
+    "url": "https://g1.globo.com/economia/noticia/2026/12/22/casas-bahia-apresenta-plano-de-recuperacao-judicial-para-renegociar-r-173-bilhoes-em-dividas.ghtml",
+    "image": "https://s2-g1.glbimg.com/jUMHwddNxO1eky7Kzu04sNeD4Lg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/2/iokNNWQVqsiBFrPztDjA/thumb-fotos-2026-08-28t173140.036.jpg"
   },
   {
     "site": "UOL",
-    "title": "Cientista morto no Irã liderava projeto de armas químicas, dizem fontes",
-    "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/22/cientista-morto-no-ira-liderava-projeto-de-armas-quimicas-dizem-fontes.ghtm",
-    "image": ""
+    "title": "Corpo esquartejado é localizado em imóvel no Paraná",
+    "url": "https://tnonline.uol.com.br/noticias/parana/corpo-esquartejado-e-localizado-em-imovel-no-parana-1184362",
+    "image": "https://cdn.tnonline.com.br/img/Artigo-Destaque/1180000/a-ocorrencia-foi-atendida-por-equipes-do-26-batalh-01184362-0-202612221007.webp?xid=1891280"
   },
   {
     "site": "CNN Brasil",
-    "title": "Revolta de familiares marca 10º dia de buscas por vítimas de explosão em mina na Índia",
-    "url": "https://www.cnnbrasil.com.br/internacional/revolta-de-familiares-marca-10o-dia-de-buscas-por-vitimas-de-explosao-em-mina-na-india/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Familias-de-mineiros-indianos-presos-exigem-respostas-e-entram-em-confronto-com-a-policia-apos-o-desastre.png?w=818&h=376&crop=1"
+    "title": "Republicanos insistirá em Pomini para ministério de Lula",
+    "url": "https://www.cnnbrasil.com.br/politica/republicanos-insistira-em-pomini-para-ministerio-de-lula/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/06/BR_CNN_190626_CONEXAO_INFRA_CLEAN_frame_39978.jpeg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "México suspende 10 jogadores por manipulação de partidas de futebol para favorecer apostas",
-    "url": "https://www.terra.com.br/esportes/futebol/mexico-suspende-10-jogadores-por-manipulacao-de-partidas-de-futebol-para-favorecer-apostas,3fa29d0654a33c2f6d25fd8327ba6fc9097a4yx4.html",
-    "image": "https://s1.trrsf.com/update-1698692222/fe/zaz-mod-t360-icons/svg/logos/terra-16x9-borda.png"
-  },
-  {
-    "site": "BBC",
-    "title": "Como está a vida na Arábia Saudita sob ataque dos houthis",
-    "url": "https://www.bbc.com/portuguese/watch/cr866l6lj95lo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/ca79/live/e8932e70-fd8a-11f1-b462-6bbda1ac84cb.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "Previsão do tempo hoje para Passa Sete (RS): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-    "url": "https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-passa-sete-rs-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
-    "image": "https://s2-g1.glbimg.com/NyHQbvTptgjYY1SH6rzuL5FQMCA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/7/XgiK7ORXA0jUnweUDRXQ/previsao-tempo-passa-sete-2026-12-22-image-today.jpeg"
-  },
-  {
-    "site": "UOL",
-    "title": "Fux diverge de Gilmar no STF e critica proposta sobre decisões monocráticas",
-    "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/fux-diverge-de-gilmar-no-stf-e-critica-proposta-sobre-decisoes-monocraticas.ghtm",
-    "image": ""
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Musk e SpaceX começam a distribuir US$ 2,8 bilhões em ações para crianças nos EUA",
-    "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/musk-e-spacex-comecam-a-distribuir-us-28-bilhoes-em-acoes-para-criancas-nos-eua/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXNPEMBG0VW-BASEIMAGE.jpg?w=800&h=533&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Copa Brasil feminina de 2027: confira os confrontos",
-    "url": "https://www.terra.com.br/esportes/volei/copa-brasil-feminina-de-2027-confira-os-confrontos,16bc8419457d8199c87b4c9e3c686c82gdtfyd92.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/762390134-word-press202612212259500000-ms2ffw-610x400.jpg"
-  },
-  {
-    "site": "BBC",
-    "title": "O que aconteceu com meninas que pediam igualdade em 1971: 'Melhores trabalhos da BBC são feitos por homens'",
-    "url": "https://www.bbc.com/portuguese/watch/c6kgg2rmyrzro?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/7513/live/9fb5b410-fd81-11f1-83aa-1be806eb3ef7.png"
-  },
-  {
-    "site": "G1",
-    "title": "Previsão do tempo hoje para Pinhal (RS): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-    "url": "https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-pinhal-rs-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-    "image": "https://s2-g1.glbimg.com/X_CyaVre2l0w0rNF_h-KkAI4Kkk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/o/JFQXUUTNqydMervz6luA/previsao-tempo-pinhal-2026-12-22-image-today.jpeg"
-  },
-  {
-    "site": "UOL",
-    "title": "Consumidores reclamam de preços altos nas compras de última hora para o Natal",
-    "url": "https://www1.folha.uol.com.br/mercado/2026/12/consumidores-reclamam-de-precos-altos-nas-compras-de-ultima-hora-para-o-natal.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/21/17978788796b29745f0d536_1797878879_3x2_rt.jpg"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Mendonça suspende julgamento sobre “guerra de liminares” no STF após divergência de Fux",
-    "url": "https://www.cnnbrasil.com.br/politica/fux-rebate-criticas-de-gilmar-e-vota-contra-proposta-que-impede-ministros-de-derrubar-decisoes-de-colegas/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/andre-mendonca-plenario-stf-1.jpg?w=1200&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Nebraska, com Carol titular, ganha outra na LOVB",
-    "url": "https://www.terra.com.br/esportes/volei/nebraska-com-carol-titular-ganha-outra-na-lovb,0699b0f6a12a4dd289ca4ae9d72630a3ebvcet2n.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/1820998471-carolanarodada2lovb26b-ctv6ff-610x400.jpg"
+    "title": "Internacional tem mais nove saídas do elenco em meio à reformulação; saiba quais",
+    "url": "https://www.terra.com.br/esportes/internacional/internacional-tem-mais-nove-saidas-do-elenco-em-meio-a-reformulacao-saiba-quais,6c339126951caedee6210710244fd05fl8mom4tx.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/1152534421-internacional-v-river-plate-copa-conmebol-libertadores-2023-1-2048x1365.jpg"
   },
   {
     "site": "BBC",
@@ -97,27 +187,27 @@
   },
   {
     "site": "G1",
-    "title": "Previsão do tempo hoje para Pedras Altas (RS): Sol com muitas nuvens a nublado com chuva de manhã; tarde com temporal e noite chuvosa",
-    "url": "https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-pedras-altas-rs-sol-com-muitas-nuvens-a-nublado-com-chuva-de-manha-tarde-com-temporal-e-noite-chuvosa.ghtml",
-    "image": "https://s2-g1.glbimg.com/uWXPf5GHJa9KtYvVB07wTB9BNVs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/J/jNkYhrQ9eSKnDdvbTivA/previsao-tempo-pedras-altas-2026-12-22-image-today.jpeg"
+    "title": "Vídeo: Cantora Stefhany viraliza após ser surpreendida por 'coral gospel' formado por presos durante apresentação em presídio no PI",
+    "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/22/video-stefany-apresentacao-presidio.ghtml",
+    "image": "https://s2-g1.glbimg.com/-Zpdk9atR3_6Yww-_pDZf2PCTHg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/m/E2cB7BTMerswam2mzpzA/copia-de-edicao-imagens-g1-4-.jpg"
   },
   {
     "site": "UOL",
-    "title": "Defesa Civil emite alerta para temporais nos primeiros dias de verão em SP",
-    "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/22/defesa-civil-emite-alerta-para-temporais-nos-primeiros-dias-de-verao-em-sp.ghtm",
+    "title": "PF e Marinha investigam origem de óleo em praias do Nordeste; casos reduzem",
+    "url": "https://noticias.uol.com.br/colunas/carlos-madeiro/2026/12/22/pf-e-marinha-investigam-origem-de-oleo-em-praias-do-nordeste-casos-reduzem.htm",
     "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "Objeto misterioso e brilhante surge no céu do Nordeste e assusta moradores, mas é o foguete da Starship lançado de uma base nos EUA",
-    "url": "https://www.cnnbrasil.com.br/ciencia/objeto-misterioso-e-brilhante-surge-no-ceu-do-nordeste-e-assusta-moradores-mas-e-o-foguete-da-starship-lancado-de-uma-base-nos-eua/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/starship.png?w=1200&h=630&crop=1"
+    "title": "Prefeitura de SP tem menos de 24 horas para apresentar ao MP plano de segurança para Réveillon na Avenida Paulista",
+    "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/prefeitura-de-sp-tem-menos-de-24-horas-para-apresentar-ao-mp-plano-de-seguranca-para-reveillon-na-avenida-paulista/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/reveillon.jpg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "'BBB 27': Ex-funcionária do 'Domingão' que virou atriz é dada como certa no reality; saiba quem é",
-    "url": "https://www.terra.com.br/diversao/tv/bbb-27-ex-funcionaria-do-domingao-que-virou-atriz-e-dada-como-certa-no-reality-saiba-quem-e,30efc7aafcee8ec8d5edc247eab3d9ccwz7m96ud.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/467695428-tadeu-schmidt-apresentador-do-bbb-27-e-luciano-huck-no-domingao.jpg"
+    "title": "Signos que devem evitar conflitos nas festas de Natal",
+    "url": "https://www.terra.com.br/vida-e-estilo/horoscopo/signos-que-devem-evitar-conflitos-nas-festas-de-natal,fe92f7581c2b664ba94029d7d7f8b49bc69fvpc4.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/2139574257-1766152665.png"
   },
   {
     "site": "BBC",
@@ -127,27 +217,27 @@
   },
   {
     "site": "G1",
-    "title": "Previsão do tempo hoje para Paraíso do Sul (RS): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-    "url": "https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-paraiso-do-sul-rs-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
-    "image": "https://s2-g1.glbimg.com/twQMThlqqq1JNoZ-GTx6n9QshJw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/d/691sSKSECR0vS0TMlTEQ/previsao-tempo-para-so-do-sul-2026-12-22-image-today.jpeg"
+    "title": "Prefeitura de Timóteo abre prazo para matrículas no Ensino Fundamental; veja documentação exigida",
+    "url": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/22/prefeitura-de-timoteo-abre-prazo-para-matriculas-no-ensino-fundamental-veja-documentacao-exigida.ghtml",
+    "image": "https://s2-g1.glbimg.com/FKthp8HnrNK0EhVpG9LR_ODk1ho=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/d/7ZUdVARjeUhsjd7GhECA/timoteo-1-.jpeg"
   },
   {
     "site": "UOL",
-    "title": "Rock In Rio troca Heineken por Ambev e terá patrocínio da Corona em 2028",
-    "url": "https://c-level.folha.uol.com.br/negocios/2026/12/rock-in-rio-troca-heineken-por-ambev-e-tera-patrocinio-da-corona-em-2028.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/21/17978907306b29a2aa7e429_1797890730_3x2_rt.jpg"
+    "title": "PF cumpre 21 mandados em investigação sobre lavagem em apostas",
+    "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/22/pf-cumpre-21-mandados-em-investigacao-sobre-lavagem-em-apostas.ghtm",
+    "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "Calor intenso deve se manter durante o verão? Meteorologista explica",
-    "url": "https://www.cnnbrasil.com.br/nacional/brasil/calor-intenso-deve-se-manter-durante-o-verao-meteorologista-explica/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/breathtaking-sunset-evening.jpg?w=1200&h=630&crop=1"
+    "title": "Governo muda regras para exportar excedentes de hidrelétricas; consumidores terão 1% do resultado",
+    "url": "https://www.cnnbrasil.com.br/infra/governo-muda-regras-para-exportar-excedentes-de-hidreletricas-consumidores-terao-1-do-resultado/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/08/Estruturas-das-Usinas-0038-1.jpg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Katy Perry foi só o começo? Rock in Rio e Corona fecham parceria até 2032",
-    "url": "https://www.terra.com.br/diversao/musica/rock-in-rio/katy-perry-foi-so-o-comeco-rock-in-rio-e-corona-fecham-parceria-ate-2032,dead44386574ee71eb27e34051d02add6a4i5ie8.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/1836465821-4jx2gap3yfcndet4c6uboirm5i.jpg"
+    "title": "Volkswagen prepara tecnologia eletrônica da Xpeng para Europa",
+    "url": "https://www.terra.com.br/mobilidade/volkswagen-prepara-tecnologia-eletronica-da-xpeng-para-europa,17f1a7959a6c5f1e4aa17e893a4969caqpq3uu52.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/1875340251-volkswagen-id-aura-t6-china-xpeng-carro-eletrico-lidar-1.jpg"
   },
   {
     "site": "BBC",
@@ -157,27 +247,27 @@
   },
   {
     "site": "G1",
-    "title": "Previsão do tempo hoje para Picada Café (RS): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-    "url": "https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-picada-cafe-rs-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
-    "image": "https://s2-g1.glbimg.com/yMVYLFMDANVO_oNJ1MxQxmNLOPA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/s/auaTQcRneUeBAqgvxkyA/previsao-tempo-picada-caf-2026-12-22-image-today.jpeg"
+    "title": "Bombeiros resgatam trabalhador soterrado no Ceará após nove horas de operação",
+    "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/22/bombeiros-resgatam-trabalhador-soterrado-no-ceara-apos-nove-horas-de-operacao.ghtml",
+    "image": "https://s2-g1.glbimg.com/_lIiosKU3KovPueCB16U3SRNIOM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/q/Yc0GZRTDyg28uCumAnyw/soterrado.jpg"
   },
   {
     "site": "UOL",
-    "title": "Anthropic atualiza normas para melhorar controle de grupos de agentes de IA",
-    "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/21/anthropic-atualiza-normas-para-melhorar-controle-de-grupos-de-agentes-de-ia.htm",
-    "image": ""
+    "title": "Como curtir as festas de fim de ano sem exagerar na comida e na bebida",
+    "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/como-curtir-as-festas-de-fim-de-ano-sem-exagerar-na-comida-e-na-bebida.shtml",
+    "image": "https://f.i.uol.com.br/fotografia/2026/12/18/17976385286b25c98003efd_1797638528_3x2_rt.jpg"
   },
   {
     "site": "CNN Brasil",
-    "title": "Ex-aluna de medicina da USP tem pena reduzida pela Justiça por crime de fraude em lotérica",
-    "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/ex-aluna-de-medicina-da-usp-tem-pena-reduzida-pela-justica-por-crime-de-fraude-em-loterica/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/01/ED_NVD_240123_IL_GOLPISTA_USPVideo-Mixdown9_frame_224.jpeg?w=1200&h=630&crop=1"
+    "title": "Prefeitura de SP autoriza R$ 7,24 bilhões em subsídios aos ônibus em 2027",
+    "url": "https://www.cnnbrasil.com.br/infra/prefeitura-de-sp-autoriza-r-724-bilhoes-em-subsidios-aos-onibus-em-2027/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/09/GuilhermeCunha_prefeituradesp2-e1727263821505.jpg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Super Sete 937: concurso acumula e prêmio vai a R$ 1,85 milhão",
-    "url": "https://www.terra.com.br/noticias/super-sete-937-concurso-acumula-e-premio-vai-a-r-185-milhao,a886a7668bf7fe98082b2439ee43cee01nyuxgwi.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/2065645000-bilhete-super-sete-small.jpg"
+    "title": "Botafogo encaminha contratação de Paulo Pezzolano para a temporada 2027",
+    "url": "https://www.terra.com.br/esportes/botafogo/botafogo-encaminha-contratacao-de-paulo-pezzolano-para-a-temporada-2027,f3ca18fa6e0fc0b840b6d3c1692c04f6jhp7r4mu.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/908013393-paulo-pezzolano-09.jpg"
   },
   {
     "site": "BBC",
@@ -187,116 +277,26 @@
   },
   {
     "site": "G1",
-    "title": "Previsão do tempo hoje para Novo Xingu (RS): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-    "url": "https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-novo-xingu-rs-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-    "image": "https://s2-g1.glbimg.com/ufB0do2AY4APwHRS-KpbSWTS6BQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/H/EOTJ2eSUKP7Kp24Vi2zw/previsao-tempo-novo-xingu-2026-12-22-image-today.jpeg"
+    "title": "Crise hídrica: Barragem do Poxim chega a 13,3% do volume de água e chance de rodízio se aproxima",
+    "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/22/crise-hidrica-barragem-do-poxim-chega-a-133percent-do-volume-de-agua.ghtml",
+    "image": "https://s2-g1.glbimg.com/4YzKme0Kwu7EFcFIKcwztjOu30c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/D/zGF16yQ6yMtXRxpsje9A/crop-foto-45-.jpg"
   },
   {
     "site": "UOL",
-    "title": "Marco Aurélio de Carvalho concentra 93,7% das menções sobre disputa pelo Ministério da Justiça",
-    "url": "https://redir.folha.com.br/redir/online/colunas/monicabergamo/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/marco-aurelio-de-carvalho-concentra-937-das-mencoes-sobre-disputa-pelo-ministerio-da-justica.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/07/17966422706b1695de86880_1796642270_3x2_rt.jpg"
+    "title": "Nenhuma praia de Pernambuco esteve o ano todo própria para banho",
+    "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/nenhuma-praia-de-pernambuco-esteve-o-ano-todo-propria-para-banho.shtml",
+    "image": "https://f.i.uol.com.br/fotografia/2026/12/18/17976231596b258d77153fe_1797623159_3x2_xl.jpg"
   },
   {
     "site": "CNN Brasil",
-    "title": "Soldado preso por dormir durante serviço morre em cela do Exército no RS; família cobra esclarecimentos",
-    "url": "https://www.cnnbrasil.com.br/nacional/sul/rs/soldado-preso-por-dormir-durante-servico-morre-em-cela-do-exercito-no-rs-familia-cobra-esclarecimentos/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/soldado.png?w=1200&h=630&crop=1"
+    "title": "Esquema de lavagem de dinheiro do PCC por meio do tráfico de drogas é alvo de operação no estado de SP",
+    "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/esquema-de-lavagem-de-dinheiro-do-pcc-por-meio-do-trafico-de-drogas-e-alvo-de-operacao-no-estado-de-sp/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/AFOGAMENTOS-GUARUJA-4.png?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Dia de Sorte 1378: concurso acumula e prêmio chega a R$ 1,2 milhão",
-    "url": "https://www.terra.com.br/noticias/dia-de-sorte-1378-concurso-acumula-e-premio-chega-a-r-12-milhao,039741377cdfbad564045239e214171519dhfn5f.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/1336100068-mulher-preenchendo-bilhete-da-lotria-dia-de-sorte-small.jpg"
-  },
-  {
-    "site": "BBC",
-    "title": "Como a matemática pode nos ajudar a embrulhar presentes melhor",
-    "url": "https://www.bbc.com/portuguese/articles/c64ggljzz3j7o?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/e108/live/871ce970-fd61-11f1-b462-6bbda1ac84cb.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "Previsão do tempo hoje para Nova Hartz (RS): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-    "url": "https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-nova-hartz-rs-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
-    "image": "https://s2-g1.glbimg.com/QWhuDezOkK7p0ty46u1CNPHaD0Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/g/tVPANXRH6h3XORJ65cRQ/previsao-tempo-nova-hartz-2026-12-22-image-today.jpeg"
-  },
-  {
-    "site": "UOL",
-    "title": "\"De Apucarana!\": Alysson marca dois gols em vitória sobre o Chelsea na Premier League",
-    "url": "https://tnonline.uol.com.br/noticias/apucarana/de-apucarana-alysson-marca-dois-gols-em-vitoria-sobre-o-chelsea-na-premier-league-1184316",
-    "image": "https://cdn.tnonline.com.br/img/Artigo-Destaque/1180000/com-atuacao-decisiva-alysson-garantiu-mais-tres-po-01184316-0-202612212320.jpg?xid=1891151"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Por risco de choque, prefeitura coloca cercados em decoração de natal na Av. Paulista",
-    "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/por-risco-de-choque-prefeitura-coloca-cercados-em-decoracao-de-natal-na-av-paulista/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Luzes-de-Natal-Paulista-e1797557433326.jpeg?w=1200&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Luísa Sonza surge com aliança de noivado caríssima; saiba o valor assustador",
-    "url": "https://www.terra.com.br/diversao/gente/luisa-sonza-surge-com-alianca-de-noivado-carissima-saiba-o-valor-assustador,20b49eff13f1dd35f25bdef1851015199dvky58n.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/1665344861-luisa-sonza-e-o-noivo-luis-ribeirinho.jpg"
-  },
-  {
-    "site": "BBC",
-    "title": "Como uma pequena cidade rica em terras raras no interior de Goiás virou peça-chave da disputa global entre EUA e China",
-    "url": "https://www.bbc.com/portuguese/articles/cr742el3xw87o?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/2de6/live/dc2c9ba0-f9af-11f1-b62a-b379dc090b67.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "Previsão do tempo hoje para Passo do Sobrado (RS): Sol com muitas nuvens passando a nublado, com possibilidade de garoa, à noite; à noite ocorrem pancadas de chuva",
-    "url": "https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-passo-do-sobrado-rs-sol-com-muitas-nuvens-passando-a-nublado-com-possibilidade-de-garoa-a-noite-a-noite-ocorrem-pancadas-de-chuva.ghtml",
-    "image": "https://s2-g1.glbimg.com/oqoVlKwtxpjOaDPwEW4uPQXfCUQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/j/RtEz1OQG6PubPscAt9qw/previsao-tempo-passo-do-sobrado-2026-12-22-image-today.jpeg"
-  },
-  {
-    "site": "UOL",
-    "title": "Avenida Paulista terá mais um centro cultural no ano que vem, o novo FGV Arte",
-    "url": "https://www1.folha.uol.com.br/colunas/plastico/2026/12/avenida-paulista-tera-mais-um-centro-cultural-no-ano-que-vem-o-novo-fgv-arte.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/21/17979000366b29c704ed9b6_1797900036_3x2_xl.jpg"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Adiamento da reforma tributária para março foi uma boa decisão? Advogada avalia",
-    "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-para-marco-foi-uma-boa-decisao-advogada-avalia/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/08/44988_6323815D40BB1D88-6.jpeg?w=1200&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Loteca 1290: seis apostas ganham mais de R$ 653 mil",
-    "url": "https://www.terra.com.br/noticias/loteca-1290-seis-apostas-ganham-mais-de-r-653-mil,119d0877062ec67a6eac872165c7d10dluj785p9.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/1809650671-oportunidade-2026-02-09t224850509-small.jpg"
-  },
-  {
-    "site": "BBC",
-    "title": "É possível impedir que alunos 'colem' na era da inteligência artificial?",
-    "url": "https://www.bbc.com/portuguese/articles/cwe880p7xkyro?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/e92b/live/69432750-f94e-11f1-a177-cdd300155b36.png"
-  },
-  {
-    "site": "G1",
-    "title": "Previsão do tempo hoje para Paim Filho (RS): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-    "url": "https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-paim-filho-rs-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
-    "image": "https://s2-g1.glbimg.com/bfwD6-kuAGGZrpSDGOttWVjmESM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/z/G3UW9TR1OoAPuP4Q96qQ/previsao-tempo-paim-filho-2026-12-22-image-today.jpeg"
-  },
-  {
-    "site": "UOL",
-    "title": "Varejo chega ao Natal pressionado por gigantes digitais e dívidas",
-    "url": "https://c-level.folha.uol.com.br/negocios/2026/12/varejo-chega-ao-natal-pressionado-por-gigantes-digitais-e-dividas.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/08/20/17872390566a871a9072958_1787239056_3x2_rt.jpg"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Vanessa Dolce de Faria assumirá secretaria-geral do Itamaraty",
-    "url": "https://www.cnnbrasil.com.br/politica/vanessa-dolce-de-faria-assumira-secretaria-geral-do-itamaraty/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Itamaraty-e1797897677577.png?w=888&h=500&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Dupla Sena 3047: acumula e prêmio chega a R$ 850 mil",
-    "url": "https://www.terra.com.br/noticias/educacao/carreira/dupla-sena-3047-acumula-e-premio-chega-a-r-850-mil,80fec833487f5cd1a4a23fd195a4b3359o2rl3ft.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/590991517-oportunidade-2025-12-11t191039342-small.jpg"
+    "title": "Loja virtual própria perde espaço entre pequenos negócios",
+    "url": "https://www.terra.com.br/noticias/loja-virtual-propria-perde-espaco-entre-pequenos-negocios,a1167186d549c076547fb8d2962b5af98e7ehgfy.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/678039901-2fe15342-3bce-4031-bac2-1159a913a82a.jpg"
   }
 ]
