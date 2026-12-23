@@ -1,33 +1,63 @@
 [
   {
     "site": "BBC",
+    "title": "Brasil e EUA chegam a acordo sobre embaixadores e dão fim a 'guerra fria diplomática' que já durava 4 meses",
+    "url": "https://www.bbc.com/portuguese/articles/c6r775j8v8y0o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/9a48/live/bf0c0eb0-fe60-11f1-83aa-1be806eb3ef7.png"
+  },
+  {
+    "site": "G1",
+    "title": "Previsão do tempo hoje para Campo Grande do Piauí (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+    "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-campo-grande-do-piaui-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
+    "image": "https://s2-g1.glbimg.com/BH7xaZd7wOMVg5mF_L2tUkpc6WY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/0/ucz2kTRcyBPrIObRDMQg/previsao-tempo-campo-grande-do-piau-2026-12-23-image-today.jpeg"
+  },
+  {
+    "site": "UOL",
+    "title": "Relembre filmes essenciais de Clint Eastwood, morto aos 96 anos, como ator e diretor",
+    "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/relembre-filmes-essenciais-de-clint-eastwood-morto-aos-96-anos-como-ator-e-diretor.shtml",
+    "image": "https://f.i.uol.com.br/fotografia/2026/12/23/17979956436b2b3c7b53fa8_1797995643_3x2_lg.jpg"
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Ataque dos EUA contra embarcação suspeita de narcotráfico no Caribe deixa dois mortos",
+    "url": "https://www.cnnbrasil.com.br/internacional/ataque-dos-eua-contra-embarcacao-suspeita-de-narcotrafico-no-caribe-deixa-dois-mortos/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Militares-dos-EUA-afirmam-ter-atingido-embarcacao-no-Caribe-matando-duas-pessoas.png?w=1200&h=630&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Gómez revela: Leila ajudou palmeirenses após quebra de banco paraguaio",
+    "url": "https://www.terra.com.br/esportes/palmeiras/gomez-revela-leila-ajudou-palmeirenses-apos-quebra-de-banco-paraguaio,1675b190a744f9174cc9edc177c50c29yo61pmif.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/23/430646022-screenshot15-610x400.jpg"
+  },
+  {
+    "site": "BBC",
     "title": "Flávio Bolsonaro deverá manter foro privilegiado em processos no STF mesmo após fim do mandato, dizem juristas",
     "url": "https://www.bbc.com/portuguese/articles/ck5yyj34wl58o?at_medium=RSS&at_campaign=rss",
     "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/520a/live/33489be0-fe3e-11f1-956f-bf3173795f07.jpg"
   },
   {
     "site": "G1",
-    "title": "VÍDEO: bebê de 25 dias é salva por policiais após se engasgar com leite materno em Guaratinguetá",
-    "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/22/video-bebe-de-25-dias-e-salva-por-policiais-apos-se-engasgar-com-leite-materno-em-guaratingueta.ghtml",
-    "image": "https://s2-g1.glbimg.com/yr-bnKU0LdNGsK4Mbg5jbkXC238=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/y/lAQ2RISyArHZyShGd9Aw/foto-g1-1-.png"
+    "title": "Previsão do tempo hoje para Campinas do Piauí (PI): Muitas nuvens o dia todo, com aberturas de sol",
+    "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-campinas-do-piaui-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
+    "image": "https://s2-g1.glbimg.com/dGkM2LeHp4m3_ruzOSf86hNg9dk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/3/nrVBXxSX6liV6ck0i6bg/previsao-tempo-campinas-do-piau-2026-12-23-image-today.jpeg"
   },
   {
     "site": "UOL",
-    "title": "Malafaia defende Nikolas e diz que filhos de Bolsonaro 'não seriam nada' sem sobrenome",
-    "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/malafaia-defende-nikolas-e-diz-que-filhos-de-bolsonaro-nao-seriam-nada-sem-sobrenome.ghtm",
+    "title": "Bateu inveja no trabalho? Troque a alfinetada por uma pergunta",
+    "url": "https://mais.uol.com.br/v/17434930",
     "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "Corregedor do TSE abre ação para apurar se Lula fez uso eleitoral de gás gratuito, perdão a MEIs e desconto na luz",
-    "url": "https://www.cnnbrasil.com.br/politica/corregedor-do-tse-abre-acao-para-apurar-se-lula-fez-uso-eleitoral-de-gas-gratuito-perdao-a-meis-e-desconto-na-luz/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/Flavio-e-Lula-1.png?w=1200&h=630&crop=1"
+    "title": "Morre Clint Eastwood: os filmes que marcaram a trajetória do astro em Hollywood",
+    "url": "https://www.cnnbrasil.com.br/pop/cinema/morre-clint-eastwood-os-filmes-que-marcaram-a-trajetoria-do-astro-em-hollywood/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/clint_eastwood.png?w=631&h=400&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Natal PlayStation: jogos de PS5 e PS4 a partir de R$ 59,90",
-    "url": "https://www.terra.com.br/gameon/natal-playstation-jogos-de-ps5-e-ps4-a-partir-de-r-5990,7faa42dff58724aa78b7a81749354e73hj47g3ls.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/11/05/wolverine11-qe4c0o7az0vo.jpg"
+    "title": "Mariana Ximenes é surpreendida com abordagem em aeroporto: 'Está sendo'",
+    "url": "https://www.terra.com.br/diversao/gente/mariana-ximenes-e-surpreendida-com-abordagem-em-aeroporto-esta-sendo,2525247190f86102eeda1827d2a8e2eakwp9pwfp.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/23/637262390-dora-mariana-ximenes-de-quem-ama-cuida.jpg"
   },
   {
     "site": "BBC",
@@ -37,57 +67,57 @@
   },
   {
     "site": "G1",
-    "title": "Vídeo mostra policiais desviando cocaína apreendida em sala do Denarc para esconder droga da Corregedoria, diz MP",
-    "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/22/video-mostra-policiais-desviando-cocaina-apreendida-em-sala-do-denarc-para-esconder-droga-da-corregedoria-diz-mp.ghtml",
-    "image": "https://s2-g1.glbimg.com/dW0tqzHYtoxvBPsxUQL7Ft1fWpg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/4/71kgauRuSvVW9lNYCTxA/policiais-denarc-2.png"
+    "title": "Previsão do tempo hoje para Coivaras (PI): Sol com algumas nuvens; não chove",
+    "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-coivaras-pi-sol-com-algumas-nuvens-nao-chove.ghtml",
+    "image": "https://s2-g1.glbimg.com/fiSCpS3r78vGT_ONJw_EVuiRp1E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/8/UXEWRBQL2BTkXBss01iA/previsao-tempo-coivaras-2026-12-23-image-today.jpeg"
   },
   {
     "site": "UOL",
-    "title": "Vendas de produtos coreanos de beleza crescem 73,3% em um ano, aponta pesquisa",
-    "url": "https://redir.folha.com.br/redir/online/colunas/monicabergamo/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/vendas-de-produtos-coreanos-de-beleza-crescem-733-em-um-ano-aponta-pesquisa.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/08/17/17869986756a836f938aede_1786998675_3x2_lg.jpg"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "CNH do Brasil reduz em R$ 8,2 bi gastos de motoristas no primeiro ano de novas regras",
-    "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cnh-do-brasil-reduz-em-r-82-bi-gastos-de-motoristas-no-primeiro-ano-de-novas-regras/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/04/governador-lanca-programa-cnh-do.jpg?w=1200&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Lazio bate Inter e conquista Supercopa da Itália pela 6ª vez",
-    "url": "https://www.terra.com.br/esportes/lazio-bate-inter-e-conquista-supercopa-da-italia-pela-6-vez,9384ce8ac00f0a126626fccf9ca40c92ymdvzc24.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/2003264875-5688a3eba7c80c97286b76113fc365ee.jpg"
-  },
-  {
-    "site": "BBC",
-    "title": "Entenda a investigação contra Flávio e advogado",
-    "url": "https://www.bbc.com/portuguese/articles/crgqq830yglqo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/f904/live/4e8d2860-fe18-11f1-946f-6352b676968a.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "José Guimarães revela tratamento contra 'anemia grave' após ser anunciado secretário de Elmano",
-    "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/22/jose-guimaraes-secretaria-tratamento-saude-anemia.ghtml",
-    "image": "https://s2-g1.glbimg.com/AdigjkCfS4nFdJffc-VM6XOSXv8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/9/mHKwXcQuKA1xK5x9nwcQ/guimaraes.jpg"
-  },
-  {
-    "site": "UOL",
-    "title": "Coreia do Norte ameaça atacar Japão por fortalecimento de capacidade militar",
-    "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/22/coreia-do-norte-ameaca-atacar-japao-por-fortalecimento-de-capacidade-militar.htm",
+    "title": "Trump diz que 'não há plano imediato' sobre o Irã, após reunião com Eisenkot",
+    "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/23/trump-diz-que-nao-ha-plano-imediato-sobre-o-ira-apos-reuniao-com-eisenkot.htm",
     "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "Vini Jr. quebra silêncio e admite: “Meu maior sonho é voltar para o Flamengo”",
-    "url": "https://www.cnnbrasil.com.br/esportes/futebol/flamengo/vini-jr-quebra-silencio-e-admite-meu-maior-sonho-e-voltar-para-o-flamengo/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/17NOV2026-BRASIL-X-SINGAPURA-57-VINI-JR-e1794915494246.jpg?w=1200&h=630&crop=1"
+    "title": "Clint Eastwood, lendário ator e diretor, morre aos 96 anos",
+    "url": "https://www.cnnbrasil.com.br/pop/cinema/clint-eastwood-astro-de-hollywood-e-diretor-de-cinema-morre-aos-96-anos/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/05/clint-eastwood-95-anos.jpg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Réveillon na Paulista 2027 vai ter Alcione, Jão, Joelma, Lauana Prado, Péricles e Baby do Brasil",
-    "url": "https://www.terra.com.br/diversao/reveillon-na-paulista-2027-vai-ter-alcione-jao-joelma-lauana-prado-pericles-e-baby-do-brasil,0c0f246798cd0012e349e06decf0ca95utyot35i.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/11072405-bg9jyww6ly8vmjayni8xmi91bm5hbwvkltiwmjytmtitmjj0mtkxmtm1ndq3lmpwzw.jpg"
+    "title": "Peugeot 208, 2008, Citroën C3, Toyota Yaris Cross, Yaris, Volkswagen Golf, Tiguan, Renault Clio, Opel Corsa, Kia Sportage, Dacia Sandero, T-Roc, Tesla Model Y e Škoda Octavia: os 14 carros mais vendidos na Europa até outubro de 2026",
+    "url": "https://www.terra.com.br/mobilidade/carros/peugeot-208-2008-citroen-c3-toyota-yaris-cross-yaris-volkswagen-golf-tiguan-renault-clio-opel-corsa-kia-sportage-dacia-sandero-t-roc-tesla-model-y-e-skoda-octavia-os-14-carros-mais-vendidos-na-europa-ate-outubro-de-2026,dc9ef1d3fc39cac633d26db2613fda125rvdy56k.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/23/840563882-imagem2026-10-13182722636.png"
+  },
+  {
+    "site": "BBC",
+    "title": "Morre aos 96 anos Clint Eastwood, ícone do cinema que brilhou como ator e diretor",
+    "url": "https://www.bbc.com/portuguese/articles/cm8669yzngp5o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/9e89/live/56dc4160-fe75-11f1-83aa-1be806eb3ef7.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Previsão do tempo hoje para Buriti dos Lopes (PI): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+    "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-buriti-dos-lopes-pi-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
+    "image": "https://s2-g1.glbimg.com/8X3v6z1mNfxv3IHdJXDKYbnG6to=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/J/q50VDlSwG5JnYUk1F5jw/previsao-tempo-buriti-dos-lopes-2026-12-23-image-today.jpeg"
+  },
+  {
+    "site": "UOL",
+    "title": "Morre Clint Eastwood aos 96 anos, lenda do cinema e quatro vezes ganhador do Oscar",
+    "url": "https://tnonline.uol.com.br/noticias/revista-uau/morre-clint-eastwood-aos-96-anos-lenda-do-cinema-e-quatro-vezes-ganhador-do-oscar-1184626",
+    "image": "https://cdn.tnonline.com.br/img/Artigo-Destaque/1180000/morre-clint-eastwood-aos-96-anos-lenda-do-cinema-e-01184626-0-202612222347.jpg?xid=1891706"
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Análise: Crise no STF testa autoridade de Edson Fachin",
+    "url": "https://www.cnnbrasil.com.br/politica/analise-crise-no-stf-testa-autoridade-de-edson-fachin/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/EDSON-FACHIN_STF.jpg?w=1200&h=630&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Minas vence Norde, fecha o turno em quinto e seca o Sesi Bauru para voltar ao G4",
+    "url": "https://www.terra.com.br/esportes/volei/minas-vence-norde-fecha-o-turno-em-quinto-e-seca-o-sesi-bauru-para-voltar-ao-g4,0b6c6bcafd11b69cfc157901a501b329eyr63o82.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/23/359328709-minas-hedgard-moraes-mtc-33-qcccu9-610x400.jpg"
   },
   {
     "site": "BBC",
@@ -97,27 +127,27 @@
   },
   {
     "site": "G1",
-    "title": "Novo acordo é firmado entre prefeitura de Macapá e sindicatos de rodoviários, mas greve continua",
-    "url": "https://g1.globo.com/ap/amapa/noticia/2026/12/22/novo-acordo-e-firmado-entre-prefeitura-de-macapa-e-sindicatos-de-rodoviarios-mas-greve-continua.ghtml",
-    "image": "https://s2-g1.glbimg.com/DfwVrhwpGhSiLop5CEWMVvaYeeg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/F/ehETKeR9qbDdsBSg8cRw/captura-de-tela-2026-04-15-114541.png"
+    "title": "Previsão do tempo hoje para Bom Jesus (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+    "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-bom-jesus-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+    "image": "https://s2-g1.glbimg.com/Y7Xj2F0et-h3U_4cq5iLKIxQ_Yc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/4/VKg50zRkOrXTmR2G6fyg/previsao-tempo-bom-jesus-2026-12-23-image-today.jpeg"
   },
   {
     "site": "UOL",
-    "title": "Lula sinaliza que aceita indicação do Republicanos para ministério após resistir a nomeação",
-    "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-sinaliza-que-aceita-indicacao-do-republicanos-para-ministerio-apos-resistir-a-nomeacao.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/22/17979701086b2ad8bcdddbd_1797970108_3x2_rt.jpg"
+    "title": "Bucks demitem seu gerente-geral após punição da NBA",
+    "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/22/bucks-demitem-seu-gerente-geral-apos-punicao-da-nba.htm",
+    "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "Moagem de cana no Norte e Nordeste alcança 46% do previsto na safra 2026/27",
-    "url": "https://www.cnnbrasil.com.br/agro/moagem-de-cana-no-norte-e-nordeste-alcanca-46-do-previsto-na-safra-2026-27/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/04/acucar-credito-unica-2.jpg?w=1024&h=630&crop=1"
+    "title": "Trump está avaliando Eisenkot para continuar desgaste contra Irã, diz professor sobre reunião entre líderes",
+    "url": "https://www.cnnbrasil.com.br/internacional/trump-esta-avaliando-eisenkot-para-continuar-desgaste-contra-ira-diz-professor-sobre-reuniao-entre-lideres/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Donald-Trump-recebe-Gadi-Eisenkot-em-Mar-a-Lago.png?w=1127&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Tarifa Hora Certa aprovada muda sua conta de energia",
-    "url": "https://www.terra.com.br/noticias/tarifa-hora-certa-aprovada-muda-sua-conta-de-energia,68761b560685a155f9bfd2f8fcbc951e79i6o8kg.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/1475970877-30a53ab2-b1a2-49c3-908c-5fc78c48e08d.png"
+    "title": "Copa Brasil feminina de 2027: tabela das quartas de final",
+    "url": "https://www.terra.com.br/esportes/volei/copa-brasil-feminina-de-2027-tabela-das-quartas-de-final,ae96d2ce3cca407e55be98af118a820dw2u75c98.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/23/704831024-sescrjflamengocampobom-onv0jc-610x400.jpg"
   },
   {
     "site": "BBC",
@@ -127,27 +157,57 @@
   },
   {
     "site": "G1",
-    "title": "Homem morre após pulverizador atingir rede elétrica, em Goiás",
-    "url": "https://g1.globo.com/go/goias/noticia/2026/12/22/homem-morre-apos-pulverizador-atingir-rede-eletrica-em-goias.ghtml",
-    "image": "https://s2-g1.glbimg.com/hZ7KaZoFWFberLTWuoECF6swxdM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/o/xxheFVQbick6MAAuWQmg/design-sem-nome-3-.jpg"
+    "title": "Previsão do tempo hoje para Bom Princípio do Piauí (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+    "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-bom-principio-do-piaui-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
+    "image": "https://s2-g1.glbimg.com/ILFTFznqqvztsXtTtU3W0V5muMU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/l/w67XmBT4AKlW3HcyJJ8A/previsao-tempo-bom-princ-pio-do-piau-2026-12-23-image-today.jpeg"
   },
   {
     "site": "UOL",
-    "title": "Flávio chama ação da PF de perseguição e fala em recado de Moraes ao Senado",
-    "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/flavio-pf-perseguicao-recado-moraes-senado.ghtm",
+    "title": "Idosa de 75 anos é agredida em assalto no PR e fica sem dinheiro da ceia de Natal",
+    "url": "https://tnonline.uol.com.br/noticias/parana/idosa-de-75-anos-e-agredida-em-assalto-no-pr-e-fica-sem-dinheiro-da-ceia-de-natal-1184625",
+    "image": "https://cdn.tnonline.com.br/img/Artigo-Destaque/1180000/mesmo-abalada-a-idosa-afirmou-que-mantem-a-fe-e-ac-01184625-0-202612222326.jpg?xid=1891697"
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Acordo sobre embaixadores abre caminho para retomada de negociações com EUA, diz Itamaraty",
+    "url": "https://www.cnnbrasil.com.br/internacional/acordo-sobre-embaixadores-abre-caminho-para-retomada-de-negociacoes-com-eua-diz-itamaraty/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/04/Bandeira-dos-EUA-e1753399234294.jpg?w=1200&h=630&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Helena estreia como maior pontuadora em derrota na LOVB",
+    "url": "https://www.terra.com.br/esportes/volei/helena-estreia-como-maior-pontuadora-em-derrota-na-lovb,4233e67db3d93c389918e9a696809cc82bk9w09l.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/23/342601229-helenaestreialovb-4ua1sk-610x400.jpg"
+  },
+  {
+    "site": "BBC",
+    "title": "Entenda a investigação contra Flávio e advogado Willer Tomaz",
+    "url": "https://www.bbc.com/portuguese/articles/crgqq830yglqo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/f904/live/4e8d2860-fe18-11f1-946f-6352b676968a.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Previsão do tempo hoje para Beneditinos (PI): Dia de sol com névoa fraca ao amanhecer; à noite as nuvens aumentam bastante",
+    "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-beneditinos-pi-dia-de-sol-com-nevoa-fraca-ao-amanhecer-a-noite-as-nuvens-aumentam-bastante.ghtml",
+    "image": "https://s2-g1.glbimg.com/-wVJcaCmBHDF9GXmxlJwIUrmR1U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/u/5S2qwVSMmW1H8pPYZnNA/previsao-tempo-beneditinos-2026-12-23-image-today.jpeg"
+  },
+  {
+    "site": "UOL",
+    "title": "Carteiras ligadas a Trump e filhos receberam US$ 366 mi de empresa cripto",
+    "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/22/carteiras-ligadas-a-trump-e-filhos-receberam-us-366-mi-de-empresa-cripto.ghtm",
     "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "Capital da Ucrânia enfrenta ataques russos com mísseis balísticos, diz prefeito",
-    "url": "https://www.cnnbrasil.com.br/internacional/capital-da-ucrania-enfrenta-ataques-russos-com-misseis-balisticos-diz-prefeito/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXNPEMBF1AM-BASEIMAGE.jpg?w=800&h=541&crop=1"
+    "title": "Ele comprou móveis em marketplace online na expectativa de decorar a casa, mas recebeu peças em miniaturas e fez filha cair na gargalhada",
+    "url": "https://www.cnnbrasil.com.br/curiosidades/ele-comprou-moveis-em-marketplace-online-na-expectativa-de-decorar-a-casa-mas-recebeu-pecas-em-miniaturas-e-fez-filha-cair-na-gargalhada/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/apuracao-CNN-12.png?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "\"Passei raspando\": Sandra Annenberg revela cirurgia após tumor no fêmur descoberto por acaso",
-    "url": "https://www.terra.com.br/vida-e-estilo/saude/passei-raspando-sandra-annenberg-revela-cirurgia-apos-tumor-no-femur-descoberto-por-acaso,f6da0b8b80d762e4c3b681bea36d8e2cqw1oh0ni.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/865106090-capa-bons-fluidos-7-14.jpg"
+    "title": "O que acontece quando um carro elétrico fica sem bateria na estrada?",
+    "url": "https://www.terra.com.br/mobilidade/carros/o-que-acontece-quando-um-carro-eletrico-fica-sem-bateria-na-estrada,f40951adbe53a2c728d3a383ce8e1d92s554nz54.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/23/1143887394-imagem2026-12-03221847608.png"
   },
   {
     "site": "BBC",
@@ -157,27 +217,27 @@
   },
   {
     "site": "G1",
-    "title": "Servidores temporários da educação denunciam atraso do 13º em município do AC: 'Revoltante'",
-    "url": "https://g1.globo.com/ac/acre/noticia/2026/12/22/servidores-temporarios-da-educacao-denunciam-atraso-do-13o-em-municipio-do-ac-revoltante.ghtml",
-    "image": "https://s2-g1.glbimg.com/asnlbkNpQkSWpRmbIgLMWoRZVp0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/O/uTv72gTJiG34XEtF13mA/nao-apagar-montagem-estadual-58-.jpg"
+    "title": "Previsão do tempo hoje para Caldeirão Grande do Piauí (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+    "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-caldeirao-grande-do-piaui-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
+    "image": "https://s2-g1.glbimg.com/8FdAv6dyJE262LLCxOqsXWYfOGk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/S/Bkk24xRSqRVgFMmnBW8w/previsao-tempo-caldeir-o-grande-do-piau-2026-12-23-image-today.jpeg"
   },
   {
     "site": "UOL",
-    "title": "Goiás registra primeira morte por mpox em 2026",
-    "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/goias-registra-primeira-morte-por-mpox-em-2026.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/21/17978952816b29b47162cbe_1797895281_3x2_rt.jpg"
+    "title": "O que se sabe sobre os misteriosos novos casos de coronavírus na China",
+    "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/o-que-se-sabe-sobre-os-misteriosos-novos-casos-de-coronavirus-na-china.shtml",
+    "image": "https://f.i.uol.com.br/fotografia/2022/04/26/165098570062680ae4456f4_1650985700_3x2_rt.jpg"
   },
   {
     "site": "CNN Brasil",
-    "title": "Eisenkot busca repactuar as relações de Israel com aliados antigos, diz professor",
-    "url": "https://www.cnnbrasil.com.br/internacional/eisenkot-busca-repactuar-as-relacoes-de-israel-com-aliados-antigos-diz-professor/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Gadi-Eisenkot-EUA.jpg?w=1024&h=576&crop=1"
+    "title": "Com 53 mortes em cinco anos, Anac reforça medidas de segurança para voos de helicóptero",
+    "url": "https://www.cnnbrasil.com.br/nacional/brasil/com-53-mortes-em-cinco-anos-anac-reforca-medidas-de-seguranca-para-voos-de-helicoptero/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/01/WhatsApp-Image-2025-01-04-at-17.32.17.jpeg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Bayern e outros três clubes monitoram situação de Foden no City",
-    "url": "https://www.terra.com.br/esportes/futebol/internacional/equipes/manchester-city/bayern-e-outros-tres-clubes-monitoram-situacao-de-foden-no-city,4bade9521b90b6540f1121e4e4713c8bl2rta6p4.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/520664261-manchester-city-v-bradford-city-carabao-cup-quarter-final-2-610x400.jpg"
+    "title": "Novo Hyundai i20 é flagrado com mudanças no visual",
+    "url": "https://www.terra.com.br/mobilidade/carros/novo-hyundai-i20-e-flagrado-com-mudancas-no-visual,909f3724fc36dd9720e3e8d12bd05f5ddjr72ds9.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/23/1659326288-image-11.png"
   },
   {
     "site": "BBC",
@@ -187,27 +247,27 @@
   },
   {
     "site": "G1",
-    "title": "Deputados aprovam aumento do ICMS, reforma administrativa e concurso para o TCE na última sessão do ano em SE",
-    "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/22/projetos-alese-aprovados.ghtml",
-    "image": "https://s2-g1.glbimg.com/iRQleKvxDVfiUUdOQ2d0vL6U9Ak=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/M/5Rxj1VSKO5BcFE9nBI9Q/alese.jpeg"
+    "title": "Previsão do tempo hoje para Campo Largo do Piauí (PI): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+    "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-campo-largo-do-piaui-pi-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
+    "image": "https://s2-g1.glbimg.com/YdEq3UO8xWNwJl_yjUZScsHXUWw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/A/EdE1dSRuSzRqsF9R35tg/previsao-tempo-campo-largo-do-piau-2026-12-23-image-today.jpeg"
   },
   {
     "site": "UOL",
-    "title": "TSE aceita abrir investigação contra Lula e Alckmin após pedido de Flávio sobre medidas eleitoreiras",
-    "url": "https://www1.folha.uol.com.br/poder/2026/12/tse-aceita-abrir-investigacao-contra-lula-e-alckmin-apos-pedido-de-flavio-sobre-medidas-eleitoreiras.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/04/11/177593971869dab08673bf5_1775939718_3x2_xl.jpg"
+    "title": "Mulher perde bilhete premiado da Mega da Virada e Justiça manda Caixa pagar prêmio",
+    "url": "https://tnonline.uol.com.br/noticias/cotidiano/mulher-perde-bilhete-premiado-da-mega-da-virada-e-justica-manda-caixa-pagar-premio-1184624",
+    "image": "https://cdn.tnonline.com.br/img/Instant-Article/1180000/aposta-simples-acerta-6-numeros-e-leva-r-15-milhoe-01182625-0-202612152300.jpg?xid=1891688"
   },
   {
     "site": "CNN Brasil",
-    "title": "Aliados de Flávio questionam operação da PF contra senador e criticam “seletividade na aplicação da lei”",
-    "url": "https://www.cnnbrasil.com.br/politica/aliados-de-flavio-questionam-operacao-da-pf-contra-senador-e-criticam-seletividade-na-aplicacao-da-lei/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportDomesticNews/tagreuters.com2026binary_LYNXMPEMBL0VA-BASEIMAGE.jpg?w=800&h=533&crop=1"
+    "title": "Shell e Eneva fecham acordos para explorar petróleo e gás na Venezuela",
+    "url": "https://www.cnnbrasil.com.br/infra/shell-e-eneva-fecham-acordos-para-explorar-petroleo-e-gas-na-venezuela/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Eneva_Shell_Venezuela.jpg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "5 dicas para ressignificar sua relação com o trabalho em 2027",
-    "url": "https://www.terra.com.br/vida-e-estilo/saude/5-dicas-para-ressignificar-sua-relacao-com-o-trabalho-em-2027,b512dc0dd1ad1238ceebe3e01ac44165r0p8kl32.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/883626189-capa-bons-fluidos-2026-12-22t161557642.jpg"
+    "title": "Santos: Fernando Akaoui é reeleito presidente do Conselho Deliberativo",
+    "url": "https://www.terra.com.br/esportes/santos/santos-fernando-akaoui-e-reeleito-presidente-do-conselho-deliberativo,0dc5210fdb0d60c271dd3cbba71fa897cvswhis6.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/23/633957342-fernando-akaoui-610x400.jpg"
   },
   {
     "site": "BBC",
@@ -217,80 +277,26 @@
   },
   {
     "site": "G1",
-    "title": "Polícia prende suspeitos e apreende mais de R$ 11 mil durante operação no Oeste Paulista",
-    "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/22/policia-prende-suspeitos-e-apreende-mais-de-r-11-mil-durante-operacao-no-oeste-paulista.ghtml",
-    "image": "https://s2-g1.glbimg.com/GH4SlZ6NOtwjiH5s-xwbWJUBIWY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/2/Fr4BB8RQyBh8NrwwBDkA/whatsapp-image-2026-12-22-at-13.10.29-1-.jpeg"
+    "title": "Previsão do tempo hoje para Cabeceiras do Piauí (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+    "url": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-cabeceiras-do-piaui-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
+    "image": "https://s2-g1.glbimg.com/VhKlrwBrH8zR_rDlzZmwgjuTCbU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/z/IMJCMKQOCfV7KVANUtaw/previsao-tempo-cabeceiras-do-piau-2026-12-23-image-today.jpeg"
   },
   {
     "site": "UOL",
-    "title": "Congresso argentino aprova orçamento e incentivos fiscais a investimentos em tecnologia",
-    "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/22/congresso-argentino-aprova-orcamento-e-incentivos-fiscais-a-investimentos-em-tecnologia.htm",
+    "title": "Trump põe em dúvida veto à lei que restringe exportações de chips",
+    "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/22/trump-poe-em-duvida-veto-a-lei-que-restringe-exportacoes-de-chips.htm",
     "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "Considerado como “invasor perfeito”, esse minúsculo besouro infestou todos os continentes, exceto a Antártida, e se tornou uma grande ameaça mundial",
-    "url": "https://www.cnnbrasil.com.br/ciencia/considerado-como-invasor-perfeito-esse-minusculo-besouro-infestou-todos-os-continentes-exceto-a-antartida-e-se-tornou-uma-grande-ameaca-mundial/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/pshb-side.webp?w=1200&h=630&crop=1"
+    "title": "Brasil aceita novo embaixador dos EUA, e governo Trump devolve visto de embaixadora brasileira",
+    "url": "https://www.cnnbrasil.com.br/internacional/rubio-anuncia-acordo-com-governo-brasileiro-sobre-agrement-para-embaixador-americano/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/10/mauro-vieira-marco-rubio.jpg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Mortal Shell II passa de 1 milhão de vendas em 4 meses",
-    "url": "https://www.terra.com.br/gameon/mortal-shell-ii-passa-de-1-milhao-de-vendas-em-4-meses,2364a9c5510f73af6b090e44bb4a7267vytwgbkj.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/mortal-shell-2-arte-oficial-1ibe9vfpzojsi.jpg"
-  },
-  {
-    "site": "BBC",
-    "title": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva",
-    "url": "https://www.bbc.com/portuguese/articles/c67881912d9eo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "Adolescente pede Bíblia evangélica em cartinha ao Papai Noel no interior de SP",
-    "url": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/22/adolescente-pede-biblia-evangelica-em-cartinha-ao-papai-noel-no-interior-de-sp.ghtml",
-    "image": "https://s2-g1.glbimg.com/nNBS0tbdvw9GeS8kLCZG0ISUJic=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/E/UfkyiCQcuYxa8D97lxaw/design-sem-nome-2026-12-22t172113.296.jpg"
-  },
-  {
-    "site": "UOL",
-    "title": "Professor paranaense apanha de dois homens durante corrida e denuncia racismo",
-    "url": "https://tnonline.uol.com.br/noticias/parana/professor-paranaense-apanha-de-dois-homens-durante-corrida-e-denuncia-racismo-1184467",
-    "image": "https://cdn.tnonline.com.br/img/Artigo-Destaque/1180000/professor-paranaense-apanha-de-dois-homens-durante-01184467-0-202612221921.jpg?xid=1891465"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "PT confirma Rubens Pereira Jr. como líder do partido na Câmara a partir de fevereiro de 2027",
-    "url": "https://www.cnnbrasil.com.br/politica/pt-confirma-rubens-pereira-jr-como-lider-do-partido-na-camara-a-partir-de-fevereiro-de-2027/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/img20261110174134980.jpg?w=1200&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Vítima de 'tesouraço' da CBF, árbitro detona situação",
-    "url": "https://www.terra.com.br/esportes/futebol/vitima-de-tesouraco-da-cbf-arbitro-detona-situacao,301fbc1fa1ab4a4492a3ef1854bf3ba5pueb4gcy.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/1884091939-conmebol-announces-brazil-will-host-copa-america-2021-2048x1366.jpg"
-  },
-  {
-    "site": "BBC",
-    "title": "Carpinejar: 'Nos acostumamos a priorizar falar com alguém no celular do que com quem está na nossa frente'",
-    "url": "https://www.bbc.com/portuguese/watch/cwddd4e0151vo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/e1a8/live/1b1be810-fdf3-11f1-b462-6bbda1ac84cb.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "Linhas de ônibus afetadas por alagamentos voltam aos trajetos normais em Mogi das Cruzes",
-    "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/22/linhas-de-onibus-afetadas-por-alagamentos-voltam-aos-trajetos-normais-em-mogi-das-cruzes.ghtml",
-    "image": "https://s2-g1.glbimg.com/iXGMzR5n5bu78P4eSNeU-gHfeaE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/v/9/l6b9d6QuK4Rk2JOUIkKA/corredor-viariomogi.jpg"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Marcinho VP e Doca são denunciados por coordenar homicídios de rivais na zona Oeste do Rio",
-    "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/marcinho-vp-e-doca-sao-denunciados-por-coordenar-homicidios-de-rivais-na-zona-oeste-do-rio/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/02/7_79a06a.jpg?w=1200&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "De 'Irmãos Coragem' a 'Negócio da China': essas 35 novelas clássicas ainda faltam entrar no Globoplay e prometem levar os noveleiros a uma viagem no tempo",
-    "url": "https://www.terra.com.br/diversao/tv/de-irmaos-coragem-a-negocio-da-china-essas-35-novelas-classicas-ainda-faltam-entrar-no-globoplay-e-prometem-levar-os-noveleiros-a-uma-viagem-no-tempo,764d9054c8d0008b519cae074f3627dfrtdcrd4c.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/22/527213611-b595c8d7e9b43494-1400x823-2.jpg"
+    "title": "Fiat prepara versão elétrica de um de seus carros mais queridinhos",
+    "url": "https://www.terra.com.br/mobilidade/carros/fiat-prepara-versao-eletrica-de-um-de-seus-carros-mais-queridinhos,fd6d4f3db2fc081d300f5dc775190d1alg1p02si.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/23/556573027-logomarca-da-fiat.jpg"
   }
 ]
