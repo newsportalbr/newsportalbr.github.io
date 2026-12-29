@@ -1,93 +1,153 @@
 [
   {
     "site": "BBC",
-    "title": "O que dizem especialistas sobre a suposta ameaça de drones de Cuba aos EUA — e qual é a capacidade militar da ilha",
+    "title": "Como Rússia e China podem se beneficiar de ataque dos EUA a Cuba",
+    "url": "https://www.bbc.com/portuguese/articles/cjqlldq7wnqko?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/19da/live/b5949320-0365-11f2-8fac-033f5ae4e0aa.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Reparo em estação de tratamento afeta abastecimento de água em Barra do Piraí",
+    "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/29/reparo-em-estacao-de-tratamento-afeta-abastecimento-de-agua-em-barra-do-pirai.ghtml",
+    "image": "https://s2-g1.glbimg.com/cRXO6NbR712-Q4WbsAUhoPJpKIo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/v/7/VoV06VQz20OxUBPK8XQA/o-servico-tem-o-objetivo-de-reduzir-as-perdas-de-agua-diminuir-a-ocorrencia-de-vazamentos-e-identificar-o-uso-irregular-do-sistema-de-abastecimento-na-regiao..jpg"
+  },
+  {
+    "site": "UOL",
+    "title": "Deslizamento de terra afeta a Linha 7-Rubi em SP e provoca lotação em estações; veja vídeo",
+    "url": "https://mais.uol.com.br/v/17435680",
+    "image": ""
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Alcolumbre promulga reajustes salariais de servidores do Judiciário, MPU, Senado e TCU",
+    "url": "https://www.cnnbrasil.com.br/politica/alcolumbre-promulga-reajustes-salariais-de-servidores-do-judiciario-mpu-senado-e-tcu/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/08/CONGRESSO-NACIONAL-04-08-26-e1789075570748.jpg?w=1200&h=630&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Corinthians projeta utilização de dinheiro da venda de Cacá ao Vitória",
+    "url": "https://www.terra.com.br/esportes/corinthians/corinthians-projeta-utilizacao-de-dinheiro-da-venda-de-caca-ao-vitoria,00ecb5bd3efb0f78e1f576f06cb9fedf3sjruii3.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/29/984661246-whatsapp-image-2026-06-05-at-14easy-resizecom-610x400.jpg"
+  },
+  {
+    "site": "BBC",
+    "title": "Ataque a Cuba é tema de reunião de emergência na ONU; siga",
+    "url": "https://www.bbc.co.uk/portuguese/live/cmq55z4wwz06t?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/c08c/live/bcd074c0-037d-11f2-b462-6bbda1ac84cb.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Em meio a onda de calor, tempestade derruba torre de energia e destelha casas na Bahia",
+    "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/29/tempestade-causa-estragos-no-interior-da-bahia.ghtml",
+    "image": "https://s2-g1.glbimg.com/KvxsHdcgfOjMX7oxHVXYKh4oGaA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/i/B9awEtTfAjHDv5bZJY4w/whatsapp-image-2026-12-29-at-10.21.31.jpeg"
+  },
+  {
+    "site": "UOL",
+    "title": "Nunes assina orçamento recorde de R$ 147 bi com veto à secretaria do idoso",
+    "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/nunes-sanciona-orcamento-de-r-147-bilhoes-com-veto-a-secretaria-do-idoso.ghtm",
+    "image": ""
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Rússia e Ucrânia vão trocar 700 prisioneiros de guerra, afirma ministro",
+    "url": "https://www.cnnbrasil.com.br/internacional/russia-e-ucrania-vao-trocar-700-prisioneiros-de-guerra-afirma-ministro/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2025binary_LYNXMPEL580IX-BASEIMAGE.jpg?w=800&h=600&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Polícia Civil apura morte de criança de 3 anos que aguardava transferência para UTI em Encruzilhada do Sul",
+    "url": "https://www.terra.com.br/noticias/brasil/cidades/policia-civil-apura-morte-de-crianca-de-3-anos-que-aguardava-transferencia-para-uti-em-encruzilhada-do-sul,3f4d99b2251de9522bbe1267b40e5a5b0xvz9t7r.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/29/421990646-policia-civil-1-1320x990-1-1024x768.jpg"
+  },
+  {
+    "site": "BBC",
+    "title": "Qual a capacidade militar de Cuba? O que especialistas dizem sobre drones cubanos",
     "url": "https://www.bbc.com/portuguese/articles/cm700e4z1l14o?at_medium=RSS&at_campaign=rss",
     "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/70ec/live/8b05f0f0-02e7-11f2-93fb-ad5532332e86.jpg"
   },
   {
     "site": "G1",
-    "title": "VÍDEOS: Jornal Liberal 2ª Edição de segunda-feira, 28 de dezembro de 2026",
-    "url": "https://g1.globo.com/pa/para/edicao/2026/12/28/videos-jornal-liberal-2-edicao-de-segunda-feira-28-de-dezembro-de-2026.ghtml",
-    "image": "https://s2-g1.glbimg.com/WGSsNf3HUXEFkVN70b7eM6xIGSw=/s01.video.glbimg.com/deo/vi/28/89/15368928"
+    "title": "Réveillon 2027: veja cidades de MS com festas e shows na virada do ano",
+    "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/29/reveillon-2027-veja-cidades-de-ms-com-festas-e-shows-na-virada-do-ano.ghtml",
+    "image": "https://s2-g1.glbimg.com/rVJquRX4rNGIv9GHfVbIVDmCtVI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/a/qP4lvUTTq9QvEhVA7pog/briga-adolescentes-14-.png"
   },
   {
     "site": "UOL",
-    "title": "Advogado mostra bumbum em chamada de vídeo após descobrir golpe de ?juiz? em SP",
-    "url": "https://mais.uol.com.br/v/17435658",
+    "title": "Financiamento à produção agrícola da Ucrânia alcançou US$ 4,874 milhões",
+    "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/29/financiamento-a-producao-agricola-da-ucrania-alcancou-us-4874-milhoes.htm",
     "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "Bitcoin caiu cerca de 55% em relação ao pico registrado em 2026",
-    "url": "https://www.cnnbrasil.com.br/economia/money/mercado/bitcoin-caiu-cerca-de-55-em-relacao-ao-pico-registrado-em-2026/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/12/bitcoin-e1764615069276.jpg?w=800&h=451&crop=1"
+    "title": "Ataque dos EUA a Cuba e fala de Trump sobre Taiwan acendem alerta para ação militar da China",
+    "url": "https://www.cnnbrasil.com.br/internacional/ataque-dos-eua-a-cuba-e-fala-de-trump-sobre-taiwan-acendem-alerta-para-acao-militar-da-china/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEMBS0R1-BASEIMAGE.jpg?w=800&h=533&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Em férias em Alagoas, Vini Jr sai de festa abraçado com ex-BBB",
-    "url": "https://www.terra.com.br/esportes/futebol/em-ferias-em-alagoas-vini-jr-sai-de-festa-abracado-com-ex-bbb,5269a201a1b3c111430012c512efaf521ay614c2.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/29/1903729425-vini-e-jordana-1-1-610x400.jpg"
+    "title": "Houthis dizem que ataque aéreo saudita matou 28 pessoas em Mocha",
+    "url": "https://www.terra.com.br/noticias/mundo/houthis-dizem-que-ataque-aereo-saudita-matou-28-pessoas-em-mocha,fbf2dc77a8a65ea003fe13d5aafbd86d8zgi5br3.html",
+    "image": "https://s1.trrsf.com/update-1698692222/fe/zaz-mod-t360-icons/svg/logos/terra-16x9-borda.png"
   },
   {
     "site": "BBC",
-    "title": "Conselho de Segurança da ONU fará reunião de emergência sobre ataque a Cuba nesta terça",
-    "url": "https://www.bbc.co.uk/portuguese/live/cqm22yw9m1jpt?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/3dec/live/e0fd93a0-02ce-11f2-857b-116d6e26972c.png"
+    "title": "A morte misteriosa de jovem de 19 anos que inspirou um dos 'livros do ano'",
+    "url": "https://www.bbc.com/portuguese/articles/cxvggp801lv5o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/39fe/live/cb7837d0-006f-11f2-8c52-1f671fce5fb5.jpg"
   },
   {
     "site": "G1",
-    "title": "Quina 7197: três apostas de MT acertam quatro números e ganham até R$ 32 mil",
-    "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/28/quina-7197-tres-apostas-de-mt-acertam-quatro-numeros-e-ganham-ate-r-32-mil.ghtml",
-    "image": "https://s2-g1.glbimg.com/cGlFVPuldhRSRXa09ZWwtWDXZHE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/P/P1a5CFQt6cPjEZoGbntQ/formato-g1-3-.jpg"
+    "title": "Incêndio atinge imóvel comercial em Copacabana, na Zona Sul do Rio",
+    "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/incendio-atinge-imovel-comercial-em-copacabana.ghtml",
+    "image": "https://s2-g1.glbimg.com/0DF8JvbZYk2dFXopn_3FZQ5R65w=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s04.video.glbimg.com/deo/vi/55/20/992055"
   },
   {
     "site": "UOL",
-    "title": "Cubanos confundem ataque com trovão e relatam normalidade após bombardeio dos EUA",
-    "url": "https://www1.folha.uol.com.br/mundo/2026/12/cubanos-confundem-ataque-com-trovao-e-relatam-normalidade-apos-bombardeio-dos-eua.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/28/17985046046b33009c76fec_1798504604_3x2_rt.jpg"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Atlético-MG se pronuncia sobre situações de Dudu e Scarpa, ausências em reapresentação",
-    "url": "https://www.cnnbrasil.com.br/esportes/futebol/atletico-mineiro/atletico-mg-se-pronuncia-sobre-situacoes-de-dudu-e-scarpa-ausencias-em-reapresentacao/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/dudu_scarpa_atletico-e1798467378783.avif?w=984&h=554&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Santos descarta dois jogadores e impõe exigência para negociá-los",
-    "url": "https://www.terra.com.br/esportes/santos/santos-descarta-dois-jogadores-e-impoe-exigencia-para-negocia-los,7563c071bf2d4a8dbb3b8418f9cb481dfqr38hmu.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/29/1380209268-5465759425463e9c7bc45k-2.jpg"
-  },
-  {
-    "site": "BBC",
-    "title": "Governo Lula faz reunião de emergência sobre Cuba e calcula riscos na reação a ataque dos EUA",
-    "url": "https://www.bbc.com/portuguese/articles/cqj991m8p4elo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/3e48/live/5dbb9570-02fe-11f2-996e-cb8d17a9da07.png"
-  },
-  {
-    "site": "G1",
-    "title": "Lotáfacil 3865: duas apostas de MT acertam 14 números e ganham R$ 2,3 mil",
-    "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/28/lotafacil-3865-duas-apostas-de-mt-acertam-14-numeros-e-ganham-r-23-mil.ghtml",
-    "image": "https://s2-g1.glbimg.com/bx77Bvf7OUj0LB_0AVRAt8Nhcvw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/k/XjWWbsSw2eKWY4E5RBsA/edicao-imagens-g1-11-.png"
-  },
-  {
-    "site": "UOL",
-    "title": "OEA pede diálogo a EUA e Cuba e diz que país deve libertar presos políticos",
-    "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/oea-pede-dialogo-a-eua-e-cuba-e-diz-que-pais-deve-libertar-presos-politicos.ghtm",
+    "title": "Líder da oposição cubana é detido em Havana após ataque militar dos Estados Unidos",
+    "url": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/12/29/lider-da-oposicao-cubana-e-detido-em-havana-apos-ataque-militar-dos-estados-unidos.htm",
     "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "PM resgata família e animal de estimação ilhados em alagamento em SP",
-    "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/pm-resgata-familia-e-animal-de-estimacao-ilhados-em-alagamento-em-sp/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Design-sem-nome-13-1.jpg?w=1200&h=630&crop=1"
+    "title": "Ataques a Cuba não vão contribuir para objetivos a longo prazo dos EUA, afirma ex-funcionária da inteligência",
+    "url": "https://www.cnnbrasil.com.br/internacional/ataques-a-cuba-nao-vao-contribuir-para-objetivos-a-longo-prazo-dos-eua-afirma-ex-funcionaria-da-inteligencia/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEMBR1K8-BASEIMAGE.jpg?w=800&h=531&crop=1"
   },
   {
     "site": "Terra",
-    "title": "46,8 milhões de espectadores em 3 dias: Série de Harry Potter quebra recorde no streaming",
-    "url": "https://www.terra.com.br/diversao/entre-telas/468-milhoes-de-espectadores-em-3-dias-serie-de-harry-potter-quebra-recorde-no-streaming,d0a04e498d15260d6349312742b11ba9b92r380e.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/29/1457054151-7cf8660763725f0f4acc0a122e10dbd2.png"
+    "title": "Ibovespa deve fechar ano no azul, mas distante dos 200 mil pontos e com desafios em 2027",
+    "url": "https://www.terra.com.br/economia/ibovespa-deve-fechar-ano-no-azul-mas-distante-dos-200-mil-pontos-e-com-desafios-em-2027,0d056f323f5f6536f2d3f96e352f860c487uypan.html",
+    "image": "https://s1.trrsf.com/update-1698692222/fe/zaz-mod-t360-icons/svg/logos/terra-16x9-borda.png"
+  },
+  {
+    "site": "BBC",
+    "title": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva",
+    "url": "https://www.bbc.com/portuguese/articles/c67881912d9eo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Jaguaribe, no interior do Ceará, registra maior temperatura do Brasil, com mais de 40°C",
+    "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/29/jaguaribe-maior-temperatura-do-brasil.ghtml",
+    "image": "https://s2-g1.glbimg.com/hT_ll_1UPfPWXChvxQm4MZOxKF8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/C/WBhHHgQQqVBcE2tzs6zg/jaguaribe-ce.jpg"
+  },
+  {
+    "site": "UOL",
+    "title": "Rei da Espanha indica conservador Feijóo para cargo de primeiro-ministro",
+    "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/rei-da-espanha-indica-conservadorfeijoo-para-cargo-de-primeiro-ministro.htm",
+    "image": ""
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Análise: Como o ataque a Cuba pode afetar o petróleo e o etanol",
+    "url": "https://www.cnnbrasil.com.br/economia/money/mercado/analise-como-o-ataque-a-cuba-pode-afetar-o-petroleo-e-o-etanol/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMBK1BH-BASEIMAGE.jpg?w=800&h=459&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Aviso de perigo do Inmet prevê chuva forte, ventos de até 100 km/h e granizo no RS",
+    "url": "https://www.terra.com.br/noticias/previsao-do-tempo/aviso-de-perigo-do-inmet-preve-chuva-forte-ventos-de-ate-100-kmh-e-granizo-no-rs,bf9822166875f1abf8aaf5f4d3c54bfcoag69skz.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/29/628186115-defesa-civil.jpg"
   },
   {
     "site": "BBC",
@@ -97,57 +157,87 @@
   },
   {
     "site": "G1",
-    "title": "Ação social vai distribuir 400 refeições e arrecadar roupas e brinquedos para pessoas em situação de vulnerabilidade em Manaus",
-    "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/28/acao-social-vai-distribuir-400-refeicoes-e-arrecadar-roupas-e-brinquedos-para-pessoas-em-situacao-de-vulnerabilidade-em-manaus.ghtml",
-    "image": "https://s2-g1.glbimg.com/8fRrgyhvgQqZcnUeshF67Uu3e3g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/e/ezj4fMQGadIW4yMKbewg/acao-social.png"
+    "title": "Secretário de Saúde é exonerado após confusão em praça de cidade do Acre",
+    "url": "https://g1.globo.com/ac/acre/noticia/2026/12/29/secretario-de-saude-e-exonerado-apos-confusao-em-praca-de-cidade-do-acre.ghtml",
+    "image": "https://s2-g1.glbimg.com/EyC7VOAK6Rgr5Ff7tR7sYBmY8pI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/Q/8ABNpMTkm4pMccrs23lg/nao-apagar-montagem-estadual-66-.jpg"
   },
   {
     "site": "UOL",
-    "title": "Cubanos em Miami celebram ataques dos EUA a Cuba cantando 'Patria y Vida', símbolo de protestos",
-    "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/cubanos-em-miami-celebram-ataques-dos-eua-a-cuba-cantando-patria-y-vida-simbolo-de-protestos.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/28/17984667686b326cd028a58_1798466768_3x2_rt.jpg"
+    "title": "Aplicativo chinês de companhia por IA barrado pela Apple é avaliado em US$ 1 bilhão",
+    "url": "https://c-level.folha.uol.com.br/ia/2026/12/aplicativo-chines-de-companhia-por-ia-barrado-pela-apple-e-avaliado-em-us-1-bilhao.shtml",
+    "image": "https://f.i.uol.com.br/fotografia/2026/12/29/17985528156b33bcef71b33_1798552815_3x2_rt.jpg"
   },
   {
     "site": "CNN Brasil",
-    "title": "Série de Harry Potter bate recorde global com quase 50 milhões de espectadores em três dias",
-    "url": "https://www.cnnbrasil.com.br/pop/streaming/serie-de-harry-potter-bate-recorde-global-com-quase-50-milhoes-de-espectadores-em-tres-dias/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/harry-potter-trio.png?w=1200&h=630&crop=1"
+    "title": "Ex-participante do The Voice Brasil morre após acidente na BR-290, no RS",
+    "url": "https://www.cnnbrasil.com.br/pop/celebridades/ex-participante-do-the-voice-brasil-morre-apos-acidente-na-br-290-no-rs/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/morre-ex-the-voice.png?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Federação Paulista define local do primeiro clássico do São Paulo em 2027",
-    "url": "https://www.terra.com.br/esportes/sao-paulo/federacao-paulista-define-local-do-primeiro-classico-do-sao-paulo-em-2027,f162f46b0d2974008e3a50696abc8c00qktyaruc.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/29/734681985-55618697163fb395f54edk-1.jpg"
+    "title": "‘Jornal Nacional’ se destaca com correspondente em Havana e abordagem ambígua sobre líder cubano",
+    "url": "https://www.terra.com.br/diversao/tv/jornal-nacional-se-destaca-com-correspondente-em-havana-e-abordagem-ambigua-sobre-lider-cubano,e500437f1d985e82c2a44eb7d6de44511rl3kl99.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/29/jncuba-r1ct7yv1i1k6.jpg"
   },
   {
     "site": "BBC",
-    "title": "As imagens da destruição do bombardeio americano",
+    "title": "Governo Lula faz reunião de emergência sobre Cuba e calcula riscos na reação a ataque dos EUA",
+    "url": "https://www.bbc.com/portuguese/articles/cqj991m8p4elo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/3e48/live/5dbb9570-02fe-11f2-996e-cb8d17a9da07.png"
+  },
+  {
+    "site": "G1",
+    "title": "Pianista e maestro João Carlos Martins arquiteta álbum com Gabriel Sater",
+    "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/29/pianista-e-maestro-joao-carlos-martins-arquiteta-album-com-gabriel-sater.ghtml",
+    "image": "https://s2-g1.glbimg.com/gRfMtcrkV1D2Lwjr9WA0YbZDP7c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/7/02tCD4TAuRW0BnmUJpCA/joaocarlosgabriel.png"
+  },
+  {
+    "site": "UOL",
+    "title": "Paraguai evacua cidade de 7.500 habitantes devido a inundações associadas ao El Niño",
+    "url": "https://mais.uol.com.br/v/17435679",
+    "image": ""
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Putin afirma que míssil russo que entrou no espaço aéreo da Finlândia sofreu desvio de rota",
+    "url": "https://www.cnnbrasil.com.br/internacional/putin-afirma-que-missil-russo-que-entrou-no-espaco-aereo-da-finlandia-sofreu-desvio-de-rota/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEMBR1IQ-BASEIMAGE.jpg?w=800&h=600&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Rosário do Sul declara situação de emergência com 60% da cidade afetada por temporais",
+    "url": "https://www.terra.com.br/noticias/previsao-do-tempo/rosario-do-sul-declara-situacao-de-emergencia-com-60-da-cidade-afetada-por-temporais,975e3237bf2b97d2fbe9ab5d51b7dbb4g8gtrlv0.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/29/234279410-materia022026-12-29-1024x576.jpg"
+  },
+  {
+    "site": "BBC",
+    "title": "As imagens da destruição causada pelo bombardeio dos EUA em Cuba",
     "url": "https://www.bbc.com/portuguese/articles/cqn88xd3g954o?at_medium=RSS&at_campaign=rss",
     "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/2b0c/live/c85b93b0-02ce-11f2-abcf-c1c05d62fe1b.jpg"
   },
   {
     "site": "G1",
-    "title": "VÍDEOS: Jornal Anhanguera 2ª Edição - TO de segunda-feira, 28 de dezembro de 2026",
-    "url": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-2-edicao-to-de-segunda-feira-28-de-dezembro-de-2026.ghtml",
-    "image": "https://s2-g1.glbimg.com/EpjLXl5q9TKqfnpEVWIbZLZBPzE=/s01.video.glbimg.com/deo/vi/30/89/15368930"
+    "title": "Diocese de Caruaru anuncia mudanças em paróquias e transferências de padres para 2027",
+    "url": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/29/diocese-de-caruaru-anuncia-mudancas-em-paroquias-e-transferencias-de-padres-para-2027.ghtml",
+    "image": "https://s2-g1.glbimg.com/kOVGteo5uZLuPdJzdbvljjVkJfE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/A/VoEaGDSmqCVAwX4UamVg/homem-e-preso-por-tentativa-de-feminicidio-apos-agredir-esposa-com-marreta-em-agua-preta-o-suspeito-passou-por-audiencia-de-custodia-e-permanece-preso.-um-homem-de-45-anos-foi-preso-em-flagrante-p-8-.png"
   },
   {
     "site": "UOL",
-    "title": "Inmet amplia alerta vermelho de calor extremo para 66 cidades do PR; veja quais",
-    "url": "https://tnonline.uol.com.br/noticias/parana/inmet-amplia-alerta-vermelho-de-calor-extremo-para-66-cidades-do-pr-veja-quais-1185551",
-    "image": "https://cdn.tnonline.com.br/img/Artigo-Destaque/1180000/o-novo-alerta-entra-em-vigor-na-quarta-feira-30-01185551-0-202612282148.jpg?xid=1894521"
+    "title": "Rio de Janeiro tem 7.873 atendimentos relacionados ao calor em 10 dias",
+    "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/29/calor-leva-a-7473-atendimentos-no-rio-procura-de-idosos-sobe-80.ghtm",
+    "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "Incêndio em prédio provocado por bicicleta elétrica deixa casal e três filhos feridos em SP",
-    "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/incendio-em-predio-provocado-por-bicicleta-eletrica-deixa-casal-e-tres-filhos-feridos-em-sp/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Design-sem-nome-12-1.jpg?w=1200&h=630&crop=1"
+    "title": "Conheça Max, o novo filhote de Chow Chow presenteado para a casa do papa Leão",
+    "url": "https://www.cnnbrasil.com.br/internacional/conheca-max-o-novo-filhote-de-chow-chow-presenteado-para-a-casa-do-papa-leao/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/cachorro-presente-papa.jpeg-e1798548754575.png?w=607&h=342&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Cruzeiro muda de postura e futuro de Gabigol no Santos ganha novos contornos",
-    "url": "https://www.terra.com.br/esportes/santos/cruzeiro-muda-de-postura-e-futuro-de-gabigol-no-santos-ganha-novos-contornos,c673b63d8ba535306346b2f9ff0a6fef1666ccm1.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/29/1259323497-santos-gabigol.jpg"
+    "title": "IPVA 2027 no RS: última chance para desconto de até 26,21% encerra nesta quarta-feira",
+    "url": "https://www.terra.com.br/economia/ipva-2027-no-rs-ultima-chance-para-desconto-de-ate-2621-encerra-nesta-quarta-feira,8b6056ca210d86a4fdc680bc250d7ad3kqmadopm.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/29/1549161054-transito-carros-veiculos-ipva.jpg"
   },
   {
     "site": "BBC",
@@ -157,27 +247,27 @@
   },
   {
     "site": "G1",
-    "title": "Ataque dos EUA a Cuba divide governos da América Latina",
-    "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/28/ataque-dos-eua-a-cuba-divide-governos-da-america-latina.ghtml",
-    "image": "https://s2-g1.glbimg.com/HxRKmK9L78UnrGHQaop2Op07os0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/1/7DgeO7SRiRDTBZdkzb5g/sheinbaum-espriella.png"
+    "title": "Cordelista e folheteiro Jurivaldo Alves morre aos 80 anos em Feira de Santana",
+    "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/29/cordelista-e-folheteiro-jurivaldo-alves-morre-aos-80-anos-em-feira-de-santana.ghtml",
+    "image": "https://s2-g1.glbimg.com/rUhywSdqWIyw9UEdwr8L4ct4CXs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/Z/yECqY4SNSVZpbcprEylA/foto-no-tamanho-home-2026-12-29t102641.305.png"
   },
   {
     "site": "UOL",
-    "title": "Incêndio em casa de repouso em SP: idosos seguiram no imóvel mesmo com avanço da fumaça",
-    "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/28/incendio-em-casa-de-repouso-em-sp-idosos-seguiram-no-imovel-mesmo-com-avanco-da-fumaca.htm",
-    "image": ""
+    "title": "Análise de bactérias intestinais com IA pode ajudar a detectar câncer colorretal",
+    "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/analise-de-bacterias-intestinais-com-ia-pode-ajudar-a-detectar-cancer-colorretal.shtml",
+    "image": "https://f.i.uol.com.br/fotografia/2026/11/19/17951190226aff57ae03d79_1795119022_3x2_rt.jpg"
   },
   {
     "site": "CNN Brasil",
-    "title": "Quase 70 mortes são registradas nas rodovias federais durante o Natal; mais de 900 pessoas ficaram feridas",
-    "url": "https://www.cnnbrasil.com.br/nacional/brasil/quase-70-mortes-sao-registradas-nas-rodovias-federais-durante-o-natal-mais-de-900-pessoas-ficaram-feridas/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/09/WhatsApp-Image-2024-09-17-at-10.44.11-e1726582425591.jpeg?w=1200&h=630&crop=1"
+    "title": "Limite e alerta: como configurar Pix noturno, cartão e compras no exterior",
+    "url": "https://www.cnnbrasil.com.br/economia/money/negocios/limite-e-alerta-como-configurar-pix-noturno-cartao-e-compras-no-exterior/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/parcelar-pelo-credito.jpeg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Shawn Mendes foi de chinelo, mas Bruna Marquezine caprichou no aerolook! Atriz aposta em tênis de US$ 160 e bolsa de palha em embarque para Réveillon - com direito a cachorrinha na mala",
-    "url": "https://www.terra.com.br/diversao/gente/shawn-mendes-foi-de-chinelo-mas-bruna-marquezine-caprichou-no-aerolook-atriz-aposta-em-tenis-de-us-160-e-bolsa-de-palha-em-embarque-para-reveillon-com-direito-a-cachorrinha-na-mala,3ce44c0c53ab10c71f7ff0ce6052c6e1mrnijc4m.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/29/576463884-959cd0094ac4f320-1400x823-3.png"
+    "title": "Massacre digital contra jornalista da GloboNews por erro desimportante ressalta o lado perverso das redes sociais",
+    "url": "https://www.terra.com.br/diversao/tv/massacre-digital-contra-jornalista-da-globonews-por-erro-desimportante-ressalta-o-lado-perverso-das-redes-sociais,f4d0c4b9402ff9a80f2b937462f82767ippm4wni.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/29/betepacheco-qe73v6rfpsgz.jpg"
   },
   {
     "site": "BBC",
@@ -187,116 +277,20 @@
   },
   {
     "site": "G1",
-    "title": "Resumão diário do JN: EUA atacam Cuba; Trump acusa a ilha de testar programa de armas; Brasil e outros países condenam bombardeio",
-    "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/28/resumao-diario-do-jn-eua-atacam-cuba-trump-acusa-a-ilha-de-testar-programa-de-armas-brasil-e-outros-paises-condenam-bombardeio.ghtml",
-    "image": "https://s2-g1.glbimg.com/TdgdJdEM3JRrBbaV1hw7IRhavzk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/g/K/veduPgSMS9lmE0MbwC1Q/resumao-jn-capa.png"
-  },
-  {
-    "site": "UOL",
-    "title": "Malafaia se queixa de visita negada a Bolsonaro e critica filhos do ex-presidente",
-    "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/28/malafaia-se-queixa-de-visita-negada-a-bolsonaro-e-critica-filhos-do-ex-presidente.htm",
-    "image": ""
+    "title": "Prefeita e vice de cidade do RS são cassados em julgamento realizado dentro de CTG",
+    "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/29/cassados-pedras-altas-sessao-cidade-rs.ghtml",
+    "image": "https://s2-g1.glbimg.com/0_WHIn0nNWrMN4PlvR50F5ibwys=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/f/DjHxsORbGEBfL6SpBuSg/colagem-1798550120585.jpg"
   },
   {
     "site": "CNN Brasil",
-    "title": "Análise: Ataque dos EUA quer deixar Cuba mais flexível a possível mudança de regime",
-    "url": "https://www.cnnbrasil.com.br/internacional/analise-ataque-dos-eua-quer-deixar-cuba-mais-flexivel-a-possivel-mudanca-de-regime/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/diaz-canel-discurso-havana-cuba-1-e1798495632398.jpg?w=1200&h=630&crop=1"
+    "title": "Brasil finaliza discurso para ONU e deve voltar a criticar violação do direito internacional",
+    "url": "https://www.cnnbrasil.com.br/politica/brasil-finaliza-discurso-para-onu-e-deve-voltar-a-criticar-violacao-do-direito-internacional/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/06/30982_7F3A0C5AF38A60F2-7.jpg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Eder Jofre é eleito, mais uma vez, o maior peso galo do boxe 5 décadas após aposentadoria",
-    "url": "https://www.terra.com.br/esportes/eder-jofre-e-eleito-mais-uma-vez-o-maior-peso-galo-do-boxe-5-decadas-apos-aposentadoria,14c34b5092d15844a73d83e15fb036cd0h28mj7f.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/29/265480783-4hlfxb26tflsfcehywtm5frgfe.jpg"
-  },
-  {
-    "site": "BBC",
-    "title": "'São 68 anos da mesma ditadura':  cubanos-americanos celebram em Miami após ataque dos EUA a Cuba",
-    "url": "https://www.bbc.com/portuguese/watch/cwz0034jd70go?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/3a76/live/c6cef2e0-0313-11f2-b055-89a4f9124f01.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "FOTOS: veja como ficou igreja após desabamento de torre em Cuiabá",
-    "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/28/fotos-veja-como-ficou-igreja-apos-desabamento-de-torre-em-cuiaba.ghtml",
-    "image": "https://s2-g1.glbimg.com/8GkXFzQvgDnUfiKCZ2VZuIm8mSY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/A/WNGjB5RyKSZIovyoeKAA/enem-32-.jpg"
-  },
-  {
-    "site": "UOL",
-    "title": "Bateria de bicicleta elétrica causa incêndio na Lapa, em São Paulo, diz PM",
-    "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/bateria-de-bicicleta-eletrica-causa-incendio-na-lapa-em-sao-paulo-diz-pm.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/28/17984963246b32e0440d171_1798496324_3x2_lg.jpg"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Cruzeiro propõe obrigação de compra ao Santos e pode receber “bolada” por Gabigol",
-    "url": "https://www.cnnbrasil.com.br/esportes/futebol/cruzeiro/cruzeiro-propoe-obrigacao-de-compra-ao-santos-e-pode-receber-bolada-por-gabigol/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/Santos-Gabigol-e1788539155932.jpg?w=1200&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Lula condena ataque dos EUA a Cuba e critica omissão da ONU: 'A verdadeira ameaça é o unilateralismo'",
-    "url": "https://www.terra.com.br/noticias/mundo/america-latina/lula-condena-ataque-dos-eua-a-cuba-e-critica-omissao-da-onu-a-verdadeira-ameaca-e-o-unilateralismo,4512dd8cca621b5d8d945994b5f247e05p88vsfa.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/18/55688569745_1c7db97926_k-1k252tzzealgx.jpg"
-  },
-  {
-    "site": "BBC",
-    "title": "Governo Lula e México defendem Cuba; Argentina e Colômbia ficam do lado dos EUA: a divisão na América Latina",
-    "url": "https://www.bbc.com/portuguese/articles/cqx22m7ne741o?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/fbf4/live/e4999cc0-02e7-11f2-93fb-ad5532332e86.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "Fachin propõe mudança nas regras do STF para impedir que ministros derrubem decisões de colegas",
-    "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/28/fachin-propoe-mudanca-nas-regras-do-stf-para-impedir-que-ministros-derrubem-decisoes-de-colegas.ghtml",
-    "image": "https://s2-g1.glbimg.com/tZhJoIDRAxy6g14sjywC7DcbDE4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/d/Iok2urSd6afTCkXWBI9g/captura-de-tela-2026-12-28-214748.png"
-  },
-  {
-    "site": "UOL",
-    "title": "Vídeo: Advogado mostra bumbum para 'juiz' durante falsa audiência em SP",
-    "url": "https://mais.uol.com.br/v/17435656",
-    "image": ""
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Foro de SP e deputados articulam ações de apoio a Cuba",
-    "url": "https://www.cnnbrasil.com.br/politica/foro-de-sp-e-deputados-articulam-acoes-de-apoio-a-cuba/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/06/351855855_1243605572929898_7941636599738807072_n.jpg?w=1080&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Globo prepara reviravolta no horário nobre com 'Avenida Brasil 2' e 'BBB 27'; saiba o que vem por aí",
-    "url": "https://www.terra.com.br/diversao/tv/globo-prepara-reviravolta-no-horario-nobre-com-avenida-brasil-2-e-bbb-27-saiba-o-que-vem-por-ai,6caa265c742e093b3c503d897e2256b7cgoqj82s.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/29/361935651-whatsapp-image-2026-11-24-at-160507.jpg"
-  },
-  {
-    "site": "BBC",
-    "title": "Da Revolução Cubana à escalada da pressão de  Washington: a linha do tempo da rivalidade",
-    "url": "https://www.bbc.com/portuguese/articles/cqm223rk5574o?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/0fc6/live/de566510-02a5-11f2-b462-6bbda1ac84cb.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "Dia de Sorte hoje: resultado do concurso 1383 e números sorteados",
-    "url": "https://g1.globo.com/loterias/dia-de-sorte/noticia/2026/12/28/dia-de-sorte-hoje-resultado-do-concurso-1383-e-numeros-sorteados.ghtml",
-    "image": "https://s2-g1.glbimg.com/bkxUa57DD_g5ZKKe6aX3gdCBfok=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/X/p/qPpsDkRR6jHhwhLAVv2A/volatne-dia-de-sorte.jpeg"
-  },
-  {
-    "site": "UOL",
-    "title": "Piscicultor perde quase 70 mil tilápias após quedas de energia no Paraná",
-    "url": "https://tnonline.uol.com.br/noticias/parana/piscicultor-perde-quase-70-mil-tilapias-apos-quedas-de-energia-no-parana-1185547",
-    "image": "https://cdn.tnonline.com.br/img/Instant-Article/1180000/tilapias-mortas-em-tanque-de-propriedade-rural-de--01185547-0-202612282136.jpg?xid=1894517"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Conselho da Totvs aprova R$ 300 mi em contratação de crédito com BNDES",
-    "url": "https://www.cnnbrasil.com.br/economia/conselho-da-totvs-aprova-r-300-mi-em-contratacao-de-credito-com-bndes/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/02/totvs-sede.webp?w=860&h=484&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Como funciona o sistema híbrido ADiMOTION da GAC",
-    "url": "https://www.terra.com.br/mobilidade/como-funciona-o-sistema-hibrido-adimotion-da-gac,5a2f1c990e6d0eb51d94c5bd47de7e26a20sh806.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/29/1096378823-gac-adimotion-hibrido-plug-in-gmc-30-eficiencia-energetica-engenharia-automotiva.jpg"
+    "title": "Casa de jogador da Seleção Brasileira vira alvo de tentativa de assalto no Natal",
+    "url": "https://www.terra.com.br/esportes/brasil/casa-de-jogador-da-selecao-brasileira-vira-alvo-de-tentativa-de-assalto-no-natal,7b3b10914c00b36609b5701a6128da266g7ljm8g.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/29/538454523-brazil-v-norway-round-of-16-fifa-world-cup-2026-1-2048x1297.jpg"
   }
 ]
