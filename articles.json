@@ -1,33 +1,93 @@
 [
   {
     "site": "BBC",
+    "title": "Com Camilo e Fonteles, mas sem Haddad: como escolhas de Lula para ministérios posicionam peças para sua sucessão",
+    "url": "https://www.bbc.com/portuguese/articles/cmwy0wrgengjo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/0642/live/0fb394e0-04ac-11f2-a639-f138f1fbb03c.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Previsão do tempo hoje para Pedro Avelino (RN): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+    "url": "https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-pedro-avelino-rn-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+    "image": "https://s2-g1.glbimg.com/87lUUKKvi2TYeZTcWCh2AvnpvwI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/o/ZWCkZBQdmyWhdvc1eKBQ/previsao-tempo-pedro-avelino-2026-12-31-image-today.jpeg"
+  },
+  {
+    "site": "UOL",
+    "title": "Delegado confirma 26 tiros disparados contra mulher assassinada em Apucarana",
+    "url": "https://tnonline.uol.com.br/noticias/apucarana/delegado-confirma-26-tiros-disparados-contra-mulher-assassinada-em-apucarana-1186414",
+    "image": "https://cdn.tnonline.com.br/img/Artigo-Destaque/1180000/testemunhas-indicam-que-mais-de-um-homem-teria-par-01186414-0-202612310130.jpg?xid=1896346"
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Análise: Duas IAs se casaram e assustaram o mundo; talvez isso não tenha sido uma coisa tão ruim assim",
+    "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/analise-duas-ias-se-casaram-e-assustaram-o-mundo-talvez-isso-nao-tenha-sido-uma-coisa-tao-ruim-assim/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Colagem-de-casamento-com-circuitos-abstratos.png?w=1200&h=630&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Thayane Smith rebateu internauta que a aconselhou a não voltar ao Pico Paraná: 'Eu me garanto'",
+    "url": "https://www.terra.com.br/noticias/thayane-smith-rebateu-internauta-que-a-aconselhou-a-nao-voltar-ao-pico-parana-eu-me-garanto,eb8dd27f7e11fe0db646ce982ade316cmijkw95i.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/31/captura-de-tela-2026-12-31-005620-1k251qraffp7m.png"
+  },
+  {
+    "site": "BBC",
+    "title": "Lula completa lista de ministros de seu novo mandato; confira nomes",
+    "url": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/5892/live/533fe5a0-04a8-11f2-9322-abe92da59890.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Previsão do tempo hoje para Santa Cruz (RN): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+    "url": "https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-santa-cruz-rn-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+    "image": "https://s2-g1.glbimg.com/2SnEjmOfHBckgp933fodmU2R2UY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/X/4cVFmFT4SBVDZcaglyDQ/previsao-tempo-santa-cruz-2026-12-31-image-today.jpeg"
+  },
+  {
+    "site": "UOL",
+    "title": "Avião militar ultrapassa pista de aeroporto e explode no Equador",
+    "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/31/aviao-militar-ultrapassa-pista-de-aeroporto-e-explode-no-equador.ghtm",
+    "image": ""
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Trump avalia novos ataques ao Irã, dizem fontes",
+    "url": "https://www.cnnbrasil.com.br/internacional/trump-avalia-novos-ataques-ao-ira/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXNPEMBD1M8-BASEIMAGE-e1797280627430.jpg?w=800&h=451&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Neymar se oferece para custear velório e sepultamento de babá do filho do goleiro Diógenes",
+    "url": "https://www.terra.com.br/diversao/neymar-se-oferece-para-custear-velorio-e-sepultamento-de-baba-do-filho-do-goleiro-diogenes,1888855ce584a3f607dad53c0ebf686bwisdiu7x.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/31/1558693841-1798688595819-5qcbu6.jpg"
+  },
+  {
+    "site": "BBC",
     "title": "Os argumentos de Alexandre de Moraes para negar redução da pena de Jair Bolsonaro sob nova lei da dosimetria",
     "url": "https://www.bbc.com/portuguese/articles/cq700z8yxg2jo?at_medium=RSS&at_campaign=rss",
     "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/1aa3/live/33818c40-048b-11f2-83aa-1be806eb3ef7.png"
   },
   {
     "site": "G1",
-    "title": "Idosa de 81 anos sai de asilo e fica pelo menos cinco horas desaparecida em Pouso Alegre, MG",
-    "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/30/idosa-de-81-anos-sai-de-asilo-e-fica-pelo-menos-cinco-horas-desaparecida-em-pouso-alegre-mg.ghtml",
-    "image": "https://s2-g1.glbimg.com/Slgm6Jh8z3ln1A3e7KKkIFdb_90=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/s/7QBDRmTYygngkBnub1RA/desapareceidosa.png"
+    "title": "Previsão do tempo hoje para São José de Mipibu (RN): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+    "url": "https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sao-jose-de-mipibu-rn-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+    "image": "https://s2-g1.glbimg.com/xxLDxXew8QQ35VU5KNY7nsN95m8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/O/2OmQBAT0ibI0LNo15Mug/previsao-tempo-s-o-jos-de-mipibu-2026-12-31-image-today.jpeg"
   },
   {
     "site": "UOL",
-    "title": "Saiba como será o Réveillon em Florianópolis, com Ana Castela e Sorriso Maroto",
-    "url": "https://tnonline.uol.com.br/noticias/cotidiano/saiba-como-sera-o-reveillon-em-florianopolis-com-ana-castela-e-sorriso-maroto-1186220",
-    "image": "https://cdn.tnonline.com.br/img/Artigo-Destaque/1180000/fogos-do-reveillon-em-florianopolis-01186220-0-202612301958.jpg?xid=1896056"
+    "title": "Terremoto de magnitude 6,1 atinge a costa da Indonésia",
+    "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/31/terremoto-de-magnitude-61-atinge-a-costa-da-indonesia.ghtm",
+    "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "Lula diz que ficou “muito nervoso” com ataque dos EUA a Cuba e critica atuação do Conselho de Segurança da ONU: “Cadê a paz?”",
-    "url": "https://www.cnnbrasil.com.br/politica/lula-diz-que-ficou-muito-nervoso-com-ataque-dos-eua-a-cuba-e-critica-atuacao-do-conselho-de-seguranca-da-onu-cade-a-paz/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportDomesticNews/tagreuters.com2026binary_LYNXNPEMBF03O-BASEIMAGE.jpg?w=800&h=533&crop=1"
+    "title": "Mega da Virada 2026: sorteio de sexta-feira (1º) promete prêmio de R$ 1 bilhão",
+    "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/loterias/mega-da-virada-2026/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/12/32685679468_20c3cb0ca6_o.jpg?w=738&h=415&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Pedro renova com Flamengo: saiba salário, tempo de contrato e o que falta para assinar",
-    "url": "https://www.terra.com.br/esportes/flamengo/pedro-renova-com-flamengo-saiba-salario-tempo-de-contrato-e-o-que-falta-para-assinar,9294fa6deb4f85cec68bdfcbd3795ea564twmtqx.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/30/1734526948-2026-flamengo-atacante-pedro-contrato-salario-empresarios.jpg"
+    "title": "Dr. Faustino Júnior acende alerta sobre o futuro: mais impostos, empregos ameaçados e custo de vida maior",
+    "url": "https://www.terra.com.br/diversao/dr-faustino-junior-acende-alerta-sobre-o-futuro-mais-impostos-empregos-ameacados-e-custo-de-vida-maior,0983e70a9b46eda2333b0e0a7a752fa4zfges4jv.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/31/650443184-dr-faustino-junior-divulgacao.jpg"
   },
   {
     "site": "BBC",
@@ -37,27 +97,27 @@
   },
   {
     "site": "G1",
-    "title": "Dois jovens morrem afogados na Grande SP; estado registra 20 mortes neste mês por afogamento",
-    "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/30/dois-jovens-morrem-afogados-na-grande-sp-estado-registra-pelo-menos-20-mortes-neste-mes.ghtml",
-    "image": "https://s2-g1.glbimg.com/cNd6VEjeMj2h0VlvkfJh18bJMO8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/x/2uoR6tSmK7ZLBI3piAng/videoframe-725666.png"
+    "title": "Previsão do tempo hoje para São Bento do Norte (RN): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+    "url": "https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sao-bento-do-norte-rn-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+    "image": "https://s2-g1.glbimg.com/3bYnrmsNjcUC4iPpntTCN9rXo14=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/t/2vLsLfQtCEtd88BVlakg/previsao-tempo-s-o-bento-do-norte-2026-12-31-image-today.jpeg"
   },
   {
     "site": "UOL",
-    "title": "'Como seguir em frente depois de perder a vida que amávamos?': o recomeço de dublê após grave acidente nas filmagens de 'Resident Evil'",
-    "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/como-seguir-em-frente-depois-de-perder-a-vida-que-amavamos-o-recomeco-de-duble-apos-grave-acidente-nas-filmagens-de-resident-evil.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/30/17986690446b3582f41cc87_1798669044_3x2_xl.jpg"
+    "title": "Ano novo, tributos novos; só não se sabe quando",
+    "url": "https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/ano-novo-tributos-novos-so-nao-se-sabe-quando.shtml",
+    "image": "https://f.i.uol.com.br/fotografia/2026/09/04/17885572096a9b37990311a_1788557209_3x2_rt.jpg"
   },
   {
     "site": "CNN Brasil",
-    "title": "Ouro fecha em queda pressionado por juros longos dos Treasuries e dólar forte",
-    "url": "https://www.cnnbrasil.com.br/economia/money/mercado/ouro-fecha-em-queda-pressionado-por-juros-longos-dos-treasuries-e-dolar-forte/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2025binary_LYNXNPEL540H2-BASEIMAGE.jpg?w=800&h=567&crop=1"
+    "title": "Temporais deixam dois mortos no Rio Grande do Sul; Porto Alegre cancela festa de Réveillon",
+    "url": "https://www.cnnbrasil.com.br/nacional/sul/rs/rio-grande-do-sul-registra-duas-mortes-durante-temporais-porto-alegre-cancela-festa-de-reveillon/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/reveillon.jpeg?w=850&h=567&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Pizza de frigideira deliciosa que fica pronta rapidinho",
-    "url": "https://www.terra.com.br/vida-e-estilo/degusta/receitas/pizza-de-frigideira-deliciosa-que-fica-pronta-rapidinho,f1ac00681802b661c2fae8e5a1f25e3dxee4er92.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/30/528241230-pizza-de-frigideira.jpg"
+    "title": "Esposa de Diógenes diz que ela e o marido não sabiam nadar e desabafa: 'Eu falhei'",
+    "url": "https://www.terra.com.br/noticias/esposa-de-diogenes-diz-que-ela-e-o-marido-nao-sabiam-nadar-e-desabafa-eu-falhei,5d83e734901cf9af55aee17abcf4264bg2lqr2dc.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/31/captura-de-tela-2026-12-31-003601-1hvb0j7zq5zck.png"
   },
   {
     "site": "BBC",
@@ -67,117 +127,27 @@
   },
   {
     "site": "G1",
-    "title": "Quem é Murilo Galdino (Republicanos), paraibano escolhido para assumir o Ministério da Pesca e Aquicultura",
-    "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/30/murilo-galdino-paraibano-escolhido-para-assumir-o-ministerio-da-pesca-e-aquicultura.ghtml",
-    "image": "https://s2-g1.glbimg.com/9mmtgocjGAxCOuP1msA75E7rHyg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/X/D/FTrG8jQXWvqbAAkKDONA/murilo-galdino.jpg"
+    "title": "Previsão do tempo hoje para São Bento do Trairi (RN): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+    "url": "https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sao-bento-do-trairi-rn-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+    "image": "https://s2-g1.glbimg.com/CHxfmzOpbkZtWtRyrJ3Yj3Jzhh0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/0/9ZZB3jTN6LF6cCVMVgtw/previsao-tempo-s-o-bento-do-trairi-2026-12-31-image-today.jpeg"
   },
   {
     "site": "UOL",
-    "title": "'Eu supliquei', diz mulher do goleiro Diógenes sobre pedidos para condutor da lancha resgatar vítimas",
-    "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/eu-supliquei-diz-mulher-do-goleiro-diogenes-sobre-pedidos-para-condutor-da-lancha-resgatar-vitimas.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/30/17986407726b351484d6d0a_1798640772_3x2_lg.jpg"
+    "title": "Marina rebate Lula após ficar fora do novo governo e nega estar cansada",
+    "url": "https://www1.folha.uol.com.br/poder/2026/12/marina-rebate-lula-apos-ficar-fora-do-novo-governo-e-nega-estar-cansada.shtml",
+    "image": "https://f.i.uol.com.br/fotografia/2026/03/04/177262992969a82fa9b1fad_1772629929_3x2_rt.jpg"
   },
   {
     "site": "CNN Brasil",
-    "title": "MP cobra da Light medidas emergenciais para conter apagões no Rio; 32 mil imóveis seguem sem energia às vésperas do Ano-Novo",
-    "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/mp-cobra-da-light-medidas-emergenciais-para-conter-apagoes-no-rio-32-mil-imoveis-seguem-sem-energia-as-vesperas-do-ano-novo/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/apagao-e1798669502630.jpeg?w=1200&h=630&crop=1"
+    "title": "Marina Silva deseja sorte a Jorge Viana no Ministério do Meio Ambiente e discorda de fala de Lula sobre estar cansada",
+    "url": "https://www.cnnbrasil.com.br/politica/marina-silva-deseja-sorte-a-jorge-viana-no-ministerio-do-meio-ambiente-e-discorda-de-fala-de-lula-sobre-estar-cansada/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/05/BR_CNN_270525_360_CLEAN_frame_298826.jpeg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Paisagismo assegura mais privacidade à área externa",
-    "url": "https://www.terra.com.br/economia/agro/paisagismo-assegura-mais-privacidade-a-area-externa,102c6ee6a6814974273d6b88a70ef6e0nbkp3txr.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/30/1893968118-unnamed-6.jpg"
-  },
-  {
-    "site": "BBC",
-    "title": "Família na Inglaterra é condenada por manter 84 cães em condições tão ruins que fizeram policial vomitar",
-    "url": "https://www.bbc.com/portuguese/articles/c50mm9n2z1lko?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/98db/live/26a15d20-0454-11f2-b462-6bbda1ac84cb.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "VÍDEOS: EPTV 2 Sul de Minas de quarta-feira, 30 de dezembro de 2026",
-    "url": "https://g1.globo.com/mg/sul-de-minas/edicao/2026/12/30/videos-eptv-2-sul-de-minas-de-quarta-feira-30-de-dezembro-de-2026.ghtml",
-    "image": "https://s2-g1.glbimg.com/s1WJxo3WSr-3LSfkRZsPB7zAdSk=/s01.video.glbimg.com/deo/vi/72/37/15373772"
-  },
-  {
-    "site": "UOL",
-    "title": "Saiba como será o Réveillon em Balneário Camboriú, com 20 minutos de fogos",
-    "url": "https://tnonline.uol.com.br/noticias/cotidiano/saiba-como-sera-o-reveillon-em-balneario-camboriu-com-20-minutos-de-fogos-1186219",
-    "image": "https://cdn.tnonline.com.br/img/Instant-Article/1180000/fogos-do-reveillon-em-balneario-camboriu-01186219-0-202612301951.jpg?xid=1896052"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Boulos, Padilha e outros sete seguirão à frente dos mesmos ministérios no novo governo Lula",
-    "url": "https://www.cnnbrasil.com.br/politica/boulos-padilha-e-outros-sete-seguirao-a-frente-dos-mesmos-ministerios-no-novo-governo-lula/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Guilherme-Boulos-e-Alexandre-Padilha.jpg?w=1200&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Carolina Dieckmann abre o coração sobre a saudade dos filhos no exterior",
-    "url": "https://www.terra.com.br/diversao/gente/carolina-dieckmann-abre-o-coracao-sobre-a-saudade-dos-filhos-no-exterior,18c2564f40f97993d10e7cdad6bb7fa15ydqplkm.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/30/124696515-caras-destacada-1-3.png"
-  },
-  {
-    "site": "BBC",
-    "title": "Por que menino de 11 anos escolhido como líder budista na Mongólia provoca a ira da China",
-    "url": "https://www.bbc.com/portuguese/articles/ck200lveqq22o?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "Para aliviar o calor, animais do Zooparque de Itatiba ganham picolés de frutas e carne congelada",
-    "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/30/para-aliviar-o-calor-animais-do-zooparque-de-itatiba-ganham-picoles-de-frutas-e-carne-congelada.ghtml",
-    "image": "https://s2-g1.glbimg.com/WKDiPeHjAbWrwnS_omUNn58_0ZM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/R/T6iAWaSG2yo8YrR9EOCQ/14589804-2026-12-30t183854.525.png"
-  },
-  {
-    "site": "UOL",
-    "title": "Loteria Federal: nesta quarta-feira (30) haverá sorteio? Entenda",
-    "url": "https://tnonline.uol.com.br/noticias/cotidiano/loteria-federal-nesta-quarta-feira-30-havera-sorteio-entenda-1186218",
-    "image": "https://cdn.tnonline.com.br/img/Artigo-Destaque/1180000/loteria-federal-nesta-quarta-feira-30-havera-sorte-01186218-0-202612301946.jpg?xid=1896031"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Renda fixa lidera ranking de investimentos em 2026, enquanto Bitcoin registra pior desempenho, com queda de 42,17%; veja lista",
-    "url": "https://www.cnnbrasil.com.br/economia/money/mercado/renda-fixa-lidera-ranking-de-investimentos-em-2026-enquanto-bitcoin-registra-pior-desempenho-com-queda-de-42-17-veja-lista/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/05/Ibovespa-mercado-financeiro-bolsa-IA.png?w=1200&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "SAIBA MAIS-Governo divulga lista completa dos ministros no novo mandato de Lula",
-    "url": "https://www.terra.com.br/noticias/brasil/saiba-mais-governo-divulga-lista-completa-dos-ministros-no-novo-mandato-de-lula,4600b4fc95e9c161d5e3ef88823ba5a8nw5ct6vb.html",
-    "image": "https://s1.trrsf.com/update-1698692222/fe/zaz-mod-t360-icons/svg/logos/terra-16x9-borda.png"
-  },
-  {
-    "site": "BBC",
-    "title": "Cubanos relatam ansiedade e medo sobre futuro da ilha após ataque dos EUA",
-    "url": "https://www.bbc.com/portuguese/articles/cmqllyg79gn5o?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/c475/live/06ce87d0-042b-11f2-9be4-255d8ae9759a.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "Esplanada dos Ministérios é fechada e só reabre em 6 de janeiro; entenda",
-    "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/30/esplanada-dos-ministerios-e-fechada-e-so-reabre-em-6-de-janeiro-entenda.ghtml",
-    "image": "https://s2-g1.glbimg.com/pHpoFEmTBHntf1e86L7kKR3uJ1M=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/9/ueEIgUSneLkSIsmiUrQQ/a1830-df2-limpo-30122026-frame-68923.jpeg"
-  },
-  {
-    "site": "UOL",
-    "title": "Lula diz que Trump mente ao justificar ataque dos EUA a Cuba",
-    "url": "https://www1.folha.uol.com.br/mundo/2026/12/lula-diz-que-trump-mente-ao-justificar-ataque-dos-eua-a-cuba.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/15/17973622606b219254cb094_1797362260_3x2_rt.jpg"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Mulheres ocuparão menos de um quarto dos postos no novo primeiro escalão de Lula; serão 10 entre 41 nomes",
-    "url": "https://www.cnnbrasil.com.br/politica/mulheres-ocuparao-menos-de-um-quarto-dos-postos-no-novo-primeiro-escalao-de-lula-serao-10-entre-41-nomes/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/01/margareth_menezes_ministra_cultura_01.jpg?w=1200&h=630&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Comentário de Latino sobre Kelly Key reacende polêmicas do ex-casal",
-    "url": "https://www.terra.com.br/diversao/gente/comentario-de-latino-sobre-kelly-key-reacende-polemicas-do-ex-casal,d66ab1e0e1bb38cce0b14fbbccb7c4e9qgsp8g3m.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/30/1626319776-whatsapp-image-2026-12-29-at-171155.jpg"
+    "title": "Esposa de Marcos precisa de hospedagem enquanto ele está na UTI",
+    "url": "https://www.terra.com.br/noticias/esposa-de-marcos-precisa-de-hospedagem-enquanto-ele-esta-na-uti,d18cbb2a9ff442036f2c3d7c1d8b6af0yxsetah5.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/31/1559998501-1798417222097.jpg"
   },
   {
     "site": "BBC",
@@ -187,27 +157,87 @@
   },
   {
     "site": "G1",
-    "title": "Goiás emite alerta sanitário a unidades de saúde após mortes de bebês que receberam alimentação parenteral",
-    "url": "https://g1.globo.com/go/goias/noticia/2026/12/30/goias-emite-alerta-sanitario-a-unidades-de-saude-apos-mortes-de-bebes.ghtml",
-    "image": "https://s2-g1.glbimg.com/A883i7Y6D8Bb5lJkhi798aF0Ftc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/t/I/bxJk2kTEGwL4iUhABdvQ/fachada-ses-1024x664.jpeg"
+    "title": "Previsão do tempo hoje para São João do Sabugi (RN): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+    "url": "https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sao-joao-do-sabugi-rn-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+    "image": "https://s2-g1.glbimg.com/gZ-Fkzs4Y_rv7wRZfgV4WMlge1Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/6/eE8806QXm3CirjCo1LCQ/previsao-tempo-s-o-jo-o-do-sabugi-2026-12-31-image-today.jpeg"
   },
   {
     "site": "UOL",
-    "title": "Trégua entre Rússia e Ucrânia começa marcada por ataques",
-    "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/30/tregua-entre-russia-e-ucrania-comeca-marcada-por-ataques.htm",
-    "image": ""
+    "title": "É ano novo para o escândalo do Master",
+    "url": "https://www1.folha.uol.com.br/colunas/adriana-fernandes/2026/12/e-ano-novo-para-o-escandalo-do-master.shtml",
+    "image": "https://f.i.uol.com.br/fotografia/2026/11/13/17946103146af7948a0492f_1794610314_3x2_lg.jpg"
   },
   {
     "site": "CNN Brasil",
-    "title": "Petróleo tem queda pelo 5º pregão consecutivo com expectativas de excesso de oferta para 2027",
-    "url": "https://www.cnnbrasil.com.br/economia/money/mercado/petroleo-tem-queda-pelo-5o-pregao-consecutivo-com-expectativas-de-excesso-de-oferta-para-2027/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMBK1NS-BASEIMAGE.jpg?w=800&h=533&crop=1"
+    "title": "Jovem que deixou amigo em montanha é resgatada no mesmo local quase um ano depois; dupla que a conheceu na trilha não a abandonou",
+    "url": "https://www.cnnbrasil.com.br/nacional/sul/pr/jovem-que-deixou-amigo-no-pico-parana-precisa-de-resgate-quase-um-ano-depois-dupla-que-conheceu-na-trilha-nao-a-deixou-para-tras/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/01/7.jpg?w=1200&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Lula anuncia 21 novos ministros: João Campos, Rafael Fonteles, Jorge Viana, Freixo e mais 16 nomes",
-    "url": "https://www.terra.com.br/noticias/brasil/politica/lula-anuncia-21-novos-ministros-joao-campos-rafael-fonteles-jorge-viana-freixo-e-mais-16-nomes,e63fa2d3ca22ae6171c3c103460aadbec6ml5qvl.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/28/372688903-klemtbyjnzcencnlt26zede2de.jpg"
+    "title": "Planos de casamento, promessa ao filho e despedida à babá: as mensagens da viúva de Diógenes que comoveram a web após acidente em Búzios. 'Dor vai ser arrebatadora'",
+    "url": "https://www.terra.com.br/diversao/gente/planos-de-casamento-promessa-ao-filho-e-despedida-a-baba-as-mensagens-da-viuva-de-diogenes-que-comoveram-a-web-apos-acidente-em-buzios-dor-vai-ser-arrebatadora,3ab41186f16bfb38d36f7823504dafcdb5b14eaa.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/31/1315743393-1890e7fd7d8129cd-1400x823-2.png"
+  },
+  {
+    "site": "BBC",
+    "title": "Por que menino de 11 anos escolhido como líder budista na Mongólia provoca a ira da China",
+    "url": "https://www.bbc.com/portuguese/articles/ck200lveqq22o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Previsão do tempo hoje para Ruy Barbosa (RN): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+    "url": "https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-ruy-barbosa-rn-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+    "image": "https://s2-g1.glbimg.com/PeUD-vOhwR7mQLsB1TIW9g5gvXY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/v/TxhuFKScyNuNbFNJdZug/previsao-tempo-ruy-barbosa-2026-12-31-image-today.jpeg"
+  },
+  {
+    "site": "UOL",
+    "title": "Trump avalia retomar ataques de grande escala contra Irã",
+    "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-avalia-retomar-ataques-de-grande-escala-contra-ira.shtml",
+    "image": "https://f.i.uol.com.br/fotografia/2026/12/29/17985732556b340cc7ceb33_1798573255_3x2_rt.jpg"
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Lancha pega fogo em São Sebastião, no litoral norte de SP",
+    "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/lancha-pega-fogo-em-sao-sebastiao-no-litoral-norte-de-sp/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Design-sem-nome-17.jpg?w=1200&h=630&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "Viúva de Diógenes faz homenagem para goleiro e filho: \"Esperando vocês\"",
+    "url": "https://www.terra.com.br/esportes/futebol/viuva-de-diogenes-faz-homenagem-para-goleiro-e-filho-esperando-voces,3a8a0a13770672f43bac0fc16341a502j3mgav5j.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/31/399457396-whatsapp-image-2026-12-30-at-225322-3-610x400.jpeg"
+  },
+  {
+    "site": "BBC",
+    "title": "Família na Inglaterra é condenada por manter 84 cães em condições tão ruins que fizeram policial vomitar",
+    "url": "https://www.bbc.com/portuguese/articles/c50mm9n2z1lko?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/98db/live/26a15d20-0454-11f2-b462-6bbda1ac84cb.jpg"
+  },
+  {
+    "site": "G1",
+    "title": "Previsão do tempo hoje para Pedra Grande (RN): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+    "url": "https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-pedra-grande-rn-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+    "image": "https://s2-g1.glbimg.com/AypXjrOlY2Fea2lNBbfxLOFsERk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/m/aFbq27QaOYP5YJSBmfBA/previsao-tempo-pedra-grande-2026-12-31-image-today.jpeg"
+  },
+  {
+    "site": "UOL",
+    "title": "Fundador do 'Prerrô', amigo de Lula será ministro da Justiça após oposição a Lava Jato e desconfiança do STF",
+    "url": "https://www1.folha.uol.com.br/poder/2026/12/fundador-do-prerro-amigo-de-lula-sera-ministro-da-justica-apos-oposicao-a-lava-jato-e-desconfianca-do-stf.shtml",
+    "image": "https://f.i.uol.com.br/fotografia/2026/12/29/17985646446b33eb24117f7_1798564644_3x2_rt.jpg"
+  },
+  {
+    "site": "CNN Brasil",
+    "title": "Trump se reúne com autoridades para discutir próximos passos em relação ao Irã",
+    "url": "https://www.cnnbrasil.com.br/internacional/trump-se-reune-com-autoridades-para-discutir-proximos-passos-em-relacao-ao-ira/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportTopNews/tagreuters.com2026binary_LYNXMPEMBT0EZ-BASEIMAGE.jpg?w=800&h=533&crop=1"
+  },
+  {
+    "site": "Terra",
+    "title": "‘Vocês eram tudo’: viúva de goleiro do Santos publica homenagens às vítimas após tragédia em Búzios",
+    "url": "https://www.terra.com.br/noticias/brasil/voces-eram-tudo-viuva-de-goleiro-do-santos-publica-homenagens-as-vitimas-apos-tragedia-em-buzios,0269c4a8d42f93a79275d6e527f951daysuljv6i.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/31/design-sem-nome-(43)-urxefn8trvhv.png"
   },
   {
     "site": "BBC",
@@ -217,27 +247,27 @@
   },
   {
     "site": "G1",
-    "title": "Janja diz que 170 delegações estrangeiras confirmaram presença na posse de Lula",
-    "url": "https://g1.globo.com/politica/noticia/2026/12/30/janja-diz-que-170-delegacoes-estrangeiras-confirmaram-presenca-na-posse-de-lula.ghtml",
-    "image": "https://s2-g1.glbimg.com/W0jN2jDKlL1kkfqNwWKlX7tHTco=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/A/NFZzAcRXAzwptU32hPbw/whatsapp-image-2026-12-30-at-19.54.22-1-.jpeg"
+    "title": "Previsão do tempo hoje para Passagem (RN): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+    "url": "https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-passagem-rn-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+    "image": "https://s2-g1.glbimg.com/zil9U3M7GOeEYgocHcRgaE58mzQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/A/DgivhBS56RSVI1w4ixrg/previsao-tempo-passagem-2026-12-31-image-today.jpeg"
   },
   {
     "site": "UOL",
-    "title": "Governo Lula indica freio em crédito a estados e municípios e autoriza só R$ 2,25 bi para 2027",
-    "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-indica-freio-em-credito-a-estados-e-municipios-e-autoriza-so-r-225-bi-para-2027.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/09/29/17907177866abc2f5a3d0af_1790717786_3x2_xl.jpg"
+    "title": "Onda de calor no RJ: SAMU de São Gonçalo registra 97 mortes em 10 dias",
+    "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/30/onda-de-calor-no-rj-sao-goncalo-tem-crise-hospitalar-e-mortes-de-idosos.htm",
+    "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "Lula confirma Fonteles na Educação, Freixo nos Direitos Humanos e João Campos na Ciência; veja todos os nomes",
-    "url": "https://www.cnnbrasil.com.br/politica/lula-confirma-fonteles-na-educacao-freixo-nos-direitos-humanos-e-joao-campos-na-ciencia-veja-todos-os-nomes/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Fonteles-Freixo-e-Campos.png?w=1200&h=630&crop=1"
+    "title": "Lula oficializa ministérios ligados à agropecuária com nomes ligados ao setor produtivo e aliados",
+    "url": "https://www.cnnbrasil.com.br/agro/lula-oficializa-ministerios-ligados-a-agropecuaria-com-nomes-ligados-ao-setor-produtivo-e-aliados/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/WhatsApp-Image-2026-12-30-at-21.24.15.jpeg?w=873&h=630&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Mulher de Diógenes nega salto ao mar: 'Não pulamos, fomos arremessados'",
-    "url": "https://www.terra.com.br/esportes/santos/mulher-de-diogenes-nega-salto-ao-mar-nao-pulamos-fomos-arremessados,492b98faef18ea2803474dec33258beeh6u4mpge.html",
-    "image": "https://s1.trrsf.com/update-1698692222/fe/zaz-mod-t360-icons/svg/logos/terra-16x9-borda.png"
+    "title": "+Milionária 420: prêmio acumula e chega a R$ 133 milhões",
+    "url": "https://www.terra.com.br/noticias/milionaria-420-premio-acumula-e-chega-a-r-133-milhoes,a39b615d86616f26a7957a45fce66fa3v1vh4aa8.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/31/1551855624-milionaria-dinheiro-small.jpg"
   },
   {
     "site": "BBC",
@@ -247,56 +277,26 @@
   },
   {
     "site": "G1",
-    "title": "Ciclone deixa mais de 1,2 milhão de clientes sem luz no RS, maior número desde 2024",
-    "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/30/temporal-clientes-sem-luz-rs.ghtml",
-    "image": "https://s2-g1.glbimg.com/wWhXu6N_dGZfNLGSO3DHDkGya2I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/v/GEAfhDTTuLBhCsH1hGEw/g1-37-.jpg"
+    "title": "Previsão do tempo hoje para Tibau (RN): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+    "url": "https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-tibau-rn-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+    "image": "https://s2-g1.glbimg.com/H0X2NyFfrwXkomSNO-Lk0HQU-Ms=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/k/8DAJLSRYeciNSLkNmsgw/previsao-tempo-tibau-2026-12-31-image-today.jpeg"
   },
   {
     "site": "UOL",
-    "title": "Ao menos 4.400 migrantes morreram ou desapareceram em seis rotas marítimas em 2026, diz ONU",
-    "url": "https://www1.folha.uol.com.br/mundo/2026/12/ao-menos-4400-migrantes-morreram-ou-desapareceram-em-seis-rotas-maritimas-em-2026-diz-onu.shtml",
-    "image": "https://f.i.uol.com.br/fotografia/2026/12/30/17986699546b35868260603_1798669954_3x2_rt.jpg"
-  },
-  {
-    "site": "CNN Brasil",
-    "title": "Motiva incorpora trecho da BR-101 em SC e prevê R$ 5 bilhões em investimentos",
-    "url": "https://www.cnnbrasil.com.br/infra/motiva-incorpora-trecho-da-br-101-em-sc-e-preve-r-5-bilhoes-em-investimentos/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/04/br101saomateus-e1714391583469.jpg?w=617&h=336&crop=1"
-  },
-  {
-    "site": "Terra",
-    "title": "Filtro/Refil Original de Água Acqua Pure: água segura por 6 meses",
-    "url": "https://www.terra.com.br/especiais/black-friday/filtrorefil-original-de-agua-acqua-pure-agua-segura-por-6-meses,04280268d85d8e2888e6377de5ef9d4b22zk33o7.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/30/1501470807-a3416dad6069c67fa56f4beaf9db6c049cc70dd2c1a37bbfb22bb150937ec002.jpg"
-  },
-  {
-    "site": "BBC",
-    "title": "Por que cachorro dado de presente ao papa causa controvérsia no Vaticano",
-    "url": "https://www.bbc.com/portuguese/articles/cx7vvz11m2vdo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg"
-  },
-  {
-    "site": "G1",
-    "title": "Meta mantém redes sociais de advogado desativadas apesar de decisão judicial em SP",
-    "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/30/meta-mantem-redes-sociais-de-advogado-desativadas-apesar-de-decisao-judicial-em-sp.ghtml",
-    "image": "https://s2-g1.glbimg.com/cNUDbcWuGax20SkpqRRCf5OntnM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/8/Ob2PekTSyFw3Re65cTyg/whatsapp-image-2026-12-30-at-18.11.26.jpeg"
-  },
-  {
-    "site": "UOL",
-    "title": "Wall Street fecha em baixa, com exceção do setor de cibersegurança",
-    "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/30/wall-street-fecha-em-baixa-com-excecao-do-setor-de-ciberseguranca.htm",
+    "title": "Al Jazeera diz que cinegrafista morreu em ataque contra hotel no Sudão",
+    "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/30/al-jazeera-diz-que-cinegrafista-morreu-em-ataque-contra-hotel-no-sudao.htm",
     "image": ""
   },
   {
     "site": "CNN Brasil",
-    "title": "Governo atende agro e adia novamente exigência do Prodes para liberar crédito rural",
-    "url": "https://www.cnnbrasil.com.br/agro/governo-atende-agro-e-adia-novamente-exigencia-do-prodes-para-liberar-credito-rural/",
-    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/05/ChatGPT-Image-11-de-mai.-de-2026-11_43_59.png?w=1200&h=630&crop=1"
+    "title": "Diplomata cubano nega conversas entre Havana e Washington neste momento",
+    "url": "https://www.cnnbrasil.com.br/internacional/diplomata-cubano-nega-conversas-entre-havana-e-washington-neste-momento/",
+    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEMBR1QU-BASEIMAGE.jpg?w=800&h=600&crop=1"
   },
   {
     "site": "Terra",
-    "title": "Carla quer voltar a costurar para sustentar os filhos",
-    "url": "https://www.terra.com.br/noticias/carla-quer-voltar-a-costurar-para-sustentar-os-filhos,fa0ce19b5ac2b6cd04333c543a52fd4ar30wrrup.html",
-    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/30/937253853-179861500961.jpg"
+    "title": "Ex-Atlético e Inter, Eduardo Coudet comete gafe ao assumir o Elche",
+    "url": "https://www.terra.com.br/esportes/futebol/internacional/ex-atletico-e-inter-eduardo-coudet-comete-gafe-ao-assumir-o-elche,8fdcf569a82e8dc1b31ea2f8e9039820bsmq8odv.html",
+    "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/31/973367758-eduardo-coudet-610x400.jpg"
   }
 ]
